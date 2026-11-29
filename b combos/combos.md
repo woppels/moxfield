@@ -1,9 +1,17 @@
 ===accordion
 ===panel: Core Combos
 
-**Ultron the Annihilator — 101 active C configurations and 14 active T configurations.**
+**Tecton, Malignant Ruin — 92 active C configurations and 8 active T configurations (100 total).**
 
-Entries are retained from the supplied catalog; active status means all named required cards are in decklist(5).txt, not a fresh rules certification. IDs remain stable. Removed-card entries are archived below.
+- 92 conditionally repeatable configurations; 8 finite sequences.
+- 79 retained catalog entries + 21 newly enumerated recycler/reducer configurations (C137–C157).
+- 30 alternate Gravecrawler assembly routes are documented separately in [appendix.md](appendix.md). They are not counted as core combos.
+- Baseline: latest confirmed deck with Dark Confidant replacing Scrap Trawler; Sidisi, Undead Vizier, Vile Entomber and Will of the Abzan remain. Tecton is commander; Ultron the Annihilator is in the 99.
+- Active means the named cards are in this deck, with the listed conditions. The retained entries are inherited from the supplied catalog; this is a delta audit, not a new complete Oracle certification or an exhaustive search.
+
+**Important commander constraint:** Tecton's sacrifice-triggered draw is mandatory for every other permanent sacrificed, including Treasures and tokens. Ordinary C loops are evaluated without Tecton on the battlefield unless otherwise specified. If Tecton is present, repeated draws are library-limited unless each draw is safely handled. Out of the Tombs returns a creature instead of an empty-library draw and causes a game loss if no creature is available; it can also interfere with artifact recursion targets. T loops explicitly use the replacement engine. Do not assume Skullclamp's two draws or additional triggers are automatically funded. Repeated creature entries are not repeated casts. The Tecton configurations use preview card text and are contingent on its release/legality or Rule 0 permission.
+
+Existing C and T IDs remain stable. New C IDs map to N001–N021 from the previous audit. Historical family notes (F01–F24) are in the appendix and do not supersede current prerequisites.
 
 <a id="c001"></a>
 ===accordion
@@ -127,7 +135,6 @@ Cards Required:
 
 Prerequisites:
 - Pitiless Plunderer and Altar of Dementia on the battlefield.
-- You control an additional Zombie
 - You control another Zombie.
 - Gravecrawler is on the battlefield, or [[symbol:b]] is available for its first graveyard cast.
 
@@ -257,45 +264,6 @@ Classification: Unbounded resource loop.
 
 Audit Notes:
 - Extra starter creature; artifact creature for Ravager/KCI/Grinding. Keep Plunderer, Stridehangar and any creature outlet alive. Treasures accumulate; outlet outputs are in F03.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c008"></a>
-===accordion
-===panel: C008: Dross Scorpion + Retrofitter Foundry + Ashnod's Altar
-
-[[symbol:c]]
-
-Cards Required:
-- [[Dross Scorpion]]
-- [[Retrofitter Foundry]]
-- [[Ashnod's Altar]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- [[symbol:2]] available
-
-Steps:
-1. Pay [[symbol:2]] and tap Retrofitter Foundry to create a Servo.
-2. Sacrifice the Servo to Ashnod's Altar, adding [[symbol:c]][[symbol:c]].
-3. Resolve Dross Scorpion's death trigger targeting Foundry, untapping it.
-4. Repeat using the recovered [[symbol:2]]; there is no net mana gain.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Foundry untapped, initial [[symbol:2]]; two generated and two spent every cycle. No net mana or growing Servo count.
 
 
 Optional Payoff:
@@ -611,7 +579,6 @@ Cards Required:
 
 Prerequisites:
 - Pitiless Plunderer and Blasting Station on the battlefield.
-- You control an additional Zombie
 - You control another Zombie.
 - Gravecrawler is on the battlefield, or [[symbol:b]] is available for its first graveyard cast.
 
@@ -858,41 +825,6 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-<a id="c025"></a>
-===accordion
-===panel: C025: Retrofitter Foundry + Clock of Omens + Stridehangar Automaton
-
-[[symbol:c]]
-
-Cards Required:
-- [[Retrofitter Foundry]]
-- [[Clock of Omens]]
-- [[Stridehangar Automaton]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control a Thopter.
-
-Steps:
-1. Tap Foundry and sacrifice a Thopter to its Construct-making ability.
-2. Create a Construct and, through Stridehangar, a replacement Thopter.
-3. Tap both new tokens to Clock to untap Foundry.
-4. Repeat with the replacement Thopter; Constructs accumulate.
-
-Results:
-- Arbitrarily many artifact-creature deaths and replacement token entries.
-- Arbitrarily many Constructs accumulated (tapped in the Clock variant).
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Untapped Foundry and initial Thopter; no ongoing mana. Clock variant accumulates tapped Constructs, Scorpion variant untapped Constructs.
-
-===endpanel
-===endaccordion
-
 <a id="c026"></a>
 ===accordion
 ===panel: C026: The Ooze + Clock of Omens + Stridehangar Automaton
@@ -954,80 +886,6 @@ Classification: Finite sequence.
 
 Audit Notes:
 - Finite: Key names Artifact; library nonempty. Zero recast cost, but each cycle draws one real card.
-
-===endpanel
-===endaccordion
-
-<a id="c028"></a>
-===accordion
-===panel: C028: Dross Scorpion + Retrofitter Foundry + Krark-Clan Ironworks
-
-[[symbol:c]]
-
-Cards Required:
-- [[Dross Scorpion]]
-- [[Retrofitter Foundry]]
-- [[Krark-Clan Ironworks]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- [[symbol:2]] available
-
-Steps:
-1. Pay [[symbol:2]] and tap Retrofitter Foundry to create a Servo.
-2. Sacrifice the Servo to Krark-Clan Ironworks, adding [[symbol:c]][[symbol:c]].
-3. Resolve Dross Scorpion's death trigger targeting Foundry, untapping it.
-4. Repeat using the recovered [[symbol:2]]; there is no net mana gain.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Foundry untapped, initial [[symbol:2]]; two generated and two spent every cycle. No net mana or growing Servo count.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c029"></a>
-===accordion
-===panel: C029: Retrofitter Foundry + Dross Scorpion + Stridehangar Automaton
-
-[[symbol:c]]
-
-Cards Required:
-- [[Retrofitter Foundry]]
-- [[Dross Scorpion]]
-- [[Stridehangar Automaton]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control a Thopter.
-
-Steps:
-1. Tap Foundry and sacrifice a Thopter to its Construct-making ability.
-2. Create a Construct and, through Stridehangar, a replacement Thopter.
-3. Scorpion's Thopter-death trigger untaps Foundry before its token-making ability resolves; allow both abilities to resolve in that order.
-4. Repeat with the replacement Thopter; Constructs accumulate.
-
-Results:
-- Arbitrarily many artifact-creature deaths and replacement token entries.
-- Arbitrarily many Constructs accumulated (tapped in the Clock variant).
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Untapped Foundry and initial Thopter; no ongoing mana. Clock variant accumulates tapped Constructs, Scorpion variant untapped Constructs.
 
 ===endpanel
 ===endaccordion
@@ -1113,7 +971,6 @@ Cards Required:
 
 Prerequisites:
 - Pitiless Plunderer and Umbral Collar Zealot on the battlefield.
-- You control an additional Zombie
 - You control another Zombie.
 - Gravecrawler is on the battlefield, or [[symbol:b]] is available for its first graveyard cast.
 
@@ -1237,47 +1094,6 @@ Classification: Unbounded resource loop.
 
 Audit Notes:
 - Life >= 2; Warren supplies the other Zombie. Resolve the death-drain life gain before continuing; net zero mana and direct lethal drain.
-
-===endpanel
-===endaccordion
-
-<a id="c036"></a>
-===accordion
-===panel: C036: Pitiless Plunderer + Stridehangar Automaton + Grinding Station
-
-[[symbol:b]]
-
-Cards Required:
-- [[Pitiless Plunderer]]
-- [[Stridehangar Automaton]]
-- [[Grinding Station]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control another artifact creature.
-
-Steps:
-1. Sacrifice an extra suitable creature to Grinding Station.
-2. Pitiless Plunderer creates a Treasure. Stridehangar replaces that event with a Treasure plus a Thopter; the Thopter is 2/2 with its anthem.
-3. Resolve the outlet ability and any Station untap triggers. Sacrifice the replacement Thopter through the same outlet.
-4. Repeat. Keep Plunderer, Stridehangar and any creature outlet alive. Retain Treasures or sacrifice them for colored mana; do not count a spent Treasure twice.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Repeatable mill; actual cards milled are library-bounded, and emptying a library is not by itself immediate elimination.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra starter creature; artifact creature for Ravager/KCI/Grinding. Keep Plunderer, Stridehangar and any creature outlet alive. Treasures accumulate; outlet outputs are in F03.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
 
 ===endpanel
 ===endaccordion
@@ -1957,78 +1773,6 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-<a id="c057"></a>
-===accordion
-===panel: C057: Scrap Trawler + Myr Retriever + Ashnod's Altar + Cloud Key
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Ashnod's Altar]]
-- [[Cloud Key]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield (Cloud Key with "Artifact" or "Creature" chosen).
-
-Steps:
-1. Sacrifice Myr Retriever to Ashnod's Altar; return Scrap Trawler to hand from the graveyard.
-2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
-3. Sacrifice Trawler to Ashnod's Altar; its own death trigger returns lower-value Myr Retriever.
-4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
-
-===endpanel
-===endaccordion
-
-<a id="c058"></a>
-===accordion
-===panel: C058: Scrap Trawler + Myr Retriever + Ashnod's Altar + Foundry Inspector
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Ashnod's Altar]]
-- [[Foundry Inspector]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield.
-
-Steps:
-1. Sacrifice Myr Retriever to Ashnod's Altar; return Scrap Trawler to hand from the graveyard.
-2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
-3. Sacrifice Trawler to Ashnod's Altar; its own death trigger returns lower-value Myr Retriever.
-4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
-
-===endpanel
-===endaccordion
-
 <a id="c059"></a>
 ===accordion
 ===panel: C059: Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Junk Diver
@@ -2051,7 +1795,7 @@ Steps:
 1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
 2. Sacrifice the artifact creature to Ashnod's Altar; return the other recycler from graveyard to hand.
 3. Sacrifice the Spawn to Ashnod's Altar for [[symbol:2]].
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+4. Cast the other recycler and repeat the exchange.
 
 Results:
 - Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
@@ -2089,7 +1833,7 @@ Steps:
 1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
 2. Sacrifice the artifact creature to Ashnod's Altar; return the other recycler from graveyard to hand.
 3. Sacrifice the Spawn to Ashnod's Altar for [[symbol:2]].
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+4. Cast the other recycler and repeat the exchange.
 
 Results:
 - Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
@@ -2101,44 +1845,6 @@ Classification: Unbounded resource loop.
 
 Audit Notes:
 - Diver/Assistant start hand/graveyard; three-mana seed. Sacrifice Spawns to Ashnod: eight generated minus six spent = net two colorless per pair.
-
-===endpanel
-===endaccordion
-
-<a id="c061"></a>
-===accordion
-===panel: C061: Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Scrap Trawler
-
-[[symbol:c]]
-
-Cards Required:
-- [[Glaring Fleshraker]]
-- [[Ashnod's Altar]]
-- [[Myr Retriever]]
-- [[Scrap Trawler]]
-
-Prerequisites:
-- Glaring Fleshraker and Ashnod's Altar on the battlefield.
-- Myr Retriever and Scrap Trawler in hand or in your graveyard.
-- One of the artifact creatures must be in your hand while the other is in your graveyard
-- You have enough mana to cast the artifact card in your hand.
-
-Steps:
-1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
-2. Sacrifice the artifact creature to Ashnod's Altar; return the other recycler from graveyard to hand.
-3. Sacrifice the Spawn to Ashnod's Altar for [[symbol:2]].
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Direct lethal damage or life loss through the named payoff.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- One recycler in hand, other in graveyard; fund first cast (three always suffices). Sacrifice Spawn to Ashnod, not its intrinsic ability: eight generated minus five spent per pair = net three.
 
 ===endpanel
 ===endaccordion
@@ -2165,7 +1871,7 @@ Steps:
 1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
 2. Sacrifice the artifact creature to Ashnod's Altar; return the other recycler from graveyard to hand.
 3. Sacrifice the Spawn to Ashnod's Altar for [[symbol:2]].
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+4. Cast the other recycler and repeat the exchange.
 
 Results:
 - Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
@@ -2253,42 +1959,6 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-<a id="c066"></a>
-===accordion
-===panel: C066: Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Ashnod's Altar
-
-[[symbol:b]]
-
-Cards Required:
-- [[Imotekh the Stormlord]]
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Ashnod's Altar]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield.
-
-Steps:
-1. Sacrifice the battlefield recycler to Ashnod's Altar; return its partner from graveyard to hand.
-2. Imotekh creates two Necrons. Sacrifice a Necron if needed to fund the partner's cast.
-3. Cast that partner and sacrifice it to Ashnod's Altar; return the original recycler and create two more Necrons.
-4. Recast the original. Repeat, choosing which surplus Necrons to keep or convert to mana.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- One recycler on battlefield, other in graveyard. Sacrificing both Necrons per return gives 12 total per pair minus five casts = net seven; retain tokens instead if desired.
-
-===endpanel
-===endaccordion
-
 <a id="c067"></a>
 ===accordion
 ===panel: C067: Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Ashnod's Altar
@@ -2321,43 +1991,6 @@ Classification: Unbounded resource loop.
 
 Audit Notes:
 - One recycler on battlefield, other in graveyard. Sacrificing both Necrons per return gives 12 total per pair minus five casts = net seven; retain tokens instead if desired.
-
-===endpanel
-===endaccordion
-
-<a id="c068"></a>
-===accordion
-===panel: C068: Scrap Trawler + Myr Retriever + Ashnod's Altar + Semblance Anvil
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Ashnod's Altar]]
-- [[Semblance Anvil]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield.
-- There is an artifact or creature card exiled with Semblance Anvil.
-
-Steps:
-1. Sacrifice Myr Retriever to Ashnod's Altar; return Scrap Trawler to hand from the graveyard.
-2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
-3. Sacrifice Trawler to Ashnod's Altar; its own death trigger returns lower-value Myr Retriever.
-4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Retriever on battlefield, Trawler in graveyard; Anvil imprints artifact or creature. Four generated minus one spent = net three colorless.
 
 ===endpanel
 ===endaccordion
@@ -2479,113 +2112,6 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-<a id="c075"></a>
-===accordion
-===panel: C075: The Ooze + Clock of Omens + Stridehangar Automaton + Grinding Station
-
-[[symbol:c]]
-
-Cards Required:
-- [[The Ooze]]
-- [[Clock of Omens]]
-- [[Stridehangar Automaton]]
-- [[Grinding Station]]
-
-Prerequisites:
-- All permanents on the battlefield and untapped.
-- The Ooze is untapped.
-- There is at least one card in a graveyard.
-
-Steps:
-1. Tap The Ooze to exile a graveyard card and create Mutagen plus a Stridehangar Thopter.
-2. Tap the two new artifacts to Clock to untap The Ooze.
-3. Tap Grinding Station and sacrifice the tapped Mutagen to mill three. Exile a newly milled graveyard card with Ooze to create the next token pair; token entries untap Station. Repeat until the finite library/graveyard feed is exhausted.
-
-Results:
-- Finite repeated card access / resource conversion as described in the steps.
-- Not an unbounded loop: library or graveyard fuel is consumed.
-- Repeated mill until finite fuel is exhausted.
-
-Classification: Finite sequence.
-
-Audit Notes:
-- Finite: requires an initial graveyard card and enough library feed to continue milling. Sacrifice Mutagen to Station after tapping it for Clock; next token entries untap Station.
-
-===endpanel
-===endaccordion
-
-<a id="c077"></a>
-===accordion
-===panel: C077: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Cloud Key
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Krark-Clan Ironworks]]
-- [[Cloud Key]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield (Cloud Key with "Artifact" or "Creature" chosen).
-
-Steps:
-1. Sacrifice Myr Retriever to Krark-Clan Ironworks; return Scrap Trawler to hand from the graveyard.
-2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
-3. Sacrifice Trawler to Krark-Clan Ironworks; its own death trigger returns lower-value Myr Retriever.
-4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
-
-===endpanel
-===endaccordion
-
-<a id="c080"></a>
-===accordion
-===panel: C080: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Foundry Inspector
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Krark-Clan Ironworks]]
-- [[Foundry Inspector]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield.
-
-Steps:
-1. Sacrifice Myr Retriever to Krark-Clan Ironworks; return Scrap Trawler to hand from the graveyard.
-2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
-3. Sacrifice Trawler to Krark-Clan Ironworks; its own death trigger returns lower-value Myr Retriever.
-4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
-
-===endpanel
-===endaccordion
-
 <a id="c083"></a>
 ===accordion
 ===panel: C083: Glaring Fleshraker + Myr Retriever + Junk Diver + Krark-Clan Ironworks
@@ -2608,7 +2134,7 @@ Steps:
 1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
 2. Sacrifice the artifact creature to Krark-Clan Ironworks; return the other recycler from graveyard to hand.
 3. Sacrifice the Spawn to its own ability for [[symbol:c]]; KCI cannot sacrifice the nonartifact Spawn.
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+4. Cast the other recycler and repeat the exchange.
 
 Results:
 - Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
@@ -2646,7 +2172,7 @@ Steps:
 1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
 2. Sacrifice the artifact creature to Krark-Clan Ironworks; return the other recycler from graveyard to hand.
 3. Sacrifice the Spawn to its own ability for [[symbol:c]]; KCI cannot sacrifice the nonartifact Spawn.
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+4. Cast the other recycler and repeat the exchange.
 
 Results:
 - Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
@@ -2658,44 +2184,6 @@ Classification: Unbounded resource loop.
 
 Audit Notes:
 - Diver/Assistant start hand/graveyard; three-mana seed. Each body + intrinsic Spawn yields three: six generated and six spent per pair, neutral.
-
-===endpanel
-===endaccordion
-
-<a id="c085"></a>
-===accordion
-===panel: C085: Glaring Fleshraker + Myr Retriever + Scrap Trawler + Krark-Clan Ironworks
-
-[[symbol:c]]
-
-Cards Required:
-- [[Glaring Fleshraker]]
-- [[Myr Retriever]]
-- [[Scrap Trawler]]
-- [[Krark-Clan Ironworks]]
-
-Prerequisites:
-- Glaring Fleshraker and Krark-Clan Ironworks on the battlefield.
-- Myr Retriever and Scrap Trawler in hand or in your graveyard.
-- One of the artifact creatures must be in your hand while the other is in your graveyard
-- You have enough mana to cast the artifact card in your hand.
-
-Steps:
-1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
-2. Sacrifice the artifact creature to Krark-Clan Ironworks; return the other recycler from graveyard to hand.
-3. Sacrifice the Spawn to its own ability for [[symbol:c]]; KCI cannot sacrifice the nonartifact Spawn.
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Direct lethal damage or life loss through the named payoff.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- One recycler in hand, other in graveyard; fund first cast. Spawn is NOT an artifact: sacrifice itself for one. Six generated minus five cast cost per pair = net one colorless.
 
 ===endpanel
 ===endaccordion
@@ -2722,7 +2210,7 @@ Steps:
 1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
 2. Sacrifice the artifact creature to Krark-Clan Ironworks; return the other recycler from graveyard to hand.
 3. Sacrifice the Spawn to its own ability for [[symbol:c]]; KCI cannot sacrifice the nonartifact Spawn.
-4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+4. Cast the other recycler and repeat the exchange.
 
 Results:
 - Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
@@ -2810,42 +2298,6 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-<a id="c091"></a>
-===accordion
-===panel: C091: Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Krark-Clan Ironworks
-
-[[symbol:b]]
-
-Cards Required:
-- [[Imotekh the Stormlord]]
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Krark-Clan Ironworks]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield.
-
-Steps:
-1. Sacrifice the battlefield recycler to Krark-Clan Ironworks; return its partner from graveyard to hand.
-2. Imotekh creates two Necrons. Sacrifice a Necron if needed to fund the partner's cast.
-3. Cast that partner and sacrifice it to Krark-Clan Ironworks; return the original recycler and create two more Necrons.
-4. Recast the original. Repeat, choosing which surplus Necrons to keep or convert to mana.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- One recycler on battlefield, other in graveyard. Sacrificing both Necrons per return gives 12 total per pair minus five casts = net seven; retain tokens instead if desired.
-
-===endpanel
-===endaccordion
-
 <a id="c092"></a>
 ===accordion
 ===panel: C092: Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
@@ -2878,80 +2330,6 @@ Classification: Unbounded resource loop.
 
 Audit Notes:
 - One recycler on battlefield, other in graveyard. Sacrificing both Necrons per return gives 12 total per pair minus five casts = net seven; retain tokens instead if desired.
-
-===endpanel
-===endaccordion
-
-<a id="c094"></a>
-===accordion
-===panel: C094: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Semblance Anvil
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Krark-Clan Ironworks]]
-- [[Semblance Anvil]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield.
-- There is an artifact card exiled with Semblance Anvil.
-
-Steps:
-1. Sacrifice Myr Retriever to Krark-Clan Ironworks; return Scrap Trawler to hand from the graveyard.
-2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
-3. Sacrifice Trawler to Krark-Clan Ironworks; its own death trigger returns lower-value Myr Retriever.
-4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Retriever on battlefield, Trawler in graveyard; Anvil imprints artifact or creature. Four generated minus one spent = net three colorless.
-
-===endpanel
-===endaccordion
-
-<a id="c097"></a>
-===accordion
-===panel: C097: Scrap Trawler + Myr Retriever + Phyrexian Altar + Semblance Anvil
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Phyrexian Altar]]
-- [[Semblance Anvil]]
-
-Prerequisites:
-- Scrap Trawler in your graveyard.
-- All other permanents on the battlefield.
-- There is an artifact or creature card exiled with Semblance Anvil.
-
-Steps:
-1. Sacrifice Myr Retriever to Phyrexian Altar; return Scrap Trawler to hand from the graveyard.
-2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
-3. Sacrifice Trawler to Phyrexian Altar; its own death trigger returns lower-value Myr Retriever.
-4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Retriever on battlefield, Trawler in graveyard; Anvil imprints artifact or creature. Two generated minus one spent = net one mana of any color.
 
 ===endpanel
 ===endaccordion
@@ -3150,516 +2528,6 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-<a id="c105"></a>
-===accordion
-===panel: C105: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver
-
-[[symbol:c]]
-
-Cards Required:
-- [[Scrap Trawler]]
-- [[Myr Retriever]]
-- [[Krark-Clan Ironworks]]
-- [[Sol Ring]]
-- [[Junk Diver]]
-
-Prerequisites:
-- Scrap Trawler, Myr Retriever, and Krark-Clan Ironworks are on the battlefield.
-- Sol Ring and Junk Diver are in your graveyard.
-- No effect prevents casting artifacts or returning artifact cards from the graveyard to hand.
-- The starting two colorless mana from sacrificing Myr Retriever can pay for the first Sol Ring.
-
-Steps:
-1. Sacrifice Retriever to KCI for [[symbol:2]]. Retriever returns Junk Diver; Trawler returns Sol Ring.
-2. Cast Ring for [[symbol:1]], tap it for [[symbol:2]], then sacrifice it to KCI for [[symbol:2]].
-3. Cast Diver for [[symbol:3]] and sacrifice it to KCI for [[symbol:2]]. Diver returns Retriever; Trawler returns Ring.
-4. Cast Ring for [[symbol:1]], tap it for [[symbol:2]], sacrifice it for [[symbol:2]], then cast Retriever for [[symbol:2]]. The starting zones are restored.
-5. Repeat: twelve mana generated, seven spent, net five colorless.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily high spell count from repeated casts.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Trawler/Retriever/KCI on battlefield; Ring and Diver in graveyard. Twelve generated minus seven spent = net five colorless per restored cycle; four casts. Detailed legal target ordering in F19.
-
-===endpanel
-===endaccordion
-
-<a id="c106"></a>
-===accordion
-===panel: C106: Animation Module + Pitiless Plunderer + Carrion Feeder
-
-[[symbol:b]]
-
-Cards Required:
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Carrion Feeder]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control an additional creature.
-
-Steps:
-1. Sacrifice suitable fodder to Carrion Feeder.
-2. Resolve Plunderer first to create Treasure, then resolve the outlet's +1/+1-counter ability.
-3. Spend the Treasure for [[symbol:1]] on Module's trigger to create a replacement Servo.
-4. Repeat; keep the counter-generating outlet and Plunderer alive.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Additional creature; Feeder and Plunderer stay alive. Treasure resolves before Feeder counter ability; Module spends one per Servo. Neutral mana.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c107"></a>
-===accordion
-===panel: C107: Animation Module + Ashnod's Altar + Super Shredder
-
-[[symbol:b]]
-
-Cards Required:
-- [[Animation Module]]
-- [[Ashnod's Altar]]
-- [[Super Shredder]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control an additional creature.
-
-Steps:
-1. Sacrifice suitable extra fodder to Ashnod's Altar.
-2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
-3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
-4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra creature (artifact for KCI); Shredder stays alive. Outlet two minus Module one = net one colorless.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c108"></a>
-===accordion
-===panel: C108: Animation Module + Phyrexian Altar + Super Shredder
-
-[[symbol:b]]
-
-Cards Required:
-- [[Animation Module]]
-- [[Phyrexian Altar]]
-- [[Super Shredder]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control an additional creature.
-
-Steps:
-1. Sacrifice suitable extra fodder to Phyrexian Altar.
-2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
-3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
-4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra creature; Shredder stays alive. Outlet one minus Module one = neutral.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c109"></a>
-===accordion
-===panel: C109: Animation Module + Pitiless Plunderer + Arcbound Ravager
-
-[[symbol:b]]
-
-Cards Required:
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Arcbound Ravager]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control an additional artifact creature (Arcbound Ravager can only sacrifice artifacts).
-
-Steps:
-1. Sacrifice suitable fodder to Arcbound Ravager.
-2. Resolve Plunderer first to create Treasure, then resolve the outlet's +1/+1-counter ability.
-3. Spend the Treasure for [[symbol:1]] on Module's trigger to create a replacement Servo.
-4. Repeat; keep the counter-generating outlet and Plunderer alive.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Additional artifact creature; Ravager and Plunderer stay alive. Resolve Treasure before Ravager counter ability, then pay Module. Neutral mana.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c110"></a>
-===accordion
-===panel: C110: Animation Module + Krark-Clan Ironworks + Super Shredder
-
-[[symbol:b]]
-
-Cards Required:
-- [[Animation Module]]
-- [[Krark-Clan Ironworks]]
-- [[Super Shredder]]
-
-Prerequisites:
-- All permanents on the battlefield.
-- You control an additional artifact creature (Krark-Clan Ironworks can only sacrifice artifacts).
-
-Steps:
-1. Sacrifice suitable extra fodder to Krark-Clan Ironworks.
-2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
-3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
-4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra creature (artifact for KCI); Shredder stays alive. Outlet two minus Module one = net one colorless.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c113"></a>
-===accordion
-===panel: C113: The Ooze + Animation Module + Ashnod's Altar
-
-[[symbol:c]]
-
-Cards Required:
-- [[The Ooze]]
-- [[Animation Module]]
-- [[Ashnod's Altar]]
-
-Prerequisites:
-- All three permanents on the battlefield.
-- You control an additional creature (to use as a starter).
-- At least one targetable card in a graveyard for The Ooze's {T} ability.
-- [[symbol:2]] mana initially available for the first Mutagen and Animation Module activations.
-- Your main phase, with an empty stack when activating Mutagen.
-
-Steps:
-1. Tap Ooze, exile the seed graveyard card and create Mutagen. Spend [[symbol:1]] to activate Mutagen on the starter body; spend [[symbol:1]] on Module to create a Servo.
-2. Sacrifice the countered starter to Ashnod's Altar. Ooze creates another Mutagen.
-3. Use the two generated mana (Altar [[symbol:2]], or Phyrexian Altar [[symbol:1]] plus Treasure [[symbol:1]]) to activate Mutagen on the Servo and pay Module for a new Servo.
-4. Sacrifice the countered Servo to Ashnod's Altar; repeat. Each Mutagen activation waits for your main phase and an empty stack.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra starter body (artifact for KCI), untapped Ooze, a targetable graveyard card, [[symbol:2]] seed. Mutagen activations only in own main phase with stack empty. Two generated and two spent: neutral.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c114"></a>
-===accordion
-===panel: C114: The Ooze + Animation Module + Krark-Clan Ironworks
-
-[[symbol:c]]
-
-Cards Required:
-- [[The Ooze]]
-- [[Animation Module]]
-- [[Krark-Clan Ironworks]]
-
-Prerequisites:
-- All three permanents on the battlefield.
-- You control an extra **artifact creature** to start the loop.
-- At least one graveyard card for The Ooze to exile, and [[symbol:2]] initial mana for Mutagen and Animation Module.
-- Your main phase with an empty stack to activate Mutagen.
-
-Steps:
-1. Tap Ooze, exile the seed graveyard card and create Mutagen. Spend [[symbol:1]] to activate Mutagen on the starter body; spend [[symbol:1]] on Module to create a Servo.
-2. Sacrifice the countered starter to Krark-Clan Ironworks. Ooze creates another Mutagen.
-3. Use the two generated mana (Altar [[symbol:2]], or Phyrexian Altar [[symbol:1]] plus Treasure [[symbol:1]]) to activate Mutagen on the Servo and pay Module for a new Servo.
-4. Sacrifice the countered Servo to Krark-Clan Ironworks; repeat. Each Mutagen activation waits for your main phase and an empty stack.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra starter body (artifact for KCI), untapped Ooze, a targetable graveyard card, [[symbol:2]] seed. Mutagen activations only in own main phase with stack empty. Two generated and two spent: neutral.
-
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
-
-===endpanel
-===endaccordion
-
-<a id="c115"></a>
-===accordion
-===panel: C115: Super Shredder + Animation Module + Pitiless Plunderer + Altar of Dementia
-
-[[symbol:b]]
-
-Cards Required:
-- [[Super Shredder]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Altar of Dementia]]
-
-Prerequisites:
-- All four permanents on the battlefield and one other creature you control available to sacrifice.
-
-Steps:
-1. Sacrifice suitable extra fodder to Altar of Dementia.
-2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
-3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
-4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Repeatable mill; actual cards milled are library-bounded, and emptying a library is not by itself immediate elimination.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
-
-===endpanel
-===endaccordion
-
-<a id="c116"></a>
-===accordion
-===panel: C116: Super Shredder + Animation Module + Pitiless Plunderer + Blasting Station
-
-[[symbol:b]]
-
-Cards Required:
-- [[Super Shredder]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Blasting Station]]
-
-Prerequisites:
-- All four permanents on battlefield, Blasting Station untapped, and one additional creature to sacrifice.
-
-Steps:
-1. Sacrifice suitable extra fodder to Blasting Station.
-2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
-3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
-4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Direct lethal damage or life loss through the named payoff.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
-
-===endpanel
-===endaccordion
-
-<a id="c117"></a>
-===accordion
-===panel: C117: Super Shredder + Animation Module + Pitiless Plunderer + Grinding Station
-
-[[symbol:b]]
-
-Cards Required:
-- [[Super Shredder]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Grinding Station]]
-
-Prerequisites:
-- All four permanents on battlefield, Grinding Station untapped, and another artifact creature to sacrifice initially.
-
-Steps:
-1. Sacrifice suitable extra fodder to Grinding Station.
-2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
-3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
-4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Repeatable mill; actual cards milled are library-bounded, and emptying a library is not by itself immediate elimination.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
-
-===endpanel
-===endaccordion
-
-<a id="c118"></a>
-===accordion
-===panel: C118: Super Shredder + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-
-[[symbol:b]]
-
-Cards Required:
-- [[Super Shredder]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Umbral Collar Zealot]]
-
-Prerequisites:
-- All four permanents on battlefield and one additional creature to sacrifice.
-
-Steps:
-1. Sacrifice suitable extra fodder to Umbral Collar Zealot.
-2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
-3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
-4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Repeatable surveil events; actual card access is library-bounded.
-- Arbitrarily many +1/+1 counters on the surviving counter source.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
-
-===endpanel
-===endaccordion
-
-<a id="c119"></a>
-===accordion
-===panel: C119: The Ooze + Animation Module + Pitiless Plunderer + Phyrexian Altar
-
-[[symbol:b]]
-
-Cards Required:
-- [[The Ooze]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Phyrexian Altar]]
-
-Prerequisites:
-- All four permanents on battlefield.
-- An extra creature to start, a targetable graveyard card, and [[symbol:2]] seed mana.
-- Perform Mutagen activations as a sorcery.
-
-Steps:
-1. Tap Ooze, exile the seed graveyard card and create Mutagen. Spend [[symbol:1]] to activate Mutagen on the starter body; spend [[symbol:1]] on Module to create a Servo.
-2. Sacrifice the countered starter to Phyrexian Altar. Ooze creates another Mutagen; Plunderer creates a Treasure.
-3. Use the two generated mana (Altar [[symbol:2]], or Phyrexian Altar [[symbol:1]] plus Treasure [[symbol:1]]) to activate Mutagen on the Servo and pay Module for a new Servo.
-4. Sacrifice the countered Servo to Phyrexian Altar; repeat. Each Mutagen activation waits for your main phase and an empty stack.
-
-Results:
-- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
-- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
-- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
-
-Classification: Unbounded resource loop.
-
-Audit Notes:
-- Extra starter body (artifact for KCI), untapped Ooze, a targetable graveyard card, [[symbol:2]] seed. Mutagen activations only in own main phase with stack empty. Two generated and two spent: neutral.
-
-===endpanel
-===endaccordion
-
 <a id="c120"></a>
 ===accordion
 ===panel: C120: Marionette Apprentice + Nim Deathmantle + Phyrexian Altar + Pitiless Plunderer
@@ -3777,458 +2645,1161 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-<a id="t001"></a>
+<a id="c137"></a>
 ===accordion
-===panel: T001: Tarrian's Soulcleaver + Animation Module + Ashnod's Altar
+===panel: C137: Myr Retriever + Junk Diver + Ashnod's Altar + Cloud Key
 
 [[symbol:c]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
+- [[Myr Retriever]]
+- [[Junk Diver]]
+- [[Ashnod's Altar]]
+- [[Cloud Key]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Cloud Key]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Junk Diver]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Cloud Key has Artifact (or Creature) chosen.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Junk Diver]] with its death trigger and return that card to your hand.
+2. Cast [[Junk Diver]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Junk Diver]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N001. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c138"></a>
+===accordion
+===panel: C138: Myr Retriever + Junk Diver + Ashnod's Altar + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Junk Diver]]
+- [[Ashnod's Altar]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Foundry Inspector]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Junk Diver]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Junk Diver]] with its death trigger and return that card to your hand.
+2. Cast [[Junk Diver]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Junk Diver]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N002. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c139"></a>
+===accordion
+===panel: C139: Myr Retriever + Junk Diver + Ashnod's Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Junk Diver]]
+- [[Ashnod's Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Semblance Anvil]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Junk Diver]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Junk Diver]] with its death trigger and return that card to your hand.
+2. Cast [[Junk Diver]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Junk Diver]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:0]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 3 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N003. Two sacrifices generate 4; two casts cost 1; net 3 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c140"></a>
+===accordion
+===panel: C140: Myr Retriever + Junk Diver + Krark-Clan Ironworks + Cloud Key
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Junk Diver]]
+- [[Krark-Clan Ironworks]]
+- [[Cloud Key]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Cloud Key]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Junk Diver]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Cloud Key has Artifact (or Creature) chosen.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Junk Diver]] with its death trigger and return that card to your hand.
+2. Cast [[Junk Diver]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Junk Diver]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N004. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c141"></a>
+===accordion
+===panel: C141: Myr Retriever + Junk Diver + Krark-Clan Ironworks + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Junk Diver]]
+- [[Krark-Clan Ironworks]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Foundry Inspector]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Junk Diver]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Junk Diver]] with its death trigger and return that card to your hand.
+2. Cast [[Junk Diver]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Junk Diver]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N005. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c142"></a>
+===accordion
+===panel: C142: Myr Retriever + Junk Diver + Krark-Clan Ironworks + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Junk Diver]]
+- [[Krark-Clan Ironworks]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Semblance Anvil]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Junk Diver]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Junk Diver]] with its death trigger and return that card to your hand.
+2. Cast [[Junk Diver]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Junk Diver]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:0]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 3 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N006. Two sacrifices generate 4; two casts cost 1; net 3 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c143"></a>
+===accordion
+===panel: C143: Myr Retriever + Junk Diver + Phyrexian Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Junk Diver]]
+- [[Phyrexian Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Phyrexian Altar]] and [[Semblance Anvil]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Junk Diver]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Phyrexian Altar]], adding one mana of any color. Target [[Junk Diver]] with its death trigger and return that card to your hand.
+2. Cast [[Junk Diver]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Junk Diver]] to [[Phyrexian Altar]], adding one mana of any color. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:0]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much mana of chosen colors (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N007. Two sacrifices generate 2; two casts cost 1; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c144"></a>
+===accordion
+===panel: C144: Myr Retriever + Workshop Assistant + Ashnod's Altar + Cloud Key
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Workshop Assistant]]
+- [[Ashnod's Altar]]
+- [[Cloud Key]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Cloud Key]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Cloud Key has Artifact (or Creature) chosen.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N008. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c145"></a>
+===accordion
+===panel: C145: Myr Retriever + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Workshop Assistant]]
+- [[Ashnod's Altar]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Foundry Inspector]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N009. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c146"></a>
+===accordion
+===panel: C146: Myr Retriever + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Workshop Assistant]]
+- [[Ashnod's Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Semblance Anvil]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:0]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 3 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N010. Two sacrifices generate 4; two casts cost 1; net 3 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c147"></a>
+===accordion
+===panel: C147: Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Workshop Assistant]]
+- [[Krark-Clan Ironworks]]
+- [[Cloud Key]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Cloud Key]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Cloud Key has Artifact (or Creature) chosen.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N011. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c148"></a>
+===accordion
+===panel: C148: Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Workshop Assistant]]
+- [[Krark-Clan Ironworks]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Foundry Inspector]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N012. Two sacrifices generate 4; two casts cost 3; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c149"></a>
+===accordion
+===panel: C149: Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Workshop Assistant]]
+- [[Krark-Clan Ironworks]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Semblance Anvil]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:0]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 3 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N013. Two sacrifices generate 4; two casts cost 1; net 3 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c150"></a>
+===accordion
+===panel: C150: Myr Retriever + Workshop Assistant + Phyrexian Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Myr Retriever]]
+- [[Workshop Assistant]]
+- [[Phyrexian Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Phyrexian Altar]] and [[Semblance Anvil]] on the battlefield.
+- [[Myr Retriever]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Myr Retriever]] to [[Phyrexian Altar]], adding one mana of any color. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Phyrexian Altar]], adding one mana of any color. Return [[Myr Retriever]] with its death trigger.
+4. Cast [[Myr Retriever]] for [[symbol:0]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much mana of chosen colors (net 1 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N014. Two sacrifices generate 2; two casts cost 1; net 1 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c151"></a>
+===accordion
+===panel: C151: Junk Diver + Workshop Assistant + Ashnod's Altar + Cloud Key
+
+[[symbol:c]]
+
+Cards Required:
+- [[Junk Diver]]
+- [[Workshop Assistant]]
+- [[Ashnod's Altar]]
+- [[Cloud Key]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Cloud Key]] on the battlefield.
+- [[Junk Diver]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Cloud Key has Artifact (or Creature) chosen.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Junk Diver]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Junk Diver]] with its death trigger.
+4. Cast [[Junk Diver]] for [[symbol:2]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Mana-neutral: no accumulating mana.
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N015. Two sacrifices generate 4; two casts cost 4; net 0 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c152"></a>
+===accordion
+===panel: C152: Junk Diver + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Junk Diver]]
+- [[Workshop Assistant]]
+- [[Ashnod's Altar]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Foundry Inspector]] on the battlefield.
+- [[Junk Diver]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Junk Diver]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Junk Diver]] with its death trigger.
+4. Cast [[Junk Diver]] for [[symbol:2]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Mana-neutral: no accumulating mana.
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N016. Two sacrifices generate 4; two casts cost 4; net 0 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c153"></a>
+===accordion
+===panel: C153: Junk Diver + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Junk Diver]]
+- [[Workshop Assistant]]
+- [[Ashnod's Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Ashnod's Altar]] and [[Semblance Anvil]] on the battlefield.
+- [[Junk Diver]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Junk Diver]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Ashnod's Altar]], adding [[symbol:c]][[symbol:c]]. Return [[Junk Diver]] with its death trigger.
+4. Cast [[Junk Diver]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 2 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N017. Two sacrifices generate 4; two casts cost 2; net 2 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c154"></a>
+===accordion
+===panel: C154: Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+
+[[symbol:c]]
+
+Cards Required:
+- [[Junk Diver]]
+- [[Workshop Assistant]]
+- [[Krark-Clan Ironworks]]
+- [[Cloud Key]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Cloud Key]] on the battlefield.
+- [[Junk Diver]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Cloud Key has Artifact (or Creature) chosen.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Junk Diver]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Junk Diver]] with its death trigger.
+4. Cast [[Junk Diver]] for [[symbol:2]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Mana-neutral: no accumulating mana.
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N018. Two sacrifices generate 4; two casts cost 4; net 0 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c155"></a>
+===accordion
+===panel: C155: Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Junk Diver]]
+- [[Workshop Assistant]]
+- [[Krark-Clan Ironworks]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Foundry Inspector]] on the battlefield.
+- [[Junk Diver]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Junk Diver]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:2]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Junk Diver]] with its death trigger.
+4. Cast [[Junk Diver]] for [[symbol:2]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Mana-neutral: no accumulating mana.
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N019. Two sacrifices generate 4; two casts cost 4; net 0 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c156"></a>
+===accordion
+===panel: C156: Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Junk Diver]]
+- [[Workshop Assistant]]
+- [[Krark-Clan Ironworks]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Krark-Clan Ironworks]] and [[Semblance Anvil]] on the battlefield.
+- [[Junk Diver]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Junk Diver]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Krark-Clan Ironworks]], adding [[symbol:c]][[symbol:c]]. Return [[Junk Diver]] with its death trigger.
+4. Cast [[Junk Diver]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Arbitrarily much colorless mana (net 2 per two casts).
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N020. Two sacrifices generate 4; two casts cost 2; net 2 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- With Walking Ballista available, accumulated mana can be converted into damage. This payoff is not counted as a new core.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="c157"></a>
+===accordion
+===panel: C157: Junk Diver + Workshop Assistant + Phyrexian Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Junk Diver]]
+- [[Workshop Assistant]]
+- [[Phyrexian Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- [[Phyrexian Altar]] and [[Semblance Anvil]] on the battlefield.
+- [[Junk Diver]] on the battlefield and [[Workshop Assistant]] in your graveyard. The reverse starting arrangement also works with appropriate seed mana.
+- Your main phase with an empty stack; both recursion targets can enter the graveyard and return to hand.
+- Semblance Anvil has an artifact or creature card imprinted; neither recycler is the imprinted card.
+- No additional mana is needed for the stated arrangement.
+
+Steps:
+1. Sacrifice [[Junk Diver]] to [[Phyrexian Altar]], adding one mana of any color. Target [[Workshop Assistant]] with its death trigger and return that card to your hand.
+2. Cast [[Workshop Assistant]] for [[symbol:1]] using the reduction; let it resolve.
+3. Sacrifice [[Workshop Assistant]] to [[Phyrexian Altar]], adding one mana of any color. Return [[Junk Diver]] with its death trigger.
+4. Cast [[Junk Diver]] for [[symbol:1]]; let it resolve. The original battlefield/graveyard arrangement is restored.
+5. Repeat, resolving each recursion trigger before the next cast.
+
+Results:
+- Arbitrarily many artifact-creature entries, deaths, sacrifices, graveyard-to-hand returns and spell casts.
+- Mana-neutral: no accumulating mana.
+
+Classification: Unbounded resource loop
+
+Audit Notes:
+- Previous audit ID: N021. Two sacrifices generate 2; two casts cost 2; net 0 per restored cycle.
+- Both recyclers can return the other regardless of mana value. They cannot return themselves with their own death trigger.
+- Keep Tecton off the battlefield for the unrestricted version, or account for every mandatory draw. Do not assume Out of the Tombs can replace those draws without disrupting the intended recursion targets.
+- Ultron the Annihilator, Marionette Apprentice or Zulaport Cutthroat can provide separate lethal payoff extensions when kept on the battlefield.
+
+===endpanel
+===endaccordion
+
+===endpanel
+===endaccordion
+
+===accordion
+===panel: Tecton / Out of the Tombs configurations
+
+**8 active outlet configurations.** Tecton is commander; the recyclable nontoken creature is an additional required resource. Keep Tecton on the battlefield, and resolve each mandatory draw replacement before continuing.
+
+<a id="t001"></a>
+===accordion
+===panel: T001: Tecton, Malignant Ruin + Out of the Tombs + Ashnod's Altar
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
 - [[Ashnod's Altar]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver already equipped to a surviving creature, plus another creature. Equip costs [[symbol:2]]; no extra loop seed mana.
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Sacrifice starter to Altar for [[symbol:2]]; Soulcleaver puts a counter on its host.
-2. Pay [[symbol:1]] to Module to make a Servo.
-3. Sacrifice Servo and repeat.
-4. Do not sacrifice the host.
+1. Sacrifice the returned nontoken creature to Ashnod's Altar for {C}{C}.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Net [[symbol:c]] per cycle; unbounded counters, artifact-creature entries/deaths. Ultron makes this lethal.
+- Infinite colorless mana (+2 per cycle).
 
 Classification: Unbounded resource loop.
 
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
 
 <a id="t002"></a>
 ===accordion
-===panel: T002: Tarrian's Soulcleaver + Animation Module + Krark-Clan Ironworks
+===panel: T002: Tecton, Malignant Ruin + Out of the Tombs + Krark-Clan Ironworks
 
-[[symbol:c]]
+[[symbol:b]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
 - [[Krark-Clan Ironworks]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver already equipped to a surviving creature, plus another artifact (not necessarily a creature).
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken artifact creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Sacrifice starter artifact to KCI for [[symbol:2]]; put a counter on the host and pay Module [[symbol:1]] for Servo.
-2. Sacrifice Servo to KCI and repeat.
+1. Sacrifice the returned nontoken artifact creature to Krark-Clan Ironworks for {C}{C}.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Net [[symbol:c]] per cycle; unbounded counters and artifact deaths. Ultron makes this lethal.
+- Infinite colorless mana (+2 per cycle).
 
 Classification: Unbounded resource loop.
 
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
 
 <a id="t003"></a>
 ===accordion
-===panel: T003: Tarrian's Soulcleaver + Animation Module + Phyrexian Altar
+===panel: T003: Tecton, Malignant Ruin + Out of the Tombs + Phyrexian Altar
 
-[[symbol:c]]
+[[symbol:b]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
 - [[Phyrexian Altar]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver already equipped to a surviving creature, plus another creature.
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Sacrifice starter for one mana.
-2. Resolve Soulcleaver counter, spend that mana on Module for Servo.
-3. Sacrifice Servo for one and repeat.
+1. Sacrifice the returned nontoken creature to Phyrexian Altar for one mana of any color.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Mana-neutral; unbounded counters and artifact-creature deaths, not surplus colored mana. Ultron makes this lethal.
+- Infinite mana of chosen colors (+1 per cycle).
 
 Classification: Unbounded resource loop.
 
-
-Optional Payoff:
-- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
-- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
-- This is an optional finishing extension, not another independently counted core configuration.
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
 
 <a id="t004"></a>
 ===accordion
-===panel: T004: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Altar of Dementia
+===panel: T004: Tecton, Malignant Ruin + Out of the Tombs + Altar of Dementia
 
 [[symbol:b]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
 - [[Altar of Dementia]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to a surviving host and extra creature. Keep Plunderer and any creature outlet alive.
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Sacrifice fodder through the outlet.
-2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
-3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
-4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
-5. Sacrifice the Servo and repeat.
+1. Sacrifice the returned nontoken creature to Altar of Dementia, targeting a player. The mill effect is bounded by that player's library.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Mana-neutral; growing host counters and repeatable artifact deaths. Mills one per Servo; mill alone does not immediately eliminate a player. Ultron also supplies lethal drain.
+- Arbitrarily many creature ETBs and deaths; finite mill of a chosen player.
 
-Classification: Unbounded resource loop.
+Classification: Unbounded loop with finite library-dependent output.
+
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
 
 <a id="t005"></a>
 ===accordion
-===panel: T005: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Blasting Station
+===panel: T005: Tecton, Malignant Ruin + Out of the Tombs + Carrion Feeder
 
 [[symbol:b]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Blasting Station]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
+- [[Carrion Feeder]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to a surviving host and extra creature. Keep Plunderer and any creature outlet alive. Station starts untapped.
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Sacrifice fodder through the outlet.
-2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
-3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
-4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
-5. Sacrifice the Servo and repeat.
-6. Its entry untaps the Station.
+1. Sacrifice the returned nontoken creature to Carrion Feeder; put a +1/+1 counter on Carrion Feeder.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Mana-neutral; growing host counters and repeatable artifact deaths. One direct damage per Servo, directly lethal. Ultron also supplies lethal drain.
+- Arbitrarily many +1/+1 counters on Carrion Feeder and creature ETBs/deaths.
 
 Classification: Unbounded resource loop.
+
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
 
 <a id="t006"></a>
 ===accordion
-===panel: T006: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Grinding Station
+===panel: T006: Tecton, Malignant Ruin + Out of the Tombs + Arcbound Ravager
 
 [[symbol:b]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Grinding Station]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
+- [[Arcbound Ravager]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to a surviving host and extra artifact creature. Keep Plunderer and any creature outlet alive. Station starts untapped.
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken artifact creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Sacrifice fodder through the outlet.
-2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
-3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
-4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
-5. Sacrifice the Servo and repeat.
-6. Its entry untaps the Station.
+1. Sacrifice the returned nontoken artifact creature to Arcbound Ravager; put a +1/+1 counter on Ravager.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Mana-neutral; growing host counters and repeatable artifact deaths. Mills three per Servo; mill alone does not immediately eliminate a player. Ultron also supplies lethal drain.
+- Arbitrarily many +1/+1 counters on Arcbound Ravager and artifact-creature ETBs/deaths.
 
 Classification: Unbounded resource loop.
+
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
 
 <a id="t007"></a>
 ===accordion
-===panel: T007: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
+===panel: T007: Tecton, Malignant Ruin + Out of the Tombs + Blasting Station
 
 [[symbol:b]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-- [[Umbral Collar Zealot]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
+- [[Blasting Station]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to a surviving host and extra creature. Keep Plunderer and any creature outlet alive.
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Sacrifice fodder through the outlet.
-2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
-3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
-4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
-5. Sacrifice the Servo and repeat.
+1. Tap Blasting Station and sacrifice the returned nontoken creature to deal 1 damage. Its return to the battlefield triggers Station to untap.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Mana-neutral; growing host counters and repeatable artifact deaths. Repeated surveil events, with finite library card access. Ultron also supplies lethal drain.
+- Arbitrarily large damage to any targets and creature ETBs/deaths.
 
 Classification: Unbounded resource loop.
 
-===endpanel
-===endaccordion
-
-<a id="t008"></a>
-===accordion
-===panel: T008: Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Zulaport Cutthroat
-
-[[symbol:b]]
-
-Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
-- [[Warren Soultrader]]
-- [[Zulaport Cutthroat]]
-
-Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to a surviving host (the drain creature can be the host), an extra creature, and life >= 2.
-
-Steps:
-1. Pay one life and sacrifice fodder to Warren.
-2. Resolve the death-drain life gain, then Warren creates Treasure.
-3. Use Treasure to pay the Module trigger generated by Soulcleaver putting a counter on the host.
-4. Make a Servo and repeat.
-5. Decline extra Module payments from Treasure deaths.
-
-Results:
-- Life- and mana-neutral, unbounded deaths/counters; directly lethal drain. No ongoing card draws.
-
-Classification: Unbounded resource loop.
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
 
 <a id="t009"></a>
 ===accordion
-===panel: T009: Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Sephiroth, Fabled SOLDIER
+===panel: T009: Tecton, Malignant Ruin + Out of the Tombs + Umbral Collar Zealot
 
 [[symbol:b]]
 
 Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Animation Module]]
-- [[Warren Soultrader]]
-- [[Sephiroth, Fabled SOLDIER]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
+- [[Umbral Collar Zealot]]
 
 Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to a surviving host (the drain creature can be the host), an extra creature, and life >= 2.
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
 
 Steps:
-1. Pay one life and sacrifice fodder to Warren.
-2. Resolve the death-drain life gain, then Warren creates Treasure.
-3. Use Treasure to pay the Module trigger generated by Soulcleaver putting a counter on the host.
-4. Make a Servo and repeat.
-5. Decline extra Module payments from Treasure deaths.
-6. The real Sephiroth transforms after the fourth death-trigger resolution; its emblem continues the drain.
-7. Decline its optional ETB sacrifice.
+1. Sacrifice the returned nontoken creature to Umbral Collar Zealot using its sacrifice ability, without requiring it to tap or consume mana each iteration.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
 
 Results:
-- Life- and mana-neutral, unbounded deaths/counters; directly lethal drain. No ongoing card draws.
+- Arbitrarily many sacrifice events and associated Zealot effects.
 
 Classification: Unbounded resource loop.
 
-===endpanel
-===endaccordion
-
-<a id="t010"></a>
-===accordion
-===panel: T010: Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + Pitiless Plunderer + Warren Soultrader
-
-[[symbol:b]]
-
-Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Walking Ballista]]
-- [[Gravecrawler]]
-- [[Pitiless Plunderer]]
-- [[Warren Soultrader]]
-
-Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Equip Soulcleaver to Ballista. Ballista has >= 2 counters; Gravecrawler is on battlefield. Warren remains as the additional Zombie; do not use its sacrifice ability. Ballista has no damage marked or toughness reduction.
-
-Steps:
-1. Remove one Ballista counter to kill the 2/1 Gravecrawler.
-2. Ballista retains at least one counter while the damage resolves.
-3. Gravecrawler death gives one Soulcleaver counter and Plunderer gives a Treasure.
-4. Sacrifice Treasure for [[symbol:b]], causing another Soulcleaver counter on Ballista.
-5. Recast Gravecrawler for [[symbol:b]].
-6. Each cycle gains one Ballista counter; spend surplus counters to damage opponents, maintaining the two-counter starting buffer.
-
-Results:
-- Direct lethal Ballista damage; mana-neutral, net one counter per cycle before spending surplus. Warren is explicitly required here to avoid using Carrion Feeder, whose Gravecrawler/Plunderer engine would make the equipment line a redundant extension.
-
-Classification: Unbounded resource loop.
-
-===endpanel
-===endaccordion
-
-<a id="t011"></a>
-===accordion
-===panel: T011: Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + The Ghoul, Gunslinger
-
-[[symbol:b]]
-
-Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Walking Ballista]]
-- [[Gravecrawler]]
-- [[The Ghoul, Gunslinger]]
-
-Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Equip Soulcleaver to Ballista with >= 2 counters, no damage/toughness reduction; Gravecrawler on battlefield. The Ghoul remains as the other Zombie.
-
-Steps:
-1. Shoot Gravecrawler for one, leaving a counter on Ballista.
-2. Resolve Soulcleaver for +1.
-3. The Ghoul death trigger targets you, adds two rad counters and creates Treasure.
-4. Sacrifice it for [[symbol:b]], giving Ballista another Soulcleaver counter; recast Gravecrawler.
-5. Gain one spare Ballista counter each cycle and spend it on opponents while keeping two for the next cycle.
-
-Results:
-- Direct lethal Ballista damage; mana-neutral; accumulate two rad counters per cycle. The Ghoul supplies both Zombie permission and Treasure, so Plunderer is unnecessary.
-
-Classification: Unbounded resource loop.
-
-===endpanel
-===endaccordion
-
-<a id="t012"></a>
-===accordion
-===panel: T012: Tarrian's Soulcleaver + Walking Ballista + Pitiless Plunderer + Stridehangar Automaton
-
-[[symbol:b]]
-
-Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Walking Ballista]]
-- [[Pitiless Plunderer]]
-- [[Stridehangar Automaton]]
-
-Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Equip Soulcleaver to Ballista with >= 3 counters and no damage/toughness reduction; control an extra Thopter. Stridehangar makes this Thopter 2/2, not 1/1.
-
-Steps:
-1. Spend TWO Ballista counters to deal two damage to the Thopter, keeping at least one counter on Ballista throughout.
-2. Its death gives Ballista +1 and creates a Plunderer Treasure plus replacement Thopter through Stridehangar.
-3. Sacrifice Treasure for mana, giving Ballista another +1.
-4. Ballista is back to three counters, with one new mana and a replacement Thopter.
-5. Repeat to generate arbitrary mana.
-6. Spend [[symbol:4]] at a time to add extra Ballista counters, then shoot opponents while preserving the three-counter loop buffer.
-
-Results:
-- Net one mana of any color per cycle; directly lethal via Ballista after converting surplus mana to counters. Three-counter minimum accounts for the Thopter anthem and state-based deaths.
-
-Classification: Unbounded resource loop.
-
-===endpanel
-===endaccordion
-
-<a id="t013"></a>
-===accordion
-===panel: T013: Tarrian's Soulcleaver + Walking Ballista + Animation Module + Pitiless Plunderer
-
-[[symbol:b]]
-
-Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Walking Ballista]]
-- [[Animation Module]]
-- [[Pitiless Plunderer]]
-
-Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to Ballista with >= 2 counters, no damage/toughness reduction; another 1/1 Servo to start. If no Servo exists, Module can add a counter to Ballista for [[symbol:3]], then pay [[symbol:1]] to its trigger to create one as a separate setup step.
-
-Steps:
-1. Remove one Ballista counter to kill the Servo, retaining at least one counter.
-2. Order Plunderer above Soulcleaver so Treasure is ready.
-3. Soulcleaver adds one counter; pay the resulting Module trigger with Treasure to create a replacement Servo.
-4. Sacrificing Treasure causes a second Soulcleaver counter: decline its extra Module payment.
-5. Ballista gains two counters while spending one per Servo, for net one.
-6. Spend surplus counters to damage opponents while preserving the two-counter buffer.
-
-Results:
-- Mana-neutral; direct lethal Ballista damage, with one net counter per cycle before spending surplus. Ballista supplies the otherwise-missing sacrifice/removal outlet, so this does not contain one of T001–T009 as a smaller named subset.
-
-Classification: Unbounded resource loop.
-
-===endpanel
-===endaccordion
-
-<a id="t014"></a>
-===accordion
-===panel: T014: Tarrian's Soulcleaver + Walking Ballista + Tortured Existence + Imotekh the Stormlord + Pitiless Plunderer
-
-[[symbol:b]]
-
-Cards Required:
-- [[Tarrian's Soulcleaver]]
-- [[Walking Ballista]]
-- [[Tortured Existence]]
-- [[Imotekh the Stormlord]]
-- [[Pitiless Plunderer]]
-
-Prerequisites:
-- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
-- Soulcleaver equipped to Ballista with >= 3 counters, no damage/toughness reduction. Two other artifact creature cards alternate hand/graveyard; [[symbol:b]] seed. Imotekh and Plunderer survive.
-
-Steps:
-1. Pay [[symbol:b]] to Tortured Existence, discarding one artifact creature card to return the other.
-2. Imotekh creates two 2/2 Necrons.
-3. Shoot the first Necron twice, retaining a Ballista counter; its death gives +1 counter and a Treasure.
-4. Sacrifice that Treasure for mana, restoring another counter.
-5. Ballista is back to at least three.
-6. Repeat for the second Necron.
-7. Two Treasure mana were made; reserve [[symbol:b]] for the next exchange and keep one surplus.
-8. The two fuel cards have exchanged zones, so the exchange can repeat.
-9. Convert surplus mana through Ballista’s [[symbol:4]] ability to more counters and damage opponents while retaining the three-counter buffer.
-
-Results:
-- Net one mana of any color per artifact-card exchange; direct lethal Ballista damage after mana conversion. This is a Ballista outlet variant of the Tortured Existence/Imotekh resource architecture.
-
-Classification: Unbounded resource loop.
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. Out of the Tombs makes you lose if no creature card can be returned for a replacement draw. Return is not a cast. Avoid extra sacrifices/draws without sufficient returnable bodies.
 
 ===endpanel
 ===endaccordion
@@ -4239,7 +3810,7 @@ Classification: Unbounded resource loop.
 ===accordion
 ===panel: Card Index
 
-Active configurations only; archived configurations are excluded.
+Active configurations only, alphabetically sorted by named required card; generic fodder and optional payoffs are not indexed. For Sidisi and Vile Entomber, see [assembly routes](appendix.md#a001).
 
 ===accordion
 ===panel: Aetherflux Reservoir
@@ -4260,37 +3831,7 @@ Active configurations only; archived configurations are excluded.
 - [C006](#c006): Pitiless Plunderer + Altar of Dementia + Stridehangar Automaton
 - [C052](#c052): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Altar of Dementia
 - [C053](#c053): Out of the Tombs + Skullclamp + Pitiless Plunderer + Altar of Dementia
-- [C115](#c115): Super Shredder + Animation Module + Pitiless Plunderer + Altar of Dementia
-- [T004](#t004): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Altar of Dementia
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Animation Module
-
-- [C106](#c106): Animation Module + Pitiless Plunderer + Carrion Feeder
-- [C107](#c107): Animation Module + Ashnod's Altar + Super Shredder
-- [C108](#c108): Animation Module + Phyrexian Altar + Super Shredder
-- [C109](#c109): Animation Module + Pitiless Plunderer + Arcbound Ravager
-- [C110](#c110): Animation Module + Krark-Clan Ironworks + Super Shredder
-- [C113](#c113): The Ooze + Animation Module + Ashnod's Altar
-- [C114](#c114): The Ooze + Animation Module + Krark-Clan Ironworks
-- [C115](#c115): Super Shredder + Animation Module + Pitiless Plunderer + Altar of Dementia
-- [C116](#c116): Super Shredder + Animation Module + Pitiless Plunderer + Blasting Station
-- [C117](#c117): Super Shredder + Animation Module + Pitiless Plunderer + Grinding Station
-- [C118](#c118): Super Shredder + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-- [C119](#c119): The Ooze + Animation Module + Pitiless Plunderer + Phyrexian Altar
-- [T001](#t001): Tarrian's Soulcleaver + Animation Module + Ashnod's Altar
-- [T002](#t002): Tarrian's Soulcleaver + Animation Module + Krark-Clan Ironworks
-- [T003](#t003): Tarrian's Soulcleaver + Animation Module + Phyrexian Altar
-- [T004](#t004): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Altar of Dementia
-- [T005](#t005): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Blasting Station
-- [T006](#t006): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Grinding Station
-- [T007](#t007): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-- [T008](#t008): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Zulaport Cutthroat
-- [T009](#t009): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Sephiroth, Fabled SOLDIER
-- [T013](#t013): Tarrian's Soulcleaver + Walking Ballista + Animation Module + Pitiless Plunderer
+- [T004](#t004): Tecton, Malignant Ruin + Out of the Tombs + Altar of Dementia
 
 ===endpanel
 ===endaccordion
@@ -4300,7 +3841,7 @@ Active configurations only; archived configurations are excluded.
 
 - [C007](#c007): Pitiless Plunderer + Stridehangar Automaton + Arcbound Ravager
 - [C055](#c055): Out of the Tombs + Skullclamp + Pitiless Plunderer + Arcbound Ravager
-- [C109](#c109): Animation Module + Pitiless Plunderer + Arcbound Ravager
+- [T006](#t006): Tecton, Malignant Ruin + Out of the Tombs + Arcbound Ravager
 
 ===endpanel
 ===endaccordion
@@ -4308,7 +3849,6 @@ Active configurations only; archived configurations are excluded.
 ===accordion
 ===panel: Ashnod's Altar
 
-- [C008](#c008): Dross Scorpion + Retrofitter Foundry + Ashnod's Altar
 - [C009](#c009): Gravecrawler + Pitiless Plunderer + Ashnod's Altar
 - [C010](#c010): The Ghoul, Gunslinger + Gravecrawler + Ashnod's Altar
 - [C011](#c011): Imotekh the Stormlord + Nim Deathmantle + Ashnod's Altar
@@ -4317,20 +3857,22 @@ Active configurations only; archived configurations are excluded.
 - [C015](#c015): Out of the Tombs + Skullclamp + Ashnod's Altar
 - [C016](#c016): Pitiless Plunderer + Ashnod's Altar + Stridehangar Automaton
 - [C017](#c017): The Ooze + Stridehangar Automaton + Ashnod's Altar
-- [C057](#c057): Scrap Trawler + Myr Retriever + Ashnod's Altar + Cloud Key
-- [C058](#c058): Scrap Trawler + Myr Retriever + Ashnod's Altar + Foundry Inspector
 - [C059](#c059): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Junk Diver
 - [C060](#c060): Glaring Fleshraker + Ashnod's Altar + Junk Diver + Workshop Assistant
-- [C061](#c061): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Scrap Trawler
 - [C062](#c062): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Workshop Assistant
 - [C064](#c064): Imotekh the Stormlord + Junk Diver + Myr Retriever + Ashnod's Altar
 - [C065](#c065): Imotekh the Stormlord + Junk Diver + Workshop Assistant + Ashnod's Altar
-- [C066](#c066): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Ashnod's Altar
 - [C067](#c067): Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Ashnod's Altar
-- [C068](#c068): Scrap Trawler + Myr Retriever + Ashnod's Altar + Semblance Anvil
-- [C107](#c107): Animation Module + Ashnod's Altar + Super Shredder
-- [C113](#c113): The Ooze + Animation Module + Ashnod's Altar
-- [T001](#t001): Tarrian's Soulcleaver + Animation Module + Ashnod's Altar
+- [C137](#c137): Myr Retriever + Junk Diver + Ashnod's Altar + Cloud Key
+- [C138](#c138): Myr Retriever + Junk Diver + Ashnod's Altar + Foundry Inspector
+- [C139](#c139): Myr Retriever + Junk Diver + Ashnod's Altar + Semblance Anvil
+- [C144](#c144): Myr Retriever + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C145](#c145): Myr Retriever + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C146](#c146): Myr Retriever + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [C151](#c151): Junk Diver + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C152](#c152): Junk Diver + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C153](#c153): Junk Diver + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [T001](#t001): Tecton, Malignant Ruin + Out of the Tombs + Ashnod's Altar
 
 ===endpanel
 ===endaccordion
@@ -4343,8 +3885,7 @@ Active configurations only; archived configurations are excluded.
 - [C020](#c020): Pitiless Plunderer + Blasting Station + Stridehangar Automaton
 - [C070](#c070): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Blasting Station
 - [C104](#c104): Out of the Tombs + Skullclamp + Pitiless Plunderer + Blasting Station + Stitcher's Supplier
-- [C116](#c116): Super Shredder + Animation Module + Pitiless Plunderer + Blasting Station
-- [T005](#t005): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Blasting Station
+- [T007](#t007): Tecton, Malignant Ruin + Out of the Tombs + Blasting Station
 
 ===endpanel
 ===endaccordion
@@ -4365,7 +3906,7 @@ Active configurations only; archived configurations are excluded.
 - [C023](#c023): Pitiless Plunderer + Stridehangar Automaton + Carrion Feeder
 - [C072](#c072): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Carrion Feeder
 - [C073](#c073): Out of the Tombs + Skullclamp + Pitiless Plunderer + Carrion Feeder
-- [C106](#c106): Animation Module + Pitiless Plunderer + Carrion Feeder
+- [T005](#t005): Tecton, Malignant Ruin + Out of the Tombs + Carrion Feeder
 
 ===endpanel
 ===endaccordion
@@ -4374,9 +3915,7 @@ Active configurations only; archived configurations are excluded.
 ===panel: Clock of Omens
 
 - [C024](#c024): Imotekh the Stormlord + Clock of Omens + Tortured Existence
-- [C025](#c025): Retrofitter Foundry + Clock of Omens + Stridehangar Automaton
 - [C026](#c026): The Ooze + Clock of Omens + Stridehangar Automaton
-- [C075](#c075): The Ooze + Clock of Omens + Stridehangar Automaton + Grinding Station
 
 ===endpanel
 ===endaccordion
@@ -4385,18 +3924,12 @@ Active configurations only; archived configurations are excluded.
 ===panel: Cloud Key
 
 - [C027](#c027): Sensei's Divining Top + Mystic Forge + Cloud Key
-- [C057](#c057): Scrap Trawler + Myr Retriever + Ashnod's Altar + Cloud Key
-- [C077](#c077): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Cloud Key
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Dross Scorpion
-
-- [C008](#c008): Dross Scorpion + Retrofitter Foundry + Ashnod's Altar
-- [C028](#c028): Dross Scorpion + Retrofitter Foundry + Krark-Clan Ironworks
-- [C029](#c029): Retrofitter Foundry + Dross Scorpion + Stridehangar Automaton
+- [C137](#c137): Myr Retriever + Junk Diver + Ashnod's Altar + Cloud Key
+- [C140](#c140): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Cloud Key
+- [C144](#c144): Myr Retriever + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C147](#c147): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+- [C151](#c151): Junk Diver + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C154](#c154): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
 
 ===endpanel
 ===endaccordion
@@ -4405,8 +3938,12 @@ Active configurations only; archived configurations are excluded.
 ===panel: Foundry Inspector
 
 - [C030](#c030): Sensei's Divining Top + Foundry Inspector + Mystic Forge
-- [C058](#c058): Scrap Trawler + Myr Retriever + Ashnod's Altar + Foundry Inspector
-- [C080](#c080): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Foundry Inspector
+- [C138](#c138): Myr Retriever + Junk Diver + Ashnod's Altar + Foundry Inspector
+- [C141](#c141): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Foundry Inspector
+- [C145](#c145): Myr Retriever + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C148](#c148): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+- [C152](#c152): Junk Diver + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C155](#c155): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
 
 ===endpanel
 ===endaccordion
@@ -4417,11 +3954,9 @@ Active configurations only; archived configurations are excluded.
 - [C031](#c031): Sensei's Divining Top + Glaring Fleshraker + Mystic Forge
 - [C059](#c059): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Junk Diver
 - [C060](#c060): Glaring Fleshraker + Ashnod's Altar + Junk Diver + Workshop Assistant
-- [C061](#c061): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Scrap Trawler
 - [C062](#c062): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Workshop Assistant
 - [C083](#c083): Glaring Fleshraker + Myr Retriever + Junk Diver + Krark-Clan Ironworks
 - [C084](#c084): Glaring Fleshraker + Junk Diver + Workshop Assistant + Krark-Clan Ironworks
-- [C085](#c085): Glaring Fleshraker + Myr Retriever + Scrap Trawler + Krark-Clan Ironworks
 - [C086](#c086): Glaring Fleshraker + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
 
 ===endpanel
@@ -4445,19 +3980,6 @@ Active configurations only; archived configurations are excluded.
 - [C034](#c034): The Ghoul, Gunslinger + Gravecrawler + Umbral Collar Zealot
 - [C035](#c035): Warren Soultrader + Gravecrawler + Zulaport Cutthroat
 - [C121](#c121): Marionette Apprentice + Warren Soultrader + Gravecrawler
-- [T010](#t010): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + Pitiless Plunderer + Warren Soultrader
-- [T011](#t011): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + The Ghoul, Gunslinger
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Grinding Station
-
-- [C036](#c036): Pitiless Plunderer + Stridehangar Automaton + Grinding Station
-- [C075](#c075): The Ooze + Clock of Omens + Stridehangar Automaton + Grinding Station
-- [C117](#c117): Super Shredder + Animation Module + Pitiless Plunderer + Grinding Station
-- [T006](#t006): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Grinding Station
 
 ===endpanel
 ===endaccordion
@@ -4472,15 +3994,12 @@ Active configurations only; archived configurations are excluded.
 - [C052](#c052): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Altar of Dementia
 - [C064](#c064): Imotekh the Stormlord + Junk Diver + Myr Retriever + Ashnod's Altar
 - [C065](#c065): Imotekh the Stormlord + Junk Diver + Workshop Assistant + Ashnod's Altar
-- [C066](#c066): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Ashnod's Altar
 - [C067](#c067): Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Ashnod's Altar
 - [C070](#c070): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Blasting Station
 - [C072](#c072): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Carrion Feeder
 - [C089](#c089): Imotekh the Stormlord + Junk Diver + Myr Retriever + Krark-Clan Ironworks
 - [C090](#c090): Imotekh the Stormlord + Junk Diver + Workshop Assistant + Krark-Clan Ironworks
-- [C091](#c091): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Krark-Clan Ironworks
 - [C092](#c092): Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
-- [T014](#t014): Tarrian's Soulcleaver + Walking Ballista + Tortured Existence + Imotekh the Stormlord + Pitiless Plunderer
 
 ===endpanel
 ===endaccordion
@@ -4496,7 +4015,20 @@ Active configurations only; archived configurations are excluded.
 - [C084](#c084): Glaring Fleshraker + Junk Diver + Workshop Assistant + Krark-Clan Ironworks
 - [C089](#c089): Imotekh the Stormlord + Junk Diver + Myr Retriever + Krark-Clan Ironworks
 - [C090](#c090): Imotekh the Stormlord + Junk Diver + Workshop Assistant + Krark-Clan Ironworks
-- [C105](#c105): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver
+- [C137](#c137): Myr Retriever + Junk Diver + Ashnod's Altar + Cloud Key
+- [C138](#c138): Myr Retriever + Junk Diver + Ashnod's Altar + Foundry Inspector
+- [C139](#c139): Myr Retriever + Junk Diver + Ashnod's Altar + Semblance Anvil
+- [C140](#c140): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Cloud Key
+- [C141](#c141): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Foundry Inspector
+- [C142](#c142): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Semblance Anvil
+- [C143](#c143): Myr Retriever + Junk Diver + Phyrexian Altar + Semblance Anvil
+- [C151](#c151): Junk Diver + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C152](#c152): Junk Diver + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C153](#c153): Junk Diver + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [C154](#c154): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+- [C155](#c155): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+- [C156](#c156): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [C157](#c157): Junk Diver + Workshop Assistant + Phyrexian Altar + Semblance Anvil
 
 ===endpanel
 ===endaccordion
@@ -4504,27 +4036,27 @@ Active configurations only; archived configurations are excluded.
 ===accordion
 ===panel: Krark-Clan Ironworks
 
-- [C028](#c028): Dross Scorpion + Retrofitter Foundry + Krark-Clan Ironworks
 - [C037](#c037): Imotekh the Stormlord + Nim Deathmantle + Krark-Clan Ironworks
 - [C039](#c039): Ultron the Annihilator + Nim Deathmantle + Krark-Clan Ironworks
 - [C040](#c040): Out of the Tombs + Skullclamp + Krark-Clan Ironworks
 - [C041](#c041): Pitiless Plunderer + Stridehangar Automaton + Krark-Clan Ironworks
 - [C042](#c042): The Ooze + Stridehangar Automaton + Krark-Clan Ironworks
-- [C077](#c077): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Cloud Key
-- [C080](#c080): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Foundry Inspector
 - [C083](#c083): Glaring Fleshraker + Myr Retriever + Junk Diver + Krark-Clan Ironworks
 - [C084](#c084): Glaring Fleshraker + Junk Diver + Workshop Assistant + Krark-Clan Ironworks
-- [C085](#c085): Glaring Fleshraker + Myr Retriever + Scrap Trawler + Krark-Clan Ironworks
 - [C086](#c086): Glaring Fleshraker + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
 - [C089](#c089): Imotekh the Stormlord + Junk Diver + Myr Retriever + Krark-Clan Ironworks
 - [C090](#c090): Imotekh the Stormlord + Junk Diver + Workshop Assistant + Krark-Clan Ironworks
-- [C091](#c091): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Krark-Clan Ironworks
 - [C092](#c092): Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
-- [C094](#c094): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Semblance Anvil
-- [C105](#c105): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver
-- [C110](#c110): Animation Module + Krark-Clan Ironworks + Super Shredder
-- [C114](#c114): The Ooze + Animation Module + Krark-Clan Ironworks
-- [T002](#t002): Tarrian's Soulcleaver + Animation Module + Krark-Clan Ironworks
+- [C140](#c140): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Cloud Key
+- [C141](#c141): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Foundry Inspector
+- [C142](#c142): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Semblance Anvil
+- [C147](#c147): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+- [C148](#c148): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+- [C149](#c149): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [C154](#c154): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+- [C155](#c155): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+- [C156](#c156): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [T002](#t002): Tecton, Malignant Ruin + Out of the Tombs + Krark-Clan Ironworks
 
 ===endpanel
 ===endaccordion
@@ -4552,26 +4084,28 @@ Active configurations only; archived configurations are excluded.
 ===accordion
 ===panel: Myr Retriever
 
-- [C057](#c057): Scrap Trawler + Myr Retriever + Ashnod's Altar + Cloud Key
-- [C058](#c058): Scrap Trawler + Myr Retriever + Ashnod's Altar + Foundry Inspector
 - [C059](#c059): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Junk Diver
-- [C061](#c061): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Scrap Trawler
 - [C062](#c062): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Workshop Assistant
 - [C064](#c064): Imotekh the Stormlord + Junk Diver + Myr Retriever + Ashnod's Altar
-- [C066](#c066): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Ashnod's Altar
 - [C067](#c067): Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Ashnod's Altar
-- [C068](#c068): Scrap Trawler + Myr Retriever + Ashnod's Altar + Semblance Anvil
-- [C077](#c077): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Cloud Key
-- [C080](#c080): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Foundry Inspector
 - [C083](#c083): Glaring Fleshraker + Myr Retriever + Junk Diver + Krark-Clan Ironworks
-- [C085](#c085): Glaring Fleshraker + Myr Retriever + Scrap Trawler + Krark-Clan Ironworks
 - [C086](#c086): Glaring Fleshraker + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
 - [C089](#c089): Imotekh the Stormlord + Junk Diver + Myr Retriever + Krark-Clan Ironworks
-- [C091](#c091): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Krark-Clan Ironworks
 - [C092](#c092): Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
-- [C094](#c094): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Semblance Anvil
-- [C097](#c097): Scrap Trawler + Myr Retriever + Phyrexian Altar + Semblance Anvil
-- [C105](#c105): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver
+- [C137](#c137): Myr Retriever + Junk Diver + Ashnod's Altar + Cloud Key
+- [C138](#c138): Myr Retriever + Junk Diver + Ashnod's Altar + Foundry Inspector
+- [C139](#c139): Myr Retriever + Junk Diver + Ashnod's Altar + Semblance Anvil
+- [C140](#c140): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Cloud Key
+- [C141](#c141): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Foundry Inspector
+- [C142](#c142): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Semblance Anvil
+- [C143](#c143): Myr Retriever + Junk Diver + Phyrexian Altar + Semblance Anvil
+- [C144](#c144): Myr Retriever + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C145](#c145): Myr Retriever + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C146](#c146): Myr Retriever + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [C147](#c147): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+- [C148](#c148): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+- [C149](#c149): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [C150](#c150): Myr Retriever + Workshop Assistant + Phyrexian Altar + Semblance Anvil
 
 ===endpanel
 ===endaccordion
@@ -4614,6 +4148,14 @@ Active configurations only; archived configurations are excluded.
 - [C100](#c100): Out of the Tombs + Skullclamp + Warren Soultrader + Sephiroth, Fabled SOLDIER
 - [C101](#c101): Out of the Tombs + Skullclamp + Warren Soultrader + Zulaport Cutthroat
 - [C104](#c104): Out of the Tombs + Skullclamp + Pitiless Plunderer + Blasting Station + Stitcher's Supplier
+- [T001](#t001): Tecton, Malignant Ruin + Out of the Tombs + Ashnod's Altar
+- [T002](#t002): Tecton, Malignant Ruin + Out of the Tombs + Krark-Clan Ironworks
+- [T003](#t003): Tecton, Malignant Ruin + Out of the Tombs + Phyrexian Altar
+- [T004](#t004): Tecton, Malignant Ruin + Out of the Tombs + Altar of Dementia
+- [T005](#t005): Tecton, Malignant Ruin + Out of the Tombs + Carrion Feeder
+- [T006](#t006): Tecton, Malignant Ruin + Out of the Tombs + Arcbound Ravager
+- [T007](#t007): Tecton, Malignant Ruin + Out of the Tombs + Blasting Station
+- [T009](#t009): Tecton, Malignant Ruin + Out of the Tombs + Umbral Collar Zealot
 
 ===endpanel
 ===endaccordion
@@ -4626,12 +4168,12 @@ Active configurations only; archived configurations are excluded.
 - [C044](#c044): Out of the Tombs + Skullclamp + Phyrexian Altar
 - [C045](#c045): Pitiless Plunderer + Phyrexian Altar + Stridehangar Automaton
 - [C046](#c046): The Ooze + Stridehangar Automaton + Phyrexian Altar
-- [C097](#c097): Scrap Trawler + Myr Retriever + Phyrexian Altar + Semblance Anvil
 - [C098](#c098): Ultron the Annihilator + Nim Deathmantle + Phyrexian Altar + Pitiless Plunderer
-- [C108](#c108): Animation Module + Phyrexian Altar + Super Shredder
-- [C119](#c119): The Ooze + Animation Module + Pitiless Plunderer + Phyrexian Altar
 - [C120](#c120): Marionette Apprentice + Nim Deathmantle + Phyrexian Altar + Pitiless Plunderer
-- [T003](#t003): Tarrian's Soulcleaver + Animation Module + Phyrexian Altar
+- [C143](#c143): Myr Retriever + Junk Diver + Phyrexian Altar + Semblance Anvil
+- [C150](#c150): Myr Retriever + Workshop Assistant + Phyrexian Altar + Semblance Anvil
+- [C157](#c157): Junk Diver + Workshop Assistant + Phyrexian Altar + Semblance Anvil
+- [T003](#t003): Tecton, Malignant Ruin + Out of the Tombs + Phyrexian Altar
 
 ===endpanel
 ===endaccordion
@@ -4649,7 +4191,6 @@ Active configurations only; archived configurations are excluded.
 - [C021](#c021): Gravecrawler + Pitiless Plunderer + Carrion Feeder
 - [C023](#c023): Pitiless Plunderer + Stridehangar Automaton + Carrion Feeder
 - [C032](#c032): Gravecrawler + Pitiless Plunderer + Umbral Collar Zealot
-- [C036](#c036): Pitiless Plunderer + Stridehangar Automaton + Grinding Station
 - [C041](#c041): Pitiless Plunderer + Stridehangar Automaton + Krark-Clan Ironworks
 - [C045](#c045): Pitiless Plunderer + Phyrexian Altar + Stridehangar Automaton
 - [C047](#c047): Pitiless Plunderer + Umbral Collar Zealot + Stridehangar Automaton
@@ -4663,52 +4204,7 @@ Active configurations only; archived configurations are excluded.
 - [C098](#c098): Ultron the Annihilator + Nim Deathmantle + Phyrexian Altar + Pitiless Plunderer
 - [C099](#c099): Out of the Tombs + Skullclamp + Pitiless Plunderer + Umbral Collar Zealot
 - [C104](#c104): Out of the Tombs + Skullclamp + Pitiless Plunderer + Blasting Station + Stitcher's Supplier
-- [C106](#c106): Animation Module + Pitiless Plunderer + Carrion Feeder
-- [C109](#c109): Animation Module + Pitiless Plunderer + Arcbound Ravager
-- [C115](#c115): Super Shredder + Animation Module + Pitiless Plunderer + Altar of Dementia
-- [C116](#c116): Super Shredder + Animation Module + Pitiless Plunderer + Blasting Station
-- [C117](#c117): Super Shredder + Animation Module + Pitiless Plunderer + Grinding Station
-- [C118](#c118): Super Shredder + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-- [C119](#c119): The Ooze + Animation Module + Pitiless Plunderer + Phyrexian Altar
 - [C120](#c120): Marionette Apprentice + Nim Deathmantle + Phyrexian Altar + Pitiless Plunderer
-- [T004](#t004): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Altar of Dementia
-- [T005](#t005): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Blasting Station
-- [T006](#t006): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Grinding Station
-- [T007](#t007): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-- [T010](#t010): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + Pitiless Plunderer + Warren Soultrader
-- [T012](#t012): Tarrian's Soulcleaver + Walking Ballista + Pitiless Plunderer + Stridehangar Automaton
-- [T013](#t013): Tarrian's Soulcleaver + Walking Ballista + Animation Module + Pitiless Plunderer
-- [T014](#t014): Tarrian's Soulcleaver + Walking Ballista + Tortured Existence + Imotekh the Stormlord + Pitiless Plunderer
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Retrofitter Foundry
-
-- [C008](#c008): Dross Scorpion + Retrofitter Foundry + Ashnod's Altar
-- [C025](#c025): Retrofitter Foundry + Clock of Omens + Stridehangar Automaton
-- [C028](#c028): Dross Scorpion + Retrofitter Foundry + Krark-Clan Ironworks
-- [C029](#c029): Retrofitter Foundry + Dross Scorpion + Stridehangar Automaton
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Scrap Trawler
-
-- [C057](#c057): Scrap Trawler + Myr Retriever + Ashnod's Altar + Cloud Key
-- [C058](#c058): Scrap Trawler + Myr Retriever + Ashnod's Altar + Foundry Inspector
-- [C061](#c061): Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Scrap Trawler
-- [C066](#c066): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Ashnod's Altar
-- [C068](#c068): Scrap Trawler + Myr Retriever + Ashnod's Altar + Semblance Anvil
-- [C077](#c077): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Cloud Key
-- [C080](#c080): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Foundry Inspector
-- [C085](#c085): Glaring Fleshraker + Myr Retriever + Scrap Trawler + Krark-Clan Ironworks
-- [C091](#c091): Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Krark-Clan Ironworks
-- [C094](#c094): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Semblance Anvil
-- [C097](#c097): Scrap Trawler + Myr Retriever + Phyrexian Altar + Semblance Anvil
-- [C105](#c105): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver
 
 ===endpanel
 ===endaccordion
@@ -4717,9 +4213,15 @@ Active configurations only; archived configurations are excluded.
 ===panel: Semblance Anvil
 
 - [C043](#c043): Sensei's Divining Top + Mystic Forge + Semblance Anvil
-- [C068](#c068): Scrap Trawler + Myr Retriever + Ashnod's Altar + Semblance Anvil
-- [C094](#c094): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Semblance Anvil
-- [C097](#c097): Scrap Trawler + Myr Retriever + Phyrexian Altar + Semblance Anvil
+- [C139](#c139): Myr Retriever + Junk Diver + Ashnod's Altar + Semblance Anvil
+- [C142](#c142): Myr Retriever + Junk Diver + Krark-Clan Ironworks + Semblance Anvil
+- [C143](#c143): Myr Retriever + Junk Diver + Phyrexian Altar + Semblance Anvil
+- [C146](#c146): Myr Retriever + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [C149](#c149): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [C150](#c150): Myr Retriever + Workshop Assistant + Phyrexian Altar + Semblance Anvil
+- [C153](#c153): Junk Diver + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [C156](#c156): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [C157](#c157): Junk Diver + Workshop Assistant + Phyrexian Altar + Semblance Anvil
 
 ===endpanel
 ===endaccordion
@@ -4742,7 +4244,6 @@ Active configurations only; archived configurations are excluded.
 - [C033](#c033): Warren Soultrader + Gravecrawler + Sephiroth, Fabled SOLDIER
 - [C048](#c048): Warren Soultrader + Stridehangar Automaton + Sephiroth, Fabled SOLDIER
 - [C100](#c100): Out of the Tombs + Skullclamp + Warren Soultrader + Sephiroth, Fabled SOLDIER
-- [T009](#t009): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Sephiroth, Fabled SOLDIER
 
 ===endpanel
 ===endaccordion
@@ -4765,14 +4266,6 @@ Active configurations only; archived configurations are excluded.
 ===endaccordion
 
 ===accordion
-===panel: Sol Ring
-
-- [C105](#c105): Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver
-
-===endpanel
-===endaccordion
-
-===accordion
 ===panel: Stitcher's Supplier
 
 - [C104](#c104): Out of the Tombs + Skullclamp + Pitiless Plunderer + Blasting Station + Stitcher's Supplier
@@ -4789,10 +4282,7 @@ Active configurations only; archived configurations are excluded.
 - [C017](#c017): The Ooze + Stridehangar Automaton + Ashnod's Altar
 - [C020](#c020): Pitiless Plunderer + Blasting Station + Stridehangar Automaton
 - [C023](#c023): Pitiless Plunderer + Stridehangar Automaton + Carrion Feeder
-- [C025](#c025): Retrofitter Foundry + Clock of Omens + Stridehangar Automaton
 - [C026](#c026): The Ooze + Clock of Omens + Stridehangar Automaton
-- [C029](#c029): Retrofitter Foundry + Dross Scorpion + Stridehangar Automaton
-- [C036](#c036): Pitiless Plunderer + Stridehangar Automaton + Grinding Station
 - [C041](#c041): Pitiless Plunderer + Stridehangar Automaton + Krark-Clan Ironworks
 - [C042](#c042): The Ooze + Stridehangar Automaton + Krark-Clan Ironworks
 - [C045](#c045): Pitiless Plunderer + Phyrexian Altar + Stridehangar Automaton
@@ -4801,44 +4291,22 @@ Active configurations only; archived configurations are excluded.
 - [C048](#c048): Warren Soultrader + Stridehangar Automaton + Sephiroth, Fabled SOLDIER
 - [C049](#c049): Warren Soultrader + Zulaport Cutthroat + Stridehangar Automaton
 - [C051](#c051): Metalwork Colossus + Warren Soultrader + Aetherflux Reservoir + Stridehangar Automaton
-- [C075](#c075): The Ooze + Clock of Omens + Stridehangar Automaton + Grinding Station
 - [C122](#c122): Marionette Apprentice + Warren Soultrader + Stridehangar Automaton
-- [T012](#t012): Tarrian's Soulcleaver + Walking Ballista + Pitiless Plunderer + Stridehangar Automaton
 
 ===endpanel
 ===endaccordion
 
 ===accordion
-===panel: Super Shredder
+===panel: Tecton, Malignant Ruin
 
-- [C107](#c107): Animation Module + Ashnod's Altar + Super Shredder
-- [C108](#c108): Animation Module + Phyrexian Altar + Super Shredder
-- [C110](#c110): Animation Module + Krark-Clan Ironworks + Super Shredder
-- [C115](#c115): Super Shredder + Animation Module + Pitiless Plunderer + Altar of Dementia
-- [C116](#c116): Super Shredder + Animation Module + Pitiless Plunderer + Blasting Station
-- [C117](#c117): Super Shredder + Animation Module + Pitiless Plunderer + Grinding Station
-- [C118](#c118): Super Shredder + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Tarrian's Soulcleaver
-
-- [T001](#t001): Tarrian's Soulcleaver + Animation Module + Ashnod's Altar
-- [T002](#t002): Tarrian's Soulcleaver + Animation Module + Krark-Clan Ironworks
-- [T003](#t003): Tarrian's Soulcleaver + Animation Module + Phyrexian Altar
-- [T004](#t004): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Altar of Dementia
-- [T005](#t005): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Blasting Station
-- [T006](#t006): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Grinding Station
-- [T007](#t007): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-- [T008](#t008): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Zulaport Cutthroat
-- [T009](#t009): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Sephiroth, Fabled SOLDIER
-- [T010](#t010): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + Pitiless Plunderer + Warren Soultrader
-- [T011](#t011): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + The Ghoul, Gunslinger
-- [T012](#t012): Tarrian's Soulcleaver + Walking Ballista + Pitiless Plunderer + Stridehangar Automaton
-- [T013](#t013): Tarrian's Soulcleaver + Walking Ballista + Animation Module + Pitiless Plunderer
-- [T014](#t014): Tarrian's Soulcleaver + Walking Ballista + Tortured Existence + Imotekh the Stormlord + Pitiless Plunderer
+- [T001](#t001): Tecton, Malignant Ruin + Out of the Tombs + Ashnod's Altar
+- [T002](#t002): Tecton, Malignant Ruin + Out of the Tombs + Krark-Clan Ironworks
+- [T003](#t003): Tecton, Malignant Ruin + Out of the Tombs + Phyrexian Altar
+- [T004](#t004): Tecton, Malignant Ruin + Out of the Tombs + Altar of Dementia
+- [T005](#t005): Tecton, Malignant Ruin + Out of the Tombs + Carrion Feeder
+- [T006](#t006): Tecton, Malignant Ruin + Out of the Tombs + Arcbound Ravager
+- [T007](#t007): Tecton, Malignant Ruin + Out of the Tombs + Blasting Station
+- [T009](#t009): Tecton, Malignant Ruin + Out of the Tombs + Umbral Collar Zealot
 
 ===endpanel
 ===endaccordion
@@ -4851,7 +4319,6 @@ Active configurations only; archived configurations are excluded.
 - [C019](#c019): The Ghoul, Gunslinger + Gravecrawler + Blasting Station
 - [C022](#c022): The Ghoul, Gunslinger + Gravecrawler + Carrion Feeder
 - [C034](#c034): The Ghoul, Gunslinger + Gravecrawler + Umbral Collar Zealot
-- [T011](#t011): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + The Ghoul, Gunslinger
 
 ===endpanel
 ===endaccordion
@@ -4863,10 +4330,6 @@ Active configurations only; archived configurations are excluded.
 - [C026](#c026): The Ooze + Clock of Omens + Stridehangar Automaton
 - [C042](#c042): The Ooze + Stridehangar Automaton + Krark-Clan Ironworks
 - [C046](#c046): The Ooze + Stridehangar Automaton + Phyrexian Altar
-- [C075](#c075): The Ooze + Clock of Omens + Stridehangar Automaton + Grinding Station
-- [C113](#c113): The Ooze + Animation Module + Ashnod's Altar
-- [C114](#c114): The Ooze + Animation Module + Krark-Clan Ironworks
-- [C119](#c119): The Ooze + Animation Module + Pitiless Plunderer + Phyrexian Altar
 
 ===endpanel
 ===endaccordion
@@ -4879,7 +4342,6 @@ Active configurations only; archived configurations are excluded.
 - [C052](#c052): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Altar of Dementia
 - [C070](#c070): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Blasting Station
 - [C072](#c072): Tortured Existence + Pitiless Plunderer + Imotekh the Stormlord + Carrion Feeder
-- [T014](#t014): Tarrian's Soulcleaver + Walking Ballista + Tortured Existence + Imotekh the Stormlord + Pitiless Plunderer
 
 ===endpanel
 ===endaccordion
@@ -4901,20 +4363,7 @@ Active configurations only; archived configurations are excluded.
 - [C034](#c034): The Ghoul, Gunslinger + Gravecrawler + Umbral Collar Zealot
 - [C047](#c047): Pitiless Plunderer + Umbral Collar Zealot + Stridehangar Automaton
 - [C099](#c099): Out of the Tombs + Skullclamp + Pitiless Plunderer + Umbral Collar Zealot
-- [C118](#c118): Super Shredder + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-- [T007](#t007): Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Walking Ballista
-
-- [T010](#t010): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + Pitiless Plunderer + Warren Soultrader
-- [T011](#t011): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + The Ghoul, Gunslinger
-- [T012](#t012): Tarrian's Soulcleaver + Walking Ballista + Pitiless Plunderer + Stridehangar Automaton
-- [T013](#t013): Tarrian's Soulcleaver + Walking Ballista + Animation Module + Pitiless Plunderer
-- [T014](#t014): Tarrian's Soulcleaver + Walking Ballista + Tortured Existence + Imotekh the Stormlord + Pitiless Plunderer
+- [T009](#t009): Tecton, Malignant Ruin + Out of the Tombs + Umbral Collar Zealot
 
 ===endpanel
 ===endaccordion
@@ -4933,9 +4382,6 @@ Active configurations only; archived configurations are excluded.
 - [C101](#c101): Out of the Tombs + Skullclamp + Warren Soultrader + Zulaport Cutthroat
 - [C121](#c121): Marionette Apprentice + Warren Soultrader + Gravecrawler
 - [C122](#c122): Marionette Apprentice + Warren Soultrader + Stridehangar Automaton
-- [T008](#t008): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Zulaport Cutthroat
-- [T009](#t009): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Sephiroth, Fabled SOLDIER
-- [T010](#t010): Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + Pitiless Plunderer + Warren Soultrader
 
 ===endpanel
 ===endaccordion
@@ -4951,6 +4397,20 @@ Active configurations only; archived configurations are excluded.
 - [C086](#c086): Glaring Fleshraker + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
 - [C090](#c090): Imotekh the Stormlord + Junk Diver + Workshop Assistant + Krark-Clan Ironworks
 - [C092](#c092): Imotekh the Stormlord + Myr Retriever + Workshop Assistant + Krark-Clan Ironworks
+- [C144](#c144): Myr Retriever + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C145](#c145): Myr Retriever + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C146](#c146): Myr Retriever + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [C147](#c147): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+- [C148](#c148): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+- [C149](#c149): Myr Retriever + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [C150](#c150): Myr Retriever + Workshop Assistant + Phyrexian Altar + Semblance Anvil
+- [C151](#c151): Junk Diver + Workshop Assistant + Ashnod's Altar + Cloud Key
+- [C152](#c152): Junk Diver + Workshop Assistant + Ashnod's Altar + Foundry Inspector
+- [C153](#c153): Junk Diver + Workshop Assistant + Ashnod's Altar + Semblance Anvil
+- [C154](#c154): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Cloud Key
+- [C155](#c155): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Foundry Inspector
+- [C156](#c156): Junk Diver + Workshop Assistant + Krark-Clan Ironworks + Semblance Anvil
+- [C157](#c157): Junk Diver + Workshop Assistant + Phyrexian Altar + Semblance Anvil
 
 ===endpanel
 ===endaccordion
@@ -4961,7 +4421,6 @@ Active configurations only; archived configurations are excluded.
 - [C035](#c035): Warren Soultrader + Gravecrawler + Zulaport Cutthroat
 - [C049](#c049): Warren Soultrader + Zulaport Cutthroat + Stridehangar Automaton
 - [C101](#c101): Out of the Tombs + Skullclamp + Warren Soultrader + Zulaport Cutthroat
-- [T008](#t008): Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Zulaport Cutthroat
 
 ===endpanel
 ===endaccordion
@@ -4972,9 +4431,438 @@ Active configurations only; archived configurations are excluded.
 ===accordion
 ===panel: Archive — Missing Cards
 
-These historical configurations require at least one card absent from the supplied decklist. IDs and original instructions are preserved.
+**55 archived configurations.** These require at least one card absent from the latest confirmed list. Original IDs and steps are preserved for historical reference; archived entries are not certified for current play.
 
-**Archived C076 — missing: spine of ish sah**
+**Archived C008 — missing: Dross Scorpion, Retrofitter Foundry**
+
+<a id="c008"></a>
+===accordion
+===panel: C008: Dross Scorpion + Retrofitter Foundry + Ashnod's Altar
+
+[[symbol:c]]
+
+Cards Required:
+- [[Dross Scorpion]]
+- [[Retrofitter Foundry]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- [[symbol:2]] available
+
+Steps:
+1. Pay [[symbol:2]] and tap Retrofitter Foundry to create a Servo.
+2. Sacrifice the Servo to Ashnod's Altar, adding [[symbol:c]][[symbol:c]].
+3. Resolve Dross Scorpion's death trigger targeting Foundry, untapping it.
+4. Repeat using the recovered [[symbol:2]]; there is no net mana gain.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Foundry untapped, initial [[symbol:2]]; two generated and two spent every cycle. No net mana or growing Servo count.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C025 — missing: Retrofitter Foundry**
+
+<a id="c025"></a>
+===accordion
+===panel: C025: Retrofitter Foundry + Clock of Omens + Stridehangar Automaton
+
+[[symbol:c]]
+
+Cards Required:
+- [[Retrofitter Foundry]]
+- [[Clock of Omens]]
+- [[Stridehangar Automaton]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control a Thopter.
+
+Steps:
+1. Tap Foundry and sacrifice a Thopter to its Construct-making ability.
+2. Create a Construct and, through Stridehangar, a replacement Thopter.
+3. Tap both new tokens to Clock to untap Foundry.
+4. Repeat with the replacement Thopter; Constructs accumulate.
+
+Results:
+- Arbitrarily many artifact-creature deaths and replacement token entries.
+- Arbitrarily many Constructs accumulated (tapped in the Clock variant).
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Untapped Foundry and initial Thopter; no ongoing mana. Clock variant accumulates tapped Constructs, Scorpion variant untapped Constructs.
+
+===endpanel
+===endaccordion
+
+**Archived C028 — missing: Dross Scorpion, Retrofitter Foundry**
+
+<a id="c028"></a>
+===accordion
+===panel: C028: Dross Scorpion + Retrofitter Foundry + Krark-Clan Ironworks
+
+[[symbol:c]]
+
+Cards Required:
+- [[Dross Scorpion]]
+- [[Retrofitter Foundry]]
+- [[Krark-Clan Ironworks]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- [[symbol:2]] available
+
+Steps:
+1. Pay [[symbol:2]] and tap Retrofitter Foundry to create a Servo.
+2. Sacrifice the Servo to Krark-Clan Ironworks, adding [[symbol:c]][[symbol:c]].
+3. Resolve Dross Scorpion's death trigger targeting Foundry, untapping it.
+4. Repeat using the recovered [[symbol:2]]; there is no net mana gain.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Foundry untapped, initial [[symbol:2]]; two generated and two spent every cycle. No net mana or growing Servo count.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C029 — missing: Retrofitter Foundry, Dross Scorpion**
+
+<a id="c029"></a>
+===accordion
+===panel: C029: Retrofitter Foundry + Dross Scorpion + Stridehangar Automaton
+
+[[symbol:c]]
+
+Cards Required:
+- [[Retrofitter Foundry]]
+- [[Dross Scorpion]]
+- [[Stridehangar Automaton]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control a Thopter.
+
+Steps:
+1. Tap Foundry and sacrifice a Thopter to its Construct-making ability.
+2. Create a Construct and, through Stridehangar, a replacement Thopter.
+3. Scorpion's Thopter-death trigger untaps Foundry before its token-making ability resolves; allow both abilities to resolve in that order.
+4. Repeat with the replacement Thopter; Constructs accumulate.
+
+Results:
+- Arbitrarily many artifact-creature deaths and replacement token entries.
+- Arbitrarily many Constructs accumulated (tapped in the Clock variant).
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Untapped Foundry and initial Thopter; no ongoing mana. Clock variant accumulates tapped Constructs, Scorpion variant untapped Constructs.
+
+===endpanel
+===endaccordion
+
+**Archived C036 — missing: Grinding Station**
+
+<a id="c036"></a>
+===accordion
+===panel: C036: Pitiless Plunderer + Stridehangar Automaton + Grinding Station
+
+[[symbol:b]]
+
+Cards Required:
+- [[Pitiless Plunderer]]
+- [[Stridehangar Automaton]]
+- [[Grinding Station]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control another artifact creature.
+
+Steps:
+1. Sacrifice an extra suitable creature to Grinding Station.
+2. Pitiless Plunderer creates a Treasure. Stridehangar replaces that event with a Treasure plus a Thopter; the Thopter is 2/2 with its anthem.
+3. Resolve the outlet ability and any Station untap triggers. Sacrifice the replacement Thopter through the same outlet.
+4. Repeat. Keep Plunderer, Stridehangar and any creature outlet alive. Retain Treasures or sacrifice them for colored mana; do not count a spent Treasure twice.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Repeatable mill; actual cards milled are library-bounded, and emptying a library is not by itself immediate elimination.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra starter creature; artifact creature for Ravager/KCI/Grinding. Keep Plunderer, Stridehangar and any creature outlet alive. Treasures accumulate; outlet outputs are in F03.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C057 — missing: Scrap Trawler**
+
+<a id="c057"></a>
+===accordion
+===panel: C057: Scrap Trawler + Myr Retriever + Ashnod's Altar + Cloud Key
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Ashnod's Altar]]
+- [[Cloud Key]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield (Cloud Key with "Artifact" or "Creature" chosen).
+
+Steps:
+1. Sacrifice Myr Retriever to Ashnod's Altar; return Scrap Trawler to hand from the graveyard.
+2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
+3. Sacrifice Trawler to Ashnod's Altar; its own death trigger returns lower-value Myr Retriever.
+4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
+
+===endpanel
+===endaccordion
+
+**Archived C058 — missing: Scrap Trawler**
+
+<a id="c058"></a>
+===accordion
+===panel: C058: Scrap Trawler + Myr Retriever + Ashnod's Altar + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Ashnod's Altar]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield.
+
+Steps:
+1. Sacrifice Myr Retriever to Ashnod's Altar; return Scrap Trawler to hand from the graveyard.
+2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
+3. Sacrifice Trawler to Ashnod's Altar; its own death trigger returns lower-value Myr Retriever.
+4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
+
+===endpanel
+===endaccordion
+
+**Archived C061 — missing: Scrap Trawler**
+
+<a id="c061"></a>
+===accordion
+===panel: C061: Glaring Fleshraker + Ashnod's Altar + Myr Retriever + Scrap Trawler
+
+[[symbol:c]]
+
+Cards Required:
+- [[Glaring Fleshraker]]
+- [[Ashnod's Altar]]
+- [[Myr Retriever]]
+- [[Scrap Trawler]]
+
+Prerequisites:
+- Glaring Fleshraker and Ashnod's Altar on the battlefield.
+- Myr Retriever and Scrap Trawler in hand or in your graveyard.
+- One of the artifact creatures must be in your hand while the other is in your graveyard
+- You have enough mana to cast the artifact card in your hand.
+
+Steps:
+1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
+2. Sacrifice the artifact creature to Ashnod's Altar; return the other recycler from graveyard to hand.
+3. Sacrifice the Spawn to Ashnod's Altar for [[symbol:2]].
+4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Direct lethal damage or life loss through the named payoff.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- One recycler in hand, other in graveyard; fund first cast (three always suffices). Sacrifice Spawn to Ashnod, not its intrinsic ability: eight generated minus five spent per pair = net three.
+
+===endpanel
+===endaccordion
+
+**Archived C066 — missing: Scrap Trawler**
+
+<a id="c066"></a>
+===accordion
+===panel: C066: Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Ashnod's Altar
+
+[[symbol:b]]
+
+Cards Required:
+- [[Imotekh the Stormlord]]
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield.
+
+Steps:
+1. Sacrifice the battlefield recycler to Ashnod's Altar; return its partner from graveyard to hand.
+2. Imotekh creates two Necrons. Sacrifice a Necron if needed to fund the partner's cast.
+3. Cast that partner and sacrifice it to Ashnod's Altar; return the original recycler and create two more Necrons.
+4. Recast the original. Repeat, choosing which surplus Necrons to keep or convert to mana.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- One recycler on battlefield, other in graveyard. Sacrificing both Necrons per return gives 12 total per pair minus five casts = net seven; retain tokens instead if desired.
+
+===endpanel
+===endaccordion
+
+**Archived C068 — missing: Scrap Trawler**
+
+<a id="c068"></a>
+===accordion
+===panel: C068: Scrap Trawler + Myr Retriever + Ashnod's Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Ashnod's Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield.
+- There is an artifact or creature card exiled with Semblance Anvil.
+
+Steps:
+1. Sacrifice Myr Retriever to Ashnod's Altar; return Scrap Trawler to hand from the graveyard.
+2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
+3. Sacrifice Trawler to Ashnod's Altar; its own death trigger returns lower-value Myr Retriever.
+4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Retriever on battlefield, Trawler in graveyard; Anvil imprints artifact or creature. Four generated minus one spent = net three colorless.
+
+===endpanel
+===endaccordion
+
+**Archived C075 — missing: Grinding Station**
+
+<a id="c075"></a>
+===accordion
+===panel: C075: The Ooze + Clock of Omens + Stridehangar Automaton + Grinding Station
+
+[[symbol:c]]
+
+Cards Required:
+- [[The Ooze]]
+- [[Clock of Omens]]
+- [[Stridehangar Automaton]]
+- [[Grinding Station]]
+
+Prerequisites:
+- All permanents on the battlefield and untapped.
+- The Ooze is untapped.
+- There is at least one card in a graveyard.
+
+Steps:
+1. Tap The Ooze to exile a graveyard card and create Mutagen plus a Stridehangar Thopter.
+2. Tap the two new artifacts to Clock to untap The Ooze.
+3. Tap Grinding Station and sacrifice the tapped Mutagen to mill three. Exile a newly milled graveyard card with Ooze to create the next token pair; token entries untap Station. Repeat until the finite library/graveyard feed is exhausted.
+
+Results:
+- Finite repeated card access / resource conversion as described in the steps.
+- Not an unbounded loop: library or graveyard fuel is consumed.
+- Repeated mill until finite fuel is exhausted.
+
+Classification: Finite sequence.
+
+Audit Notes:
+- Finite: requires an initial graveyard card and enough library feed to continue milling. Sacrifice Mutagen to Station after tapping it for Clock; next token entries untap Station.
+
+===endpanel
+===endaccordion
+
+**Archived C076 — missing: Spine of Ish Sah**
 
 <a id="c076"></a>
 ===accordion
@@ -5012,7 +4900,45 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C078 — missing: spine of ish sah**
+**Archived C077 — missing: Scrap Trawler**
+
+<a id="c077"></a>
+===accordion
+===panel: C077: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Cloud Key
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Krark-Clan Ironworks]]
+- [[Cloud Key]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield (Cloud Key with "Artifact" or "Creature" chosen).
+
+Steps:
+1. Sacrifice Myr Retriever to Krark-Clan Ironworks; return Scrap Trawler to hand from the graveyard.
+2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
+3. Sacrifice Trawler to Krark-Clan Ironworks; its own death trigger returns lower-value Myr Retriever.
+4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
+
+===endpanel
+===endaccordion
+
+**Archived C078 — missing: Spine of Ish Sah**
 
 <a id="c078"></a>
 ===accordion
@@ -5051,7 +4977,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C079 — missing: spine of ish sah**
+**Archived C079 — missing: Spine of Ish Sah**
 
 <a id="c079"></a>
 ===accordion
@@ -5089,7 +5015,45 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C081 — missing: spine of ish sah**
+**Archived C080 — missing: Scrap Trawler**
+
+<a id="c080"></a>
+===accordion
+===panel: C080: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Foundry Inspector
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Krark-Clan Ironworks]]
+- [[Foundry Inspector]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield.
+
+Steps:
+1. Sacrifice Myr Retriever to Krark-Clan Ironworks; return Scrap Trawler to hand from the graveyard.
+2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
+3. Sacrifice Trawler to Krark-Clan Ironworks; its own death trigger returns lower-value Myr Retriever.
+4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Retriever on battlefield, Trawler in graveyard; one-mana reducer. Four generated minus three spent per pair = net one colorless. Key may name Artifact or Creature.
+
+===endpanel
+===endaccordion
+
+**Archived C081 — missing: Spine of Ish Sah**
 
 <a id="c081"></a>
 ===accordion
@@ -5128,7 +5092,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C082 — missing: spine of ish sah**
+**Archived C082 — missing: Spine of Ish Sah**
 
 <a id="c082"></a>
 ===accordion
@@ -5167,7 +5131,47 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C087 — missing: spine of ish sah**
+**Archived C085 — missing: Scrap Trawler**
+
+<a id="c085"></a>
+===accordion
+===panel: C085: Glaring Fleshraker + Myr Retriever + Scrap Trawler + Krark-Clan Ironworks
+
+[[symbol:c]]
+
+Cards Required:
+- [[Glaring Fleshraker]]
+- [[Myr Retriever]]
+- [[Scrap Trawler]]
+- [[Krark-Clan Ironworks]]
+
+Prerequisites:
+- Glaring Fleshraker and Krark-Clan Ironworks on the battlefield.
+- Myr Retriever and Scrap Trawler in hand or in your graveyard.
+- One of the artifact creatures must be in your hand while the other is in your graveyard
+- You have enough mana to cast the artifact card in your hand.
+
+Steps:
+1. Cast the recycler in hand. Fleshraker creates a Spawn; resolve its entry damage, then let the artifact creature enter for a second damage trigger.
+2. Sacrifice the artifact creature to Krark-Clan Ironworks; return the other recycler from graveyard to hand.
+3. Sacrifice the Spawn to its own ability for [[symbol:c]]; KCI cannot sacrifice the nonartifact Spawn.
+4. Cast the other recycler and repeat the exchange. Trawler returns only lower-value Retriever, not an equal-value 3-mana card.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Direct lethal damage or life loss through the named payoff.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- One recycler in hand, other in graveyard; fund first cast. Spawn is NOT an artifact: sacrifice itself for one. Six generated minus five cast cost per pair = net one colorless.
+
+===endpanel
+===endaccordion
+
+**Archived C087 — missing: Spine of Ish Sah**
 
 <a id="c087"></a>
 ===accordion
@@ -5207,7 +5211,45 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C093 — missing: spine of ish sah**
+**Archived C091 — missing: Scrap Trawler**
+
+<a id="c091"></a>
+===accordion
+===panel: C091: Imotekh the Stormlord + Scrap Trawler + Myr Retriever + Krark-Clan Ironworks
+
+[[symbol:b]]
+
+Cards Required:
+- [[Imotekh the Stormlord]]
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Krark-Clan Ironworks]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield.
+
+Steps:
+1. Sacrifice the battlefield recycler to Krark-Clan Ironworks; return its partner from graveyard to hand.
+2. Imotekh creates two Necrons. Sacrifice a Necron if needed to fund the partner's cast.
+3. Cast that partner and sacrifice it to Krark-Clan Ironworks; return the original recycler and create two more Necrons.
+4. Recast the original. Repeat, choosing which surplus Necrons to keep or convert to mana.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- One recycler on battlefield, other in graveyard. Sacrificing both Necrons per return gives 12 total per pair minus five casts = net seven; retain tokens instead if desired.
+
+===endpanel
+===endaccordion
+
+**Archived C093 — missing: Spine of Ish Sah**
 
 <a id="c093"></a>
 ===accordion
@@ -5245,7 +5287,46 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C096 — missing: spine of ish sah**
+**Archived C094 — missing: Scrap Trawler**
+
+<a id="c094"></a>
+===accordion
+===panel: C094: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Krark-Clan Ironworks]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield.
+- There is an artifact card exiled with Semblance Anvil.
+
+Steps:
+1. Sacrifice Myr Retriever to Krark-Clan Ironworks; return Scrap Trawler to hand from the graveyard.
+2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
+3. Sacrifice Trawler to Krark-Clan Ironworks; its own death trigger returns lower-value Myr Retriever.
+4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Retriever on battlefield, Trawler in graveyard; Anvil imprints artifact or creature. Four generated minus one spent = net three colorless.
+
+===endpanel
+===endaccordion
+
+**Archived C096 — missing: Spine of Ish Sah**
 
 <a id="c096"></a>
 ===accordion
@@ -5284,7 +5365,303 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C111 — missing: yawgmoth, thran physician**
+**Archived C097 — missing: Scrap Trawler**
+
+<a id="c097"></a>
+===accordion
+===panel: C097: Scrap Trawler + Myr Retriever + Phyrexian Altar + Semblance Anvil
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Phyrexian Altar]]
+- [[Semblance Anvil]]
+
+Prerequisites:
+- Scrap Trawler in your graveyard.
+- All other permanents on the battlefield.
+- There is an artifact or creature card exiled with Semblance Anvil.
+
+Steps:
+1. Sacrifice Myr Retriever to Phyrexian Altar; return Scrap Trawler to hand from the graveyard.
+2. Cast Trawler at the reduced cost: [[symbol:2]] with Key/Inspector, [[symbol:1]] with Anvil.
+3. Sacrifice Trawler to Phyrexian Altar; its own death trigger returns lower-value Myr Retriever.
+4. Cast Retriever at the reduced cost: [[symbol:1]] with Key/Inspector, [[symbol:0]] with Anvil. Repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Retriever on battlefield, Trawler in graveyard; Anvil imprints artifact or creature. Two generated minus one spent = net one mana of any color.
+
+===endpanel
+===endaccordion
+
+**Archived C105 — missing: Scrap Trawler**
+
+<a id="c105"></a>
+===accordion
+===panel: C105: Scrap Trawler + Myr Retriever + Krark-Clan Ironworks + Sol Ring + Junk Diver
+
+[[symbol:c]]
+
+Cards Required:
+- [[Scrap Trawler]]
+- [[Myr Retriever]]
+- [[Krark-Clan Ironworks]]
+- [[Sol Ring]]
+- [[Junk Diver]]
+
+Prerequisites:
+- Scrap Trawler, Myr Retriever, and Krark-Clan Ironworks are on the battlefield.
+- Sol Ring and Junk Diver are in your graveyard.
+- No effect prevents casting artifacts or returning artifact cards from the graveyard to hand.
+- The starting two colorless mana from sacrificing Myr Retriever can pay for the first Sol Ring.
+
+Steps:
+1. Sacrifice Retriever to KCI for [[symbol:2]]. Retriever returns Junk Diver; Trawler returns Sol Ring.
+2. Cast Ring for [[symbol:1]], tap it for [[symbol:2]], then sacrifice it to KCI for [[symbol:2]].
+3. Cast Diver for [[symbol:3]] and sacrifice it to KCI for [[symbol:2]]. Diver returns Retriever; Trawler returns Ring.
+4. Cast Ring for [[symbol:1]], tap it for [[symbol:2]], sacrifice it for [[symbol:2]], then cast Retriever for [[symbol:2]]. The starting zones are restored.
+5. Repeat: twelve mana generated, seven spent, net five colorless.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily high spell count from repeated casts.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Trawler/Retriever/KCI on battlefield; Ring and Diver in graveyard. Twelve generated minus seven spent = net five colorless per restored cycle; four casts. Detailed legal target ordering in F19.
+
+===endpanel
+===endaccordion
+
+**Archived C106 — missing: Animation Module**
+
+<a id="c106"></a>
+===accordion
+===panel: C106: Animation Module + Pitiless Plunderer + Carrion Feeder
+
+[[symbol:b]]
+
+Cards Required:
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Carrion Feeder]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control an additional creature.
+
+Steps:
+1. Sacrifice suitable fodder to Carrion Feeder.
+2. Resolve Plunderer first to create Treasure, then resolve the outlet's +1/+1-counter ability.
+3. Spend the Treasure for [[symbol:1]] on Module's trigger to create a replacement Servo.
+4. Repeat; keep the counter-generating outlet and Plunderer alive.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Additional creature; Feeder and Plunderer stay alive. Treasure resolves before Feeder counter ability; Module spends one per Servo. Neutral mana.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C107 — missing: Animation Module, Super Shredder**
+
+<a id="c107"></a>
+===accordion
+===panel: C107: Animation Module + Ashnod's Altar + Super Shredder
+
+[[symbol:b]]
+
+Cards Required:
+- [[Animation Module]]
+- [[Ashnod's Altar]]
+- [[Super Shredder]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control an additional creature.
+
+Steps:
+1. Sacrifice suitable extra fodder to Ashnod's Altar.
+2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
+3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
+4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra creature (artifact for KCI); Shredder stays alive. Outlet two minus Module one = net one colorless.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C108 — missing: Animation Module, Super Shredder**
+
+<a id="c108"></a>
+===accordion
+===panel: C108: Animation Module + Phyrexian Altar + Super Shredder
+
+[[symbol:b]]
+
+Cards Required:
+- [[Animation Module]]
+- [[Phyrexian Altar]]
+- [[Super Shredder]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control an additional creature.
+
+Steps:
+1. Sacrifice suitable extra fodder to Phyrexian Altar.
+2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
+3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
+4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra creature; Shredder stays alive. Outlet one minus Module one = neutral.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C109 — missing: Animation Module**
+
+<a id="c109"></a>
+===accordion
+===panel: C109: Animation Module + Pitiless Plunderer + Arcbound Ravager
+
+[[symbol:b]]
+
+Cards Required:
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Arcbound Ravager]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control an additional artifact creature (Arcbound Ravager can only sacrifice artifacts).
+
+Steps:
+1. Sacrifice suitable fodder to Arcbound Ravager.
+2. Resolve Plunderer first to create Treasure, then resolve the outlet's +1/+1-counter ability.
+3. Spend the Treasure for [[symbol:1]] on Module's trigger to create a replacement Servo.
+4. Repeat; keep the counter-generating outlet and Plunderer alive.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Additional artifact creature; Ravager and Plunderer stay alive. Resolve Treasure before Ravager counter ability, then pay Module. Neutral mana.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C110 — missing: Animation Module, Super Shredder**
+
+<a id="c110"></a>
+===accordion
+===panel: C110: Animation Module + Krark-Clan Ironworks + Super Shredder
+
+[[symbol:b]]
+
+Cards Required:
+- [[Animation Module]]
+- [[Krark-Clan Ironworks]]
+- [[Super Shredder]]
+
+Prerequisites:
+- All permanents on the battlefield.
+- You control an additional artifact creature (Krark-Clan Ironworks can only sacrifice artifacts).
+
+Steps:
+1. Sacrifice suitable extra fodder to Krark-Clan Ironworks.
+2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
+3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
+4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra creature (artifact for KCI); Shredder stays alive. Outlet two minus Module one = net one colorless.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C111 — missing: Yawgmoth, Thran Physician**
 
 <a id="c111"></a>
 ===accordion
@@ -5323,7 +5700,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C112 — missing: yawgmoth, thran physician**
+**Archived C112 — missing: Yawgmoth, Thran Physician**
 
 <a id="c112"></a>
 ===accordion
@@ -5358,6 +5735,806 @@ Classification: Unbounded resource loop.
 
 Audit Notes:
 - Empty library, extra nontoken body, life >= 2; Yawgmoth chooses no counter target. Resolve drain first, then replace draw with returning body. Direct lethal drain; no actual draws.
+
+===endpanel
+===endaccordion
+
+**Archived C113 — missing: Animation Module**
+
+<a id="c113"></a>
+===accordion
+===panel: C113: The Ooze + Animation Module + Ashnod's Altar
+
+[[symbol:c]]
+
+Cards Required:
+- [[The Ooze]]
+- [[Animation Module]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- All three permanents on the battlefield.
+- You control an additional creature (to use as a starter).
+- At least one targetable card in a graveyard for The Ooze's {T} ability.
+- [[symbol:2]] mana initially available for the first Mutagen and Animation Module activations.
+- Your main phase, with an empty stack when activating Mutagen.
+
+Steps:
+1. Tap Ooze, exile the seed graveyard card and create Mutagen. Spend [[symbol:1]] to activate Mutagen on the starter body; spend [[symbol:1]] on Module to create a Servo.
+2. Sacrifice the countered starter to Ashnod's Altar. Ooze creates another Mutagen.
+3. Use the two generated mana (Altar [[symbol:2]], or Phyrexian Altar [[symbol:1]] plus Treasure [[symbol:1]]) to activate Mutagen on the Servo and pay Module for a new Servo.
+4. Sacrifice the countered Servo to Ashnod's Altar; repeat. Each Mutagen activation waits for your main phase and an empty stack.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra starter body (artifact for KCI), untapped Ooze, a targetable graveyard card, [[symbol:2]] seed. Mutagen activations only in own main phase with stack empty. Two generated and two spent: neutral.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C114 — missing: Animation Module**
+
+<a id="c114"></a>
+===accordion
+===panel: C114: The Ooze + Animation Module + Krark-Clan Ironworks
+
+[[symbol:c]]
+
+Cards Required:
+- [[The Ooze]]
+- [[Animation Module]]
+- [[Krark-Clan Ironworks]]
+
+Prerequisites:
+- All three permanents on the battlefield.
+- You control an extra **artifact creature** to start the loop.
+- At least one graveyard card for The Ooze to exile, and [[symbol:2]] initial mana for Mutagen and Animation Module.
+- Your main phase with an empty stack to activate Mutagen.
+
+Steps:
+1. Tap Ooze, exile the seed graveyard card and create Mutagen. Spend [[symbol:1]] to activate Mutagen on the starter body; spend [[symbol:1]] on Module to create a Servo.
+2. Sacrifice the countered starter to Krark-Clan Ironworks. Ooze creates another Mutagen.
+3. Use the two generated mana (Altar [[symbol:2]], or Phyrexian Altar [[symbol:1]] plus Treasure [[symbol:1]]) to activate Mutagen on the Servo and pay Module for a new Servo.
+4. Sacrifice the countered Servo to Krark-Clan Ironworks; repeat. Each Mutagen activation waits for your main phase and an empty stack.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra starter body (artifact for KCI), untapped Ooze, a targetable graveyard card, [[symbol:2]] seed. Mutagen activations only in own main phase with stack empty. Two generated and two spent: neutral.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C115 — missing: Super Shredder, Animation Module**
+
+<a id="c115"></a>
+===accordion
+===panel: C115: Super Shredder + Animation Module + Pitiless Plunderer + Altar of Dementia
+
+[[symbol:b]]
+
+Cards Required:
+- [[Super Shredder]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Altar of Dementia]]
+
+Prerequisites:
+- All four permanents on the battlefield and one other creature you control available to sacrifice.
+
+Steps:
+1. Sacrifice suitable extra fodder to Altar of Dementia.
+2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
+3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
+4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Repeatable mill; actual cards milled are library-bounded, and emptying a library is not by itself immediate elimination.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
+
+===endpanel
+===endaccordion
+
+**Archived C116 — missing: Super Shredder, Animation Module**
+
+<a id="c116"></a>
+===accordion
+===panel: C116: Super Shredder + Animation Module + Pitiless Plunderer + Blasting Station
+
+[[symbol:b]]
+
+Cards Required:
+- [[Super Shredder]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Blasting Station]]
+
+Prerequisites:
+- All four permanents on battlefield, Blasting Station untapped, and one additional creature to sacrifice.
+
+Steps:
+1. Sacrifice suitable extra fodder to Blasting Station.
+2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
+3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
+4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Direct lethal damage or life loss through the named payoff.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
+
+===endpanel
+===endaccordion
+
+**Archived C117 — missing: Super Shredder, Animation Module, Grinding Station**
+
+<a id="c117"></a>
+===accordion
+===panel: C117: Super Shredder + Animation Module + Pitiless Plunderer + Grinding Station
+
+[[symbol:b]]
+
+Cards Required:
+- [[Super Shredder]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Grinding Station]]
+
+Prerequisites:
+- All four permanents on battlefield, Grinding Station untapped, and another artifact creature to sacrifice initially.
+
+Steps:
+1. Sacrifice suitable extra fodder to Grinding Station.
+2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
+3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
+4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Repeatable mill; actual cards milled are library-bounded, and emptying a library is not by itself immediate elimination.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
+
+===endpanel
+===endaccordion
+
+**Archived C118 — missing: Super Shredder, Animation Module**
+
+<a id="c118"></a>
+===accordion
+===panel: C118: Super Shredder + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
+
+[[symbol:b]]
+
+Cards Required:
+- [[Super Shredder]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Umbral Collar Zealot]]
+
+Prerequisites:
+- All four permanents on battlefield and one additional creature to sacrifice.
+
+Steps:
+1. Sacrifice suitable extra fodder to Umbral Collar Zealot.
+2. Super Shredder gains a counter. If Plunderer is needed for payment, resolve its Treasure trigger before Shredder's trigger.
+3. Pay Module [[symbol:1]] from the mana outlet or Plunderer Treasure; create a Servo. Sacrificing Treasure causes an extra Shredder/Module opportunity; decline unpaid extras.
+4. The Servo entering untaps any Station. Sacrifice it through the same outlet and repeat.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Repeatable surveil events; actual card access is library-bounded.
+- Arbitrarily many +1/+1 counters on the surviving counter source.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra creature (artifact for Grinding), Station untapped where used. Plunderer creates Module payment. Order triggers to get Treasure in time; decline extra Module payments. Neutral; counters grow.
+
+===endpanel
+===endaccordion
+
+**Archived C119 — missing: Animation Module**
+
+<a id="c119"></a>
+===accordion
+===panel: C119: The Ooze + Animation Module + Pitiless Plunderer + Phyrexian Altar
+
+[[symbol:b]]
+
+Cards Required:
+- [[The Ooze]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Phyrexian Altar]]
+
+Prerequisites:
+- All four permanents on battlefield.
+- An extra creature to start, a targetable graveyard card, and [[symbol:2]] seed mana.
+- Perform Mutagen activations as a sorcery.
+
+Steps:
+1. Tap Ooze, exile the seed graveyard card and create Mutagen. Spend [[symbol:1]] to activate Mutagen on the starter body; spend [[symbol:1]] on Module to create a Servo.
+2. Sacrifice the countered starter to Phyrexian Altar. Ooze creates another Mutagen; Plunderer creates a Treasure.
+3. Use the two generated mana (Altar [[symbol:2]], or Phyrexian Altar [[symbol:1]] plus Treasure [[symbol:1]]) to activate Mutagen on the Servo and pay Module for a new Servo.
+4. Sacrifice the countered Servo to Phyrexian Altar; repeat. Each Mutagen activation waits for your main phase and an empty stack.
+
+Results:
+- Arbitrarily many creature deaths, sacrifice events and creature entries, under the stated prerequisites.
+- Artifact entries/deaths or graveyard events as specified; Ultron adds lethal drain when the repeating artifact-to-graveyard events occur while it is present.
+- Mana, life and token surplus: see the accounting note below; repeated production does not always accumulate those resources.
+
+Classification: Unbounded resource loop.
+
+Audit Notes:
+- Extra starter body (artifact for KCI), untapped Ooze, a targetable graveyard card, [[symbol:2]] seed. Mutagen activations only in own main phase with stack empty. Two generated and two spent: neutral.
+
+===endpanel
+===endaccordion
+
+**Archived C123 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c123"></a>
+===accordion
+===panel: C123: Tarrian's Soulcleaver + Animation Module + Ashnod's Altar
+
+[[symbol:c]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver already equipped to a surviving creature, plus another creature. Equip costs [[symbol:2]]; no extra loop seed mana.
+
+Steps:
+1. Sacrifice starter to Altar for [[symbol:2]]; Soulcleaver puts a counter on its host.
+2. Pay [[symbol:1]] to Module to make a Servo.
+3. Sacrifice Servo and repeat.
+4. Do not sacrifice the host.
+
+Results:
+- Net [[symbol:c]] per cycle; unbounded counters, artifact-creature entries/deaths. Ultron makes this lethal.
+
+Classification: Unbounded resource loop.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C124 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c124"></a>
+===accordion
+===panel: C124: Tarrian's Soulcleaver + Animation Module + Krark-Clan Ironworks
+
+[[symbol:c]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Krark-Clan Ironworks]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver already equipped to a surviving creature, plus another artifact (not necessarily a creature).
+
+Steps:
+1. Sacrifice starter artifact to KCI for [[symbol:2]]; put a counter on the host and pay Module [[symbol:1]] for Servo.
+2. Sacrifice Servo to KCI and repeat.
+
+Results:
+- Net [[symbol:c]] per cycle; unbounded counters and artifact deaths. Ultron makes this lethal.
+
+Classification: Unbounded resource loop.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C125 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c125"></a>
+===accordion
+===panel: C125: Tarrian's Soulcleaver + Animation Module + Phyrexian Altar
+
+[[symbol:c]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Phyrexian Altar]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver already equipped to a surviving creature, plus another creature.
+
+Steps:
+1. Sacrifice starter for one mana.
+2. Resolve Soulcleaver counter, spend that mana on Module for Servo.
+3. Sacrifice Servo for one and repeat.
+
+Results:
+- Mana-neutral; unbounded counters and artifact-creature deaths, not surplus colored mana. Ultron makes this lethal.
+
+Classification: Unbounded resource loop.
+
+
+Optional Payoff:
+- [[Marionette Apprentice]] on the battlefield turns the repeated creature/artifact deaths in this engine into lethal life loss to every opponent. Keep Apprentice alive as the observer.
+- Apprentice’s fabricate Servo can provide starter fodder where an expendable artifact creature is needed; it does not replace a required recyclable nontoken body or the additional Zombie for Gravecrawler.
+- This is an optional finishing extension, not another independently counted core configuration.
+
+===endpanel
+===endaccordion
+
+**Archived C126 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c126"></a>
+===accordion
+===panel: C126: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Altar of Dementia
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Altar of Dementia]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to a surviving host and extra creature. Keep Plunderer and any creature outlet alive.
+
+Steps:
+1. Sacrifice fodder through the outlet.
+2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
+3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
+4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
+5. Sacrifice the Servo and repeat.
+
+Results:
+- Mana-neutral; growing host counters and repeatable artifact deaths. Mills one per Servo; mill alone does not immediately eliminate a player. Ultron also supplies lethal drain.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C127 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c127"></a>
+===accordion
+===panel: C127: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Blasting Station
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Blasting Station]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to a surviving host and extra creature. Keep Plunderer and any creature outlet alive. Station starts untapped.
+
+Steps:
+1. Sacrifice fodder through the outlet.
+2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
+3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
+4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
+5. Sacrifice the Servo and repeat.
+6. Its entry untaps the Station.
+
+Results:
+- Mana-neutral; growing host counters and repeatable artifact deaths. One direct damage per Servo, directly lethal. Ultron also supplies lethal drain.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C128 — missing: Tarrian's Soulcleaver, Animation Module, Grinding Station**
+
+<a id="c128"></a>
+===accordion
+===panel: C128: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Grinding Station
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Grinding Station]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to a surviving host and extra artifact creature. Keep Plunderer and any creature outlet alive. Station starts untapped.
+
+Steps:
+1. Sacrifice fodder through the outlet.
+2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
+3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
+4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
+5. Sacrifice the Servo and repeat.
+6. Its entry untaps the Station.
+
+Results:
+- Mana-neutral; growing host counters and repeatable artifact deaths. Mills three per Servo; mill alone does not immediately eliminate a player. Ultron also supplies lethal drain.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C129 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c129"></a>
+===accordion
+===panel: C129: Tarrian's Soulcleaver + Animation Module + Pitiless Plunderer + Umbral Collar Zealot
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+- [[Umbral Collar Zealot]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to a surviving host and extra creature. Keep Plunderer and any creature outlet alive.
+
+Steps:
+1. Sacrifice fodder through the outlet.
+2. Put Plunderer above Soulcleaver on the stack so Treasure resolves first.
+3. Soulcleaver counters the host; spend Treasure on Module for a Servo.
+4. Treasure sacrifice causes another Soulcleaver trigger: decline its extra Module payment unless funded.
+5. Sacrifice the Servo and repeat.
+
+Results:
+- Mana-neutral; growing host counters and repeatable artifact deaths. Repeated surveil events, with finite library card access. Ultron also supplies lethal drain.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C130 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c130"></a>
+===accordion
+===panel: C130: Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Zulaport Cutthroat
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Warren Soultrader]]
+- [[Zulaport Cutthroat]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to a surviving host (the drain creature can be the host), an extra creature, and life >= 2.
+
+Steps:
+1. Pay one life and sacrifice fodder to Warren.
+2. Resolve the death-drain life gain, then Warren creates Treasure.
+3. Use Treasure to pay the Module trigger generated by Soulcleaver putting a counter on the host.
+4. Make a Servo and repeat.
+5. Decline extra Module payments from Treasure deaths.
+
+Results:
+- Life- and mana-neutral, unbounded deaths/counters; directly lethal drain. No ongoing card draws.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C131 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c131"></a>
+===accordion
+===panel: C131: Tarrian's Soulcleaver + Animation Module + Warren Soultrader + Sephiroth, Fabled SOLDIER
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Animation Module]]
+- [[Warren Soultrader]]
+- [[Sephiroth, Fabled SOLDIER]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to a surviving host (the drain creature can be the host), an extra creature, and life >= 2.
+
+Steps:
+1. Pay one life and sacrifice fodder to Warren.
+2. Resolve the death-drain life gain, then Warren creates Treasure.
+3. Use Treasure to pay the Module trigger generated by Soulcleaver putting a counter on the host.
+4. Make a Servo and repeat.
+5. Decline extra Module payments from Treasure deaths.
+6. The real Sephiroth transforms after the fourth death-trigger resolution; its emblem continues the drain.
+7. Decline its optional ETB sacrifice.
+
+Results:
+- Life- and mana-neutral, unbounded deaths/counters; directly lethal drain. No ongoing card draws.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C132 — missing: Tarrian's Soulcleaver**
+
+<a id="c132"></a>
+===accordion
+===panel: C132: Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + Pitiless Plunderer + Warren Soultrader
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Walking Ballista]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Warren Soultrader]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Equip Soulcleaver to Ballista. Ballista has >= 2 counters; Gravecrawler is on battlefield. Warren remains as the additional Zombie; do not use its sacrifice ability. Ballista has no damage marked or toughness reduction.
+
+Steps:
+1. Remove one Ballista counter to kill the 2/1 Gravecrawler.
+2. Ballista retains at least one counter while the damage resolves.
+3. Gravecrawler death gives one Soulcleaver counter and Plunderer gives a Treasure.
+4. Sacrifice Treasure for [[symbol:b]], causing another Soulcleaver counter on Ballista.
+5. Recast Gravecrawler for [[symbol:b]].
+6. Each cycle gains one Ballista counter; spend surplus counters to damage opponents, maintaining the two-counter starting buffer.
+
+Results:
+- Direct lethal Ballista damage; mana-neutral, net one counter per cycle before spending surplus. Warren is explicitly required here to avoid using Carrion Feeder, whose Gravecrawler/Plunderer engine would make the equipment line a redundant extension.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C133 — missing: Tarrian's Soulcleaver**
+
+<a id="c133"></a>
+===accordion
+===panel: C133: Tarrian's Soulcleaver + Walking Ballista + Gravecrawler + The Ghoul, Gunslinger
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Walking Ballista]]
+- [[Gravecrawler]]
+- [[The Ghoul, Gunslinger]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Equip Soulcleaver to Ballista with >= 2 counters, no damage/toughness reduction; Gravecrawler on battlefield. The Ghoul remains as the other Zombie.
+
+Steps:
+1. Shoot Gravecrawler for one, leaving a counter on Ballista.
+2. Resolve Soulcleaver for +1.
+3. The Ghoul death trigger targets you, adds two rad counters and creates Treasure.
+4. Sacrifice it for [[symbol:b]], giving Ballista another Soulcleaver counter; recast Gravecrawler.
+5. Gain one spare Ballista counter each cycle and spend it on opponents while keeping two for the next cycle.
+
+Results:
+- Direct lethal Ballista damage; mana-neutral; accumulate two rad counters per cycle. The Ghoul supplies both Zombie permission and Treasure, so Plunderer is unnecessary.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C134 — missing: Tarrian's Soulcleaver**
+
+<a id="c134"></a>
+===accordion
+===panel: C134: Tarrian's Soulcleaver + Walking Ballista + Pitiless Plunderer + Stridehangar Automaton
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Walking Ballista]]
+- [[Pitiless Plunderer]]
+- [[Stridehangar Automaton]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Equip Soulcleaver to Ballista with >= 3 counters and no damage/toughness reduction; control an extra Thopter. Stridehangar makes this Thopter 2/2, not 1/1.
+
+Steps:
+1. Spend TWO Ballista counters to deal two damage to the Thopter, keeping at least one counter on Ballista throughout.
+2. Its death gives Ballista +1 and creates a Plunderer Treasure plus replacement Thopter through Stridehangar.
+3. Sacrifice Treasure for mana, giving Ballista another +1.
+4. Ballista is back to three counters, with one new mana and a replacement Thopter.
+5. Repeat to generate arbitrary mana.
+6. Spend [[symbol:4]] at a time to add extra Ballista counters, then shoot opponents while preserving the three-counter loop buffer.
+
+Results:
+- Net one mana of any color per cycle; directly lethal via Ballista after converting surplus mana to counters. Three-counter minimum accounts for the Thopter anthem and state-based deaths.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C135 — missing: Tarrian's Soulcleaver, Animation Module**
+
+<a id="c135"></a>
+===accordion
+===panel: C135: Tarrian's Soulcleaver + Walking Ballista + Animation Module + Pitiless Plunderer
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Walking Ballista]]
+- [[Animation Module]]
+- [[Pitiless Plunderer]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to Ballista with >= 2 counters, no damage/toughness reduction; another 1/1 Servo to start. If no Servo exists, Module can add a counter to Ballista for [[symbol:3]], then pay [[symbol:1]] to its trigger to create one as a separate setup step.
+
+Steps:
+1. Remove one Ballista counter to kill the Servo, retaining at least one counter.
+2. Order Plunderer above Soulcleaver so Treasure is ready.
+3. Soulcleaver adds one counter; pay the resulting Module trigger with Treasure to create a replacement Servo.
+4. Sacrificing Treasure causes a second Soulcleaver counter: decline its extra Module payment.
+5. Ballista gains two counters while spending one per Servo, for net one.
+6. Spend surplus counters to damage opponents while preserving the two-counter buffer.
+
+Results:
+- Mana-neutral; direct lethal Ballista damage, with one net counter per cycle before spending surplus. Ballista supplies the otherwise-missing sacrifice/removal outlet, so this does not contain one of C123–C131 as a smaller named subset.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived C136 — missing: Tarrian's Soulcleaver**
+
+<a id="c136"></a>
+===accordion
+===panel: C136: Tarrian's Soulcleaver + Walking Ballista + Tortured Existence + Imotekh the Stormlord + Pitiless Plunderer
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tarrian's Soulcleaver]]
+- [[Walking Ballista]]
+- [[Tortured Existence]]
+- [[Imotekh the Stormlord]]
+- [[Pitiless Plunderer]]
+
+Prerequisites:
+- All named engine permanents are on the battlefield, except any cards explicitly assigned other zones.
+- Soulcleaver equipped to Ballista with >= 3 counters, no damage/toughness reduction. Two other artifact creature cards alternate hand/graveyard; [[symbol:b]] seed. Imotekh and Plunderer survive.
+
+Steps:
+1. Pay [[symbol:b]] to Tortured Existence, discarding one artifact creature card to return the other.
+2. Imotekh creates two 2/2 Necrons.
+3. Shoot the first Necron twice, retaining a Ballista counter; its death gives +1 counter and a Treasure.
+4. Sacrifice that Treasure for mana, restoring another counter.
+5. Ballista is back to at least three.
+6. Repeat for the second Necron.
+7. Two Treasure mana were made; reserve [[symbol:b]] for the next exchange and keep one surplus.
+8. The two fuel cards have exchanged zones, so the exchange can repeat.
+9. Convert surplus mana through Ballista’s [[symbol:4]] ability to more counters and damage opponents while retaining the three-counter buffer.
+
+Results:
+- Net one mana of any color per artifact-card exchange; direct lethal Ballista damage after mana conversion. This is a Ballista outlet variant of the Tortured Existence/Imotekh resource architecture.
+
+Classification: Unbounded resource loop.
+
+===endpanel
+===endaccordion
+
+**Archived T008 — missing: Grinding Station**
+
+<a id="t008"></a>
+===accordion
+===panel: T008: Tecton, Malignant Ruin + Out of the Tombs + Grinding Station
+
+[[symbol:b]]
+
+Cards Required:
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
+- [[Grinding Station]]
+
+Prerequisites:
+- All three named permanents are on the battlefield.
+- Your library is empty, and no replacement effect prevents Out of the Tombs from returning a creature card.
+- You control **another nontoken artifact creature** that can be sacrificed to the outlet and returned from your graveyard. It must survive as a card in the graveyard until the draw replacement resolves.
+- Tecton remains on the battlefield and is not the sacrificed creature.
+- Any necessary outlet tap/untap setup is available for the first activation.
+
+Steps:
+1. Tap Grinding Station and sacrifice the returned nontoken artifact creature to mill three cards from a target player. Its return triggers Station to untap; mill is bounded by libraries.
+2. Sacrificing that other permanent triggers Tecton's mandatory draw ability.
+3. Resolve Tecton's trigger. Since your library is empty, apply Out of the Tombs' replacement effect to return the sacrificed creature card from your graveyard to the battlefield instead of drawing.
+4. The returned creature restores the initial creature resource. Repeat, retaining any surplus mana, counters or other results.
+
+Results:
+- Arbitrarily many artifact-creature ETBs/deaths; finite milling.
+
+Classification: Unbounded loop with finite library-dependent output.
+
+Audit Notes:
+- Requires an empty library and an additional recyclable nontoken body. This is an outlet configuration, not a distinct independent engine. A mandatory Tecton trigger with no available Out of the Tombs replacement can cause a loss when drawing from an empty library.
 
 ===endpanel
 ===endaccordion

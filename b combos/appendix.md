@@ -1,7 +1,1322 @@
 ===accordion
-===panel: Voq Assembly Routes
+===panel: Current Audit Summary
 
-**143 active conditional assembly routes; 13 archived.** These are alternate assemblies, not independent combo engines. Existing route IDs are preserved.
+**Tecton, Malignant Ruin — current assembly routes and audit appendix**
+
+Latest confirmed list: Scrap Trawler removed; Dark Confidant added. Sidisi, Vile Entomber, Will of the Abzan and Ultron the Annihilator are retained in the 99.
+
+| Category | Count |
+|---|---:|
+| Active core configurations (C) | 92 |
+| Active Tecton outlet configurations (T) | 8 |
+| Total named configurations | 100 |
+| Conditionally repeatable | 92 |
+| Finite | 8 |
+| New recycler/reducer configurations (C137–C157) | 21 |
+| New Vile Entomber assembly routes | 15 |
+| New Sidisi assembly routes | 15 |
+| Total current tutor assembly routes | 30 |
+| Active Voq routes | 0 |
+| Archived Voq routes | 156 |
+| Archived core configurations in combos.md | 55 |
+
+The 30 assembly routes are separate from the 100 named configurations; do not add them and call the total independent combos. The 21 new recycler lines include 16 with net-positive mana and five mana-neutral lines. The earlier 365 extension entries have not been newly audited and are not included here.
+
+Current rules caveats:
+- Tecton has a mandatory draw trigger for each other permanent sacrificed. For ordinary C loops, leave Tecton off the battlefield or account for every draw and its replacement; no automatic infinite card draw is assumed.
+- Out of the Tombs replaces an empty-library draw with a creature return. If no creature can be returned, you lose. Extra Treasure/token sacrifices and Skullclamp draws require separate accounting.
+- Dark Confidant puts the revealed card into your hand, not via drawing. It does not trigger Out of the Tombs' draw replacement and has no new deterministic core identified here.
+- Warren Soultrader with Marionette Apprentice alone as the payoff is finite, not life-neutral; life is paid on every cycle. C121 and C122 retain their life budget.
+- Sidisi can exploit herself, but that removes her Zombie role. Vile Entomber must stay if it supplies the Zombie permission. Other core prerequisites and the first black mana remain necessary.
+- Lively Dirge can put Sidisi in the graveyard, but its reanimation mode cannot return a mana-value-five creature. It can return Vile Entomber alone.
+- Tecton is listed as unreleased until February 5, 2027 in the card reference checked for this update; these configurations assume preview rules text and casual permission until legal.
+
+Scope: this update reconciles the uploaded templates to the previous delta audit and checks new mana accounting, named sets, IDs, and route links. It does not re-certify every inherited interaction against every Oracle text, prove exhaustive completeness, or recalculate historical payoff extensions.
+
+Sources: supplied `combos(20261129-170932).md`, `appendix(2).md`, previous `tecton_rules_assembly_audit.md`, and latest confirmed decklist. Targeted card references: [Tecton](https://www.mtg.wtf/card/nau/121/Tecton-Malignant-Ruin), [Out of the Tombs](https://t-deck.com/card/out-of-the-tombs), [Ultron](https://mtg.wtf/card/msc/668/Ultron-the-Annihilator).
+
+===endpanel
+===endaccordion
+
+===accordion
+===panel: Gravecrawler Tutor Assembly Routes
+
+**30 active conditional assembly routes (A001–A030).** The Cards Required section includes the tutor and all named core cards, including the searched Gravecrawler. These are not new engines.
+
+<a id="a001"></a>
+===accordion
+===panel: A001: Vile Entomber finding Gravecrawler — C001
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Gravecrawler]]
+- [[Phyrexian Altar]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C001](combos.md#c001) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C001](combos.md#c001) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a002"></a>
+===accordion
+===panel: A002: Sidisi, Undead Vizier finding Gravecrawler — C001
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Gravecrawler]]
+- [[Phyrexian Altar]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C001](combos.md#c001) still apply.
+- To use Sidisi as the additional Zombie, control another expendable creature to exploit. If Sidisi exploits herself, a different Zombie must remain available.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C001](combos.md#c001) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a003"></a>
+===accordion
+===panel: A003: Vile Entomber finding Gravecrawler — C003
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Warren Soultrader]]
+- [[Aetherflux Reservoir]]
+- [[Gravecrawler]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C003](combos.md#c003) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C003](combos.md#c003) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a004"></a>
+===accordion
+===panel: A004: Sidisi, Undead Vizier finding Gravecrawler — C003
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Warren Soultrader]]
+- [[Aetherflux Reservoir]]
+- [[Gravecrawler]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C003](combos.md#c003) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C003](combos.md#c003) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a005"></a>
+===accordion
+===panel: A005: Vile Entomber finding Gravecrawler — C004
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Altar of Dementia]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C004](combos.md#c004) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C004](combos.md#c004) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a006"></a>
+===accordion
+===panel: A006: Sidisi, Undead Vizier finding Gravecrawler — C004
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Altar of Dementia]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C004](combos.md#c004) still apply.
+- To use Sidisi as the additional Zombie, control another expendable creature to exploit. If Sidisi exploits herself, a different Zombie must remain available.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C004](combos.md#c004) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a007"></a>
+===accordion
+===panel: A007: Vile Entomber finding Gravecrawler — C005
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Altar of Dementia]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C005](combos.md#c005) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C005](combos.md#c005) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a008"></a>
+===accordion
+===panel: A008: Sidisi, Undead Vizier finding Gravecrawler — C005
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Altar of Dementia]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C005](combos.md#c005) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C005](combos.md#c005) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a009"></a>
+===accordion
+===panel: A009: Vile Entomber finding Gravecrawler — C009
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C009](combos.md#c009) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C009](combos.md#c009) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a010"></a>
+===accordion
+===panel: A010: Sidisi, Undead Vizier finding Gravecrawler — C009
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C009](combos.md#c009) still apply.
+- To use Sidisi as the additional Zombie, control another expendable creature to exploit. If Sidisi exploits herself, a different Zombie must remain available.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C009](combos.md#c009) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a011"></a>
+===accordion
+===panel: A011: Vile Entomber finding Gravecrawler — C010
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C010](combos.md#c010) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C010](combos.md#c010) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a012"></a>
+===accordion
+===panel: A012: Sidisi, Undead Vizier finding Gravecrawler — C010
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Ashnod's Altar]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C010](combos.md#c010) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C010](combos.md#c010) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a013"></a>
+===accordion
+===panel: A013: Vile Entomber finding Gravecrawler — C018
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Blasting Station]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C018](combos.md#c018) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C018](combos.md#c018) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+- Blasting Station must be untapped for its first activation; Gravecrawler entering can supply the untap.
+
+===endpanel
+===endaccordion
+
+<a id="a014"></a>
+===accordion
+===panel: A014: Sidisi, Undead Vizier finding Gravecrawler — C018
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Blasting Station]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C018](combos.md#c018) still apply.
+- To use Sidisi as the additional Zombie, control another expendable creature to exploit. If Sidisi exploits herself, a different Zombie must remain available.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C018](combos.md#c018) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+- Blasting Station must be untapped for its first activation; Gravecrawler entering can supply the untap.
+
+===endpanel
+===endaccordion
+
+<a id="a015"></a>
+===accordion
+===panel: A015: Vile Entomber finding Gravecrawler — C019
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Blasting Station]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C019](combos.md#c019) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C019](combos.md#c019) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+- Blasting Station must be untapped for its first activation; Gravecrawler entering can supply the untap.
+
+===endpanel
+===endaccordion
+
+<a id="a016"></a>
+===accordion
+===panel: A016: Sidisi, Undead Vizier finding Gravecrawler — C019
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Blasting Station]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C019](combos.md#c019) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C019](combos.md#c019) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+- Blasting Station must be untapped for its first activation; Gravecrawler entering can supply the untap.
+
+===endpanel
+===endaccordion
+
+<a id="a017"></a>
+===accordion
+===panel: A017: Vile Entomber finding Gravecrawler — C021
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Carrion Feeder]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C021](combos.md#c021) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C021](combos.md#c021) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a018"></a>
+===accordion
+===panel: A018: Sidisi, Undead Vizier finding Gravecrawler — C021
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Carrion Feeder]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C021](combos.md#c021) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C021](combos.md#c021) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a019"></a>
+===accordion
+===panel: A019: Vile Entomber finding Gravecrawler — C022
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Carrion Feeder]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C022](combos.md#c022) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C022](combos.md#c022) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a020"></a>
+===accordion
+===panel: A020: Sidisi, Undead Vizier finding Gravecrawler — C022
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Carrion Feeder]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C022](combos.md#c022) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C022](combos.md#c022) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a021"></a>
+===accordion
+===panel: A021: Vile Entomber finding Gravecrawler — C032
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Umbral Collar Zealot]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C032](combos.md#c032) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C032](combos.md#c032) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a022"></a>
+===accordion
+===panel: A022: Sidisi, Undead Vizier finding Gravecrawler — C032
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Gravecrawler]]
+- [[Pitiless Plunderer]]
+- [[Umbral Collar Zealot]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C032](combos.md#c032) still apply.
+- To use Sidisi as the additional Zombie, control another expendable creature to exploit. If Sidisi exploits herself, a different Zombie must remain available.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C032](combos.md#c032) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The tutor can supply the otherwise-generic additional Zombie while remaining on the battlefield.
+
+===endpanel
+===endaccordion
+
+<a id="a023"></a>
+===accordion
+===panel: A023: Vile Entomber finding Gravecrawler — C033
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Warren Soultrader]]
+- [[Gravecrawler]]
+- [[Sephiroth, Fabled SOLDIER]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C033](combos.md#c033) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C033](combos.md#c033) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a024"></a>
+===accordion
+===panel: A024: Sidisi, Undead Vizier finding Gravecrawler — C033
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Warren Soultrader]]
+- [[Gravecrawler]]
+- [[Sephiroth, Fabled SOLDIER]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C033](combos.md#c033) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C033](combos.md#c033) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a025"></a>
+===accordion
+===panel: A025: Vile Entomber finding Gravecrawler — C034
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Umbral Collar Zealot]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C034](combos.md#c034) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C034](combos.md#c034) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a026"></a>
+===accordion
+===panel: A026: Sidisi, Undead Vizier finding Gravecrawler — C034
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[The Ghoul, Gunslinger]]
+- [[Gravecrawler]]
+- [[Umbral Collar Zealot]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C034](combos.md#c034) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C034](combos.md#c034) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a027"></a>
+===accordion
+===panel: A027: Vile Entomber finding Gravecrawler — C035
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Warren Soultrader]]
+- [[Gravecrawler]]
+- [[Zulaport Cutthroat]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C035](combos.md#c035) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C035](combos.md#c035) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a028"></a>
+===accordion
+===panel: A028: Sidisi, Undead Vizier finding Gravecrawler — C035
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Warren Soultrader]]
+- [[Gravecrawler]]
+- [[Zulaport Cutthroat]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C035](combos.md#c035) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C035](combos.md#c035) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same conditional repeatable resource engine as the base; no new core counted.
+
+Classification: Conditional assembly route (repeatable base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+
+===endpanel
+===endaccordion
+
+<a id="a029"></a>
+===accordion
+===panel: A029: Vile Entomber finding Gravecrawler — C121
+
+[[symbol:b]]
+
+Cards Required:
+- [[Vile Entomber]]
+- [[Marionette Apprentice]]
+- [[Warren Soultrader]]
+- [[Gravecrawler]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Vile Entomber is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C121](combos.md#c121) still apply.
+- Keep Vile Entomber on the battlefield if it is supplying the additional Zombie.
+
+Steps:
+1. Cast Vile Entomber for [[symbol:2]][[symbol:b]][[symbol:b]], or return it to the battlefield using a legal recursion effect.
+2. Resolve its enters trigger, searching your library for Gravecrawler and putting that card into your graveyard; shuffle.
+3. With another Zombie under your control (Vile Entomber qualifies), cast Gravecrawler from your graveyard for [[symbol:b]].
+4. Execute [C121](combos.md#c121) with the other named pieces. Retain any required Zombie.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same output and life limit as the finite base; this tutor does not remove the limit.
+
+Classification: Conditional assembly route (finite base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+- Marionette Apprentice does not refund Warren’s life cost; 20 cycles require at least 21 life to drain opponents at 40 life each.
+
+===endpanel
+===endaccordion
+
+<a id="a030"></a>
+===accordion
+===panel: A030: Sidisi, Undead Vizier finding Gravecrawler — C121
+
+[[symbol:b]]
+
+Cards Required:
+- [[Sidisi, Undead Vizier]]
+- [[Marionette Apprentice]]
+- [[Warren Soultrader]]
+- [[Gravecrawler]]
+
+Prerequisites:
+- Gravecrawler is in your library, and the other named base cards are on the battlefield (or you can establish them before starting the loop).
+- Sidisi, Undead Vizier is in hand with its casting cost available, or an appropriate reanimation effect can return it from your graveyard.
+- You have [[symbol:b]] available for the first Gravecrawler cast and can cast creatures in your main phase.
+- All applicable prerequisites and resource limits in [C121](combos.md#c121) still apply.
+- A named base creature already supplies the Zombie requirement; Sidisi may exploit herself. Alternatively exploit expendable fodder, keeping essential pieces alive.
+
+Steps:
+1. Cast Sidisi for [[symbol:3]][[symbol:b]][[symbol:b]], or return her to the battlefield using a legal recursion effect.
+2. Resolve exploit, sacrificing a suitable creature as described above. Resolve the resulting tutor trigger and put Gravecrawler into your hand; shuffle.
+3. Cast Gravecrawler from your hand for [[symbol:b]]. Keep a different Zombie on the battlefield for subsequent graveyard casts.
+4. Execute [C121](combos.md#c121) with the other named pieces and all applicable prerequisites.
+
+Results:
+- Access Gravecrawler without naturally drawing it; tutor is an additional named card, not a new repeatable engine.
+- Same output and life limit as the finite base; this tutor does not remove the limit.
+
+Classification: Conditional assembly route (finite base)
+
+Audit Notes:
+- Tutor route, not an independent combo. Other named cards and any setup resources remain necessary.
+- A tutor resolving does not grant additional mana. Account separately for the first Gravecrawler cast and the core’s setup.
+- The base already includes Zombie permission; the tutor is for access rather than mandatory tribal support.
+- Marionette Apprentice does not refund Warren’s life cost; 20 cycles require at least 21 life to drain opponents at 40 life each.
+
+===endpanel
+===endaccordion
+
+===endpanel
+===endaccordion
+
+===accordion
+===panel: Assembly Route Index
+
+===accordion
+===panel: Sidisi, Undead Vizier
+
+- [A002](#a002): [C001](combos.md#c001) — Gravecrawler + Phyrexian Altar
+- [A004](#a004): [C003](combos.md#c003) — Warren Soultrader + Aetherflux Reservoir + Gravecrawler
+- [A006](#a006): [C004](combos.md#c004) — Gravecrawler + Pitiless Plunderer + Altar of Dementia
+- [A008](#a008): [C005](combos.md#c005) — The Ghoul, Gunslinger + Gravecrawler + Altar of Dementia
+- [A010](#a010): [C009](combos.md#c009) — Gravecrawler + Pitiless Plunderer + Ashnod's Altar
+- [A012](#a012): [C010](combos.md#c010) — The Ghoul, Gunslinger + Gravecrawler + Ashnod's Altar
+- [A014](#a014): [C018](combos.md#c018) — Gravecrawler + Pitiless Plunderer + Blasting Station
+- [A016](#a016): [C019](combos.md#c019) — The Ghoul, Gunslinger + Gravecrawler + Blasting Station
+- [A018](#a018): [C021](combos.md#c021) — Gravecrawler + Pitiless Plunderer + Carrion Feeder
+- [A020](#a020): [C022](combos.md#c022) — The Ghoul, Gunslinger + Gravecrawler + Carrion Feeder
+- [A022](#a022): [C032](combos.md#c032) — Gravecrawler + Pitiless Plunderer + Umbral Collar Zealot
+- [A024](#a024): [C033](combos.md#c033) — Warren Soultrader + Gravecrawler + Sephiroth, Fabled SOLDIER
+- [A026](#a026): [C034](combos.md#c034) — The Ghoul, Gunslinger + Gravecrawler + Umbral Collar Zealot
+- [A028](#a028): [C035](combos.md#c035) — Warren Soultrader + Gravecrawler + Zulaport Cutthroat
+- [A030](#a030): [C121](combos.md#c121) — Marionette Apprentice + Warren Soultrader + Gravecrawler
+
+===endpanel
+===endaccordion
+
+===accordion
+===panel: Vile Entomber
+
+- [A001](#a001): [C001](combos.md#c001) — Gravecrawler + Phyrexian Altar
+- [A003](#a003): [C003](combos.md#c003) — Warren Soultrader + Aetherflux Reservoir + Gravecrawler
+- [A005](#a005): [C004](combos.md#c004) — Gravecrawler + Pitiless Plunderer + Altar of Dementia
+- [A007](#a007): [C005](combos.md#c005) — The Ghoul, Gunslinger + Gravecrawler + Altar of Dementia
+- [A009](#a009): [C009](combos.md#c009) — Gravecrawler + Pitiless Plunderer + Ashnod's Altar
+- [A011](#a011): [C010](combos.md#c010) — The Ghoul, Gunslinger + Gravecrawler + Ashnod's Altar
+- [A013](#a013): [C018](combos.md#c018) — Gravecrawler + Pitiless Plunderer + Blasting Station
+- [A015](#a015): [C019](combos.md#c019) — The Ghoul, Gunslinger + Gravecrawler + Blasting Station
+- [A017](#a017): [C021](combos.md#c021) — Gravecrawler + Pitiless Plunderer + Carrion Feeder
+- [A019](#a019): [C022](combos.md#c022) — The Ghoul, Gunslinger + Gravecrawler + Carrion Feeder
+- [A021](#a021): [C032](combos.md#c032) — Gravecrawler + Pitiless Plunderer + Umbral Collar Zealot
+- [A023](#a023): [C033](combos.md#c033) — Warren Soultrader + Gravecrawler + Sephiroth, Fabled SOLDIER
+- [A025](#a025): [C034](combos.md#c034) — The Ghoul, Gunslinger + Gravecrawler + Umbral Collar Zealot
+- [A027](#a027): [C035](combos.md#c035) — Warren Soultrader + Gravecrawler + Zulaport Cutthroat
+- [A029](#a029): [C121](combos.md#c121) — Marionette Apprentice + Warren Soultrader + Gravecrawler
+
+===endpanel
+===endaccordion
+
+===endpanel
+===endaccordion
+
+===accordion
+===panel: Additional Assembly Mechanisms and Recycler Crosswalk
+
+These are reusable setup tools, not additional individually counted routes:
+
+- [[Entomb]] / [[Vile Entomber]] → missing creature in the graveyard → [[Reanimate]], [[Will of the Abzan]], or [[Victimize]] (two targets and expendable creature).
+- [[Tortured Existence]] returns a creature to hand for one black mana and a discarded creature; cast the returned card separately.
+- [[Volrath's Stronghold]] puts a creature on top of the library; draw it and cast it separately.
+- [[Sidisi, Undead Vizier]] → unrestricted tutor to hand. [[Reanimate]] can return Sidisi for one black mana and five life, allowing another exploit.
+- [[Lively Dirge]] tutors a card to the graveyard and can reanimate creature cards with combined mana value at most four; pay both mode costs when choosing both.
+- General tutors are not multiplied across every possible missing card or ordering.
+
+New recycler accounting and ID crosswalk:
+
+| Prior audit ID | Current ID | Net mana per full two-cast cycle |
+|---|---|---:|
+| N001 | [C137](combos.md#c137) | +1 |
+| N002 | [C138](combos.md#c138) | +1 |
+| N003 | [C139](combos.md#c139) | +3 |
+| N004 | [C140](combos.md#c140) | +1 |
+| N005 | [C141](combos.md#c141) | +1 |
+| N006 | [C142](combos.md#c142) | +3 |
+| N007 | [C143](combos.md#c143) | +1 |
+| N008 | [C144](combos.md#c144) | +1 |
+| N009 | [C145](combos.md#c145) | +1 |
+| N010 | [C146](combos.md#c146) | +3 |
+| N011 | [C147](combos.md#c147) | +1 |
+| N012 | [C148](combos.md#c148) | +1 |
+| N013 | [C149](combos.md#c149) | +3 |
+| N014 | [C150](combos.md#c150) | +1 |
+| N015 | [C151](combos.md#c151) | +0 |
+| N016 | [C152](combos.md#c152) | +0 |
+| N017 | [C153](combos.md#c153) | +2 |
+| N018 | [C154](combos.md#c154) | +0 |
+| N019 | [C155](combos.md#c155) | +0 |
+| N020 | [C156](combos.md#c156) | +2 |
+| N021 | [C157](combos.md#c157) | +0 |
+
+===endpanel
+===endaccordion
+
+===accordion
+===panel: Archive — Voq Assembly Routes
+
+**0 active; 156 archived.** Voq is absent from the current deck. Preserve prior V IDs. Old T-prefixed Soulcleaver references are redirected to C126–C136 where applicable; they do not refer to the current Tecton T IDs.
+
+**Archived V001 — missing: Voq, Torchbearer**
 
 <a id="v001"></a>
 ===accordion
@@ -19,7 +1334,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C003](combo.md#c003) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C003](combos.md#c003) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -30,13 +1345,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V002 — missing: Voq, Torchbearer**
 
 <a id="v002"></a>
 ===accordion
@@ -54,7 +1371,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C004](combo.md#c004) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C004](combos.md#c004) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -65,13 +1382,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V003 — missing: Voq, Torchbearer**
 
 <a id="v003"></a>
 ===accordion
@@ -89,7 +1408,7 @@ Cards Required:
 Prerequisites:
 - The Ghoul, Gunslinger is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C005](combo.md#c005) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C005](combos.md#c005) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type, supplying Gravecrawler permission; target yourself for Treasure.
 
 Steps:
@@ -100,13 +1419,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V004 — missing: Voq, Torchbearer**
 
 <a id="v004"></a>
 ===accordion
@@ -124,7 +1445,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C006](combo.md#c006) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C006](combos.md#c006) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -135,13 +1456,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V005 — missing: Voq, Torchbearer**
 
 <a id="v005"></a>
 ===accordion
@@ -159,7 +1482,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C006](combo.md#c006) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C006](combos.md#c006) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -170,13 +1493,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V006 — missing: Voq, Torchbearer**
 
 <a id="v006"></a>
 ===accordion
@@ -194,7 +1519,7 @@ Cards Required:
 Prerequisites:
 - Arcbound Ravager is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C007](combo.md#c007) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C007](combos.md#c007) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -205,13 +1530,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V007 — missing: Voq, Torchbearer**
 
 <a id="v007"></a>
 ===accordion
@@ -229,7 +1556,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C007](combo.md#c007) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C007](combos.md#c007) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -240,13 +1567,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V008 — missing: Voq, Torchbearer**
 
 <a id="v008"></a>
 ===accordion
@@ -264,7 +1593,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C007](combo.md#c007) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C007](combos.md#c007) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -275,13 +1604,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V009 — missing: Dross Scorpion, Retrofitter Foundry, Voq, Torchbearer**
 
 <a id="v009"></a>
 ===accordion
@@ -299,7 +1630,7 @@ Cards Required:
 Prerequisites:
 - Dross Scorpion is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C008](combo.md#c008) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C008](combos.md#c008) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -310,13 +1641,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V010 — missing: Voq, Torchbearer**
 
 <a id="v010"></a>
 ===accordion
@@ -334,7 +1667,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C009](combo.md#c009) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C009](combos.md#c009) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -345,13 +1678,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V011 — missing: Voq, Torchbearer**
 
 <a id="v011"></a>
 ===accordion
@@ -369,7 +1704,7 @@ Cards Required:
 Prerequisites:
 - The Ghoul, Gunslinger is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C010](combo.md#c010) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C010](combos.md#c010) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type, supplying Gravecrawler permission; target yourself for Treasure.
 
 Steps:
@@ -380,13 +1715,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V012 — missing: Voq, Torchbearer**
 
 <a id="v012"></a>
 ===accordion
@@ -404,7 +1741,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C011](combo.md#c011) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C011](combos.md#c011) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -415,13 +1752,52 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V013 — missing: Orcish Bowmasters, Voq, Torchbearer**
+
+<a id="v013"></a>
+===accordion
+===panel: V013: Voq copying Orcish Bowmasters — C013
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Nim Deathmantle]]
+- [[Ashnod's Altar]]
+- [[Orcish Bowmasters]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Orcish Bowmasters is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of C013 (historical base not included in supplied templates) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard through every return. Deathmantle returns Voq as Bowmasters; sacrifice each Army before the next amass.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. After each return of Voq, choose the still-present template again; continue the base sequence.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V014 — missing: Voq, Torchbearer**
 
 <a id="v014"></a>
 ===accordion
@@ -439,7 +1815,7 @@ Cards Required:
 Prerequisites:
 - Ultron the Annihilator is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C014](combo.md#c014) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C014](combos.md#c014) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard through every return. Deathmantle returns the nonartifact Voq card; on entering it copies the graveyard Ultron again and is an artifact on the battlefield.
 
 Steps:
@@ -450,13 +1826,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V015 — missing: Voq, Torchbearer**
 
 <a id="v015"></a>
 ===accordion
@@ -474,7 +1852,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C016](combo.md#c016) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C016](combos.md#c016) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -485,13 +1863,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V016 — missing: Voq, Torchbearer**
 
 <a id="v016"></a>
 ===accordion
@@ -509,7 +1889,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C016](combo.md#c016) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C016](combos.md#c016) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -520,13 +1900,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V017 — missing: Voq, Torchbearer**
 
 <a id="v017"></a>
 ===accordion
@@ -544,7 +1926,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C017](combo.md#c017) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C017](combos.md#c017) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -555,13 +1937,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V018 — missing: Voq, Torchbearer**
 
 <a id="v018"></a>
 ===accordion
@@ -579,7 +1963,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C018](combo.md#c018) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C018](combos.md#c018) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -590,13 +1974,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V019 — missing: Voq, Torchbearer**
 
 <a id="v019"></a>
 ===accordion
@@ -614,7 +2000,7 @@ Cards Required:
 Prerequisites:
 - The Ghoul, Gunslinger is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C019](combo.md#c019) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C019](combos.md#c019) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type, supplying Gravecrawler permission; target yourself for Treasure.
 
 Steps:
@@ -625,13 +2011,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V020 — missing: Voq, Torchbearer**
 
 <a id="v020"></a>
 ===accordion
@@ -649,7 +2037,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C020](combo.md#c020) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C020](combos.md#c020) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -660,13 +2048,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V021 — missing: Voq, Torchbearer**
 
 <a id="v021"></a>
 ===accordion
@@ -684,7 +2074,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C020](combo.md#c020) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C020](combos.md#c020) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -695,13 +2085,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V022 — missing: Voq, Torchbearer**
 
 <a id="v022"></a>
 ===accordion
@@ -719,7 +2111,7 @@ Cards Required:
 Prerequisites:
 - Carrion Feeder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C021](combo.md#c021) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C021](combos.md#c021) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -730,13 +2122,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V023 — missing: Voq, Torchbearer**
 
 <a id="v023"></a>
 ===accordion
@@ -754,7 +2148,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C021](combo.md#c021) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C021](combos.md#c021) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -765,13 +2159,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V024 — missing: Voq, Torchbearer**
 
 <a id="v024"></a>
 ===accordion
@@ -789,7 +2185,7 @@ Cards Required:
 Prerequisites:
 - Carrion Feeder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C022](combo.md#c022) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C022](combos.md#c022) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -800,13 +2196,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V025 — missing: Voq, Torchbearer**
 
 <a id="v025"></a>
 ===accordion
@@ -824,7 +2222,7 @@ Cards Required:
 Prerequisites:
 - The Ghoul, Gunslinger is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C022](combo.md#c022) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C022](combos.md#c022) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type, supplying Gravecrawler permission; target yourself for Treasure.
 
 Steps:
@@ -835,13 +2233,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V026 — missing: Voq, Torchbearer**
 
 <a id="v026"></a>
 ===accordion
@@ -859,7 +2259,7 @@ Cards Required:
 Prerequisites:
 - Carrion Feeder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C023](combo.md#c023) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C023](combos.md#c023) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -870,13 +2270,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V027 — missing: Voq, Torchbearer**
 
 <a id="v027"></a>
 ===accordion
@@ -894,7 +2296,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C023](combo.md#c023) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C023](combos.md#c023) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -905,13 +2307,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V028 — missing: Voq, Torchbearer**
 
 <a id="v028"></a>
 ===accordion
@@ -929,7 +2333,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C023](combo.md#c023) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C023](combos.md#c023) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -940,13 +2344,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V029 — missing: Voq, Torchbearer**
 
 <a id="v029"></a>
 ===accordion
@@ -964,7 +2370,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C024](combo.md#c024) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C024](combos.md#c024) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -975,13 +2381,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V030 — missing: Retrofitter Foundry, Voq, Torchbearer**
 
 <a id="v030"></a>
 ===accordion
@@ -999,7 +2407,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C025](combo.md#c025) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C025](combos.md#c025) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1010,13 +2418,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V031 — missing: Voq, Torchbearer**
 
 <a id="v031"></a>
 ===accordion
@@ -1034,7 +2444,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C026](combo.md#c026) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C026](combos.md#c026) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1045,13 +2455,15 @@ Steps:
 
 Results:
 - Same resource engine and finite limit as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V032 — missing: Dross Scorpion, Retrofitter Foundry, Voq, Torchbearer**
 
 <a id="v032"></a>
 ===accordion
@@ -1069,7 +2481,7 @@ Cards Required:
 Prerequisites:
 - Dross Scorpion is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C028](combo.md#c028) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C028](combos.md#c028) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1080,13 +2492,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V033 — missing: Dross Scorpion, Retrofitter Foundry, Voq, Torchbearer**
 
 <a id="v033"></a>
 ===accordion
@@ -1104,7 +2518,7 @@ Cards Required:
 Prerequisites:
 - Dross Scorpion is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C029](combo.md#c029) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C029](combos.md#c029) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1115,13 +2529,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V034 — missing: Dross Scorpion, Retrofitter Foundry, Voq, Torchbearer**
 
 <a id="v034"></a>
 ===accordion
@@ -1139,7 +2555,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C029](combo.md#c029) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C029](combos.md#c029) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1150,13 +2566,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V035 — missing: Voq, Torchbearer**
 
 <a id="v035"></a>
 ===accordion
@@ -1174,7 +2592,7 @@ Cards Required:
 Prerequisites:
 - Foundry Inspector is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C030](combo.md#c030) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C030](combos.md#c030) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1185,13 +2603,15 @@ Steps:
 
 Results:
 - Same resource engine and finite limit as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V036 — missing: Voq, Torchbearer**
 
 <a id="v036"></a>
 ===accordion
@@ -1209,7 +2629,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C031](combo.md#c031) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C031](combos.md#c031) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1220,13 +2640,15 @@ Steps:
 
 Results:
 - Same resource engine and finite limit as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V037 — missing: Voq, Torchbearer**
 
 <a id="v037"></a>
 ===accordion
@@ -1244,7 +2666,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C032](combo.md#c032) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C032](combos.md#c032) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1255,13 +2677,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V038 — missing: Voq, Torchbearer**
 
 <a id="v038"></a>
 ===accordion
@@ -1279,7 +2703,7 @@ Cards Required:
 Prerequisites:
 - Umbral Collar Zealot is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C032](combo.md#c032) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C032](combos.md#c032) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1290,13 +2714,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V039 — missing: Voq, Torchbearer**
 
 <a id="v039"></a>
 ===accordion
@@ -1314,7 +2740,7 @@ Cards Required:
 Prerequisites:
 - Sephiroth, Fabled SOLDIER is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C033](combo.md#c033) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C033](combos.md#c033) apply, except Voq replaces the specified battlefield role.
 - Copy front face; Voq cannot transform, earns no emblem, and keeps the death-drain ability for the entire loop. Decline its optional ETB sacrifice.
 
 Steps:
@@ -1325,13 +2751,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V040 — missing: Voq, Torchbearer**
 
 <a id="v040"></a>
 ===accordion
@@ -1349,7 +2777,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C033](combo.md#c033) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C033](combos.md#c033) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -1360,13 +2788,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V041 — missing: Voq, Torchbearer**
 
 <a id="v041"></a>
 ===accordion
@@ -1384,7 +2814,7 @@ Cards Required:
 Prerequisites:
 - The Ghoul, Gunslinger is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C034](combo.md#c034) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C034](combos.md#c034) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type, supplying Gravecrawler permission; target yourself for Treasure.
 
 Steps:
@@ -1395,13 +2825,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V042 — missing: Voq, Torchbearer**
 
 <a id="v042"></a>
 ===accordion
@@ -1419,7 +2851,7 @@ Cards Required:
 Prerequisites:
 - Umbral Collar Zealot is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C034](combo.md#c034) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C034](combos.md#c034) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1430,13 +2862,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V043 — missing: Voq, Torchbearer**
 
 <a id="v043"></a>
 ===accordion
@@ -1454,7 +2888,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C035](combo.md#c035) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C035](combos.md#c035) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -1465,13 +2899,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V044 — missing: Voq, Torchbearer**
 
 <a id="v044"></a>
 ===accordion
@@ -1489,7 +2925,7 @@ Cards Required:
 Prerequisites:
 - Zulaport Cutthroat is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C035](combo.md#c035) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C035](combos.md#c035) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1500,13 +2936,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V045 — missing: Grinding Station, Voq, Torchbearer**
 
 <a id="v045"></a>
 ===accordion
@@ -1524,7 +2962,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C036](combo.md#c036) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C036](combos.md#c036) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1535,13 +2973,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V046 — missing: Grinding Station, Voq, Torchbearer**
 
 <a id="v046"></a>
 ===accordion
@@ -1559,7 +2999,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C036](combo.md#c036) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C036](combos.md#c036) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1570,13 +3010,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V047 — missing: Voq, Torchbearer**
 
 <a id="v047"></a>
 ===accordion
@@ -1594,7 +3036,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C037](combo.md#c037) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C037](combos.md#c037) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1605,13 +3047,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V048 — missing: Voq, Torchbearer**
 
 <a id="v048"></a>
 ===accordion
@@ -1629,7 +3073,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C038](combo.md#c038) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C038](combos.md#c038) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1640,13 +3084,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V049 — missing: Voq, Torchbearer**
 
 <a id="v049"></a>
 ===accordion
@@ -1664,7 +3110,7 @@ Cards Required:
 Prerequisites:
 - Ultron the Annihilator is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C039](combo.md#c039) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C039](combos.md#c039) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard through every return. Deathmantle returns the nonartifact Voq card; on entering it copies the graveyard Ultron again and is an artifact on the battlefield.
 
 Steps:
@@ -1675,13 +3121,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V050 — missing: Voq, Torchbearer**
 
 <a id="v050"></a>
 ===accordion
@@ -1699,7 +3147,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C041](combo.md#c041) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C041](combos.md#c041) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1710,13 +3158,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V051 — missing: Voq, Torchbearer**
 
 <a id="v051"></a>
 ===accordion
@@ -1734,7 +3184,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C041](combo.md#c041) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C041](combos.md#c041) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1745,13 +3195,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V052 — missing: Voq, Torchbearer**
 
 <a id="v052"></a>
 ===accordion
@@ -1769,7 +3221,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C042](combo.md#c042) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C042](combos.md#c042) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1780,13 +3232,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V053 — missing: Voq, Torchbearer**
 
 <a id="v053"></a>
 ===accordion
@@ -1804,7 +3258,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C045](combo.md#c045) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C045](combos.md#c045) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1815,13 +3269,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V054 — missing: Voq, Torchbearer**
 
 <a id="v054"></a>
 ===accordion
@@ -1839,7 +3295,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C045](combo.md#c045) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C045](combos.md#c045) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1850,13 +3306,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V055 — missing: Voq, Torchbearer**
 
 <a id="v055"></a>
 ===accordion
@@ -1874,7 +3332,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C046](combo.md#c046) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C046](combos.md#c046) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1885,13 +3343,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V056 — missing: Voq, Torchbearer**
 
 <a id="v056"></a>
 ===accordion
@@ -1909,7 +3369,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C047](combo.md#c047) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C047](combos.md#c047) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1920,13 +3380,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V057 — missing: Voq, Torchbearer**
 
 <a id="v057"></a>
 ===accordion
@@ -1944,7 +3406,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C047](combo.md#c047) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C047](combos.md#c047) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1955,13 +3417,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V058 — missing: Voq, Torchbearer**
 
 <a id="v058"></a>
 ===accordion
@@ -1979,7 +3443,7 @@ Cards Required:
 Prerequisites:
 - Umbral Collar Zealot is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C047](combo.md#c047) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C047](combos.md#c047) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -1990,13 +3454,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V059 — missing: Voq, Torchbearer**
 
 <a id="v059"></a>
 ===accordion
@@ -2014,7 +3480,7 @@ Cards Required:
 Prerequisites:
 - Sephiroth, Fabled SOLDIER is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C048](combo.md#c048) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C048](combos.md#c048) apply, except Voq replaces the specified battlefield role.
 - Copy front face; Voq cannot transform, earns no emblem, and keeps the death-drain ability for the entire loop. Decline its optional ETB sacrifice.
 
 Steps:
@@ -2025,13 +3491,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V060 — missing: Voq, Torchbearer**
 
 <a id="v060"></a>
 ===accordion
@@ -2049,7 +3517,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C048](combo.md#c048) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C048](combos.md#c048) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2060,13 +3528,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V061 — missing: Voq, Torchbearer**
 
 <a id="v061"></a>
 ===accordion
@@ -2084,7 +3554,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C048](combo.md#c048) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C048](combos.md#c048) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -2095,13 +3565,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V062 — missing: Voq, Torchbearer**
 
 <a id="v062"></a>
 ===accordion
@@ -2119,7 +3591,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C049](combo.md#c049) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C049](combos.md#c049) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2130,13 +3602,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V063 — missing: Voq, Torchbearer**
 
 <a id="v063"></a>
 ===accordion
@@ -2154,7 +3628,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C049](combo.md#c049) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C049](combos.md#c049) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -2165,13 +3639,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V064 — missing: Voq, Torchbearer**
 
 <a id="v064"></a>
 ===accordion
@@ -2189,7 +3665,7 @@ Cards Required:
 Prerequisites:
 - Zulaport Cutthroat is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C049](combo.md#c049) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C049](combos.md#c049) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2200,13 +3676,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V065 — missing: Voq, Torchbearer**
 
 <a id="v065"></a>
 ===accordion
@@ -2225,7 +3703,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C050](combo.md#c050) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C050](combos.md#c050) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2236,13 +3714,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V066 — missing: Voq, Torchbearer**
 
 <a id="v066"></a>
 ===accordion
@@ -2261,7 +3741,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C050](combo.md#c050) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C050](combos.md#c050) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -2272,13 +3752,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V067 — missing: Voq, Torchbearer**
 
 <a id="v067"></a>
 ===accordion
@@ -2297,7 +3779,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C051](combo.md#c051) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C051](combos.md#c051) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2308,13 +3790,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V068 — missing: Voq, Torchbearer**
 
 <a id="v068"></a>
 ===accordion
@@ -2333,7 +3817,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C051](combo.md#c051) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C051](combos.md#c051) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -2344,13 +3828,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V069 — missing: Voq, Torchbearer**
 
 <a id="v069"></a>
 ===accordion
@@ -2369,7 +3855,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C052](combo.md#c052) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C052](combos.md#c052) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2380,13 +3866,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V070 — missing: Voq, Torchbearer**
 
 <a id="v070"></a>
 ===accordion
@@ -2405,7 +3893,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C052](combo.md#c052) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C052](combos.md#c052) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2416,13 +3904,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V071 — missing: Voq, Torchbearer**
 
 <a id="v071"></a>
 ===accordion
@@ -2441,7 +3931,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C053](combo.md#c053) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C053](combos.md#c053) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2452,13 +3942,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V072 — missing: Voq, Torchbearer**
 
 <a id="v072"></a>
 ===accordion
@@ -2477,7 +3969,7 @@ Cards Required:
 Prerequisites:
 - Arcbound Ravager is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C055](combo.md#c055) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C055](combos.md#c055) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2488,13 +3980,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V073 — missing: Voq, Torchbearer**
 
 <a id="v073"></a>
 ===accordion
@@ -2513,7 +4007,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C055](combo.md#c055) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C055](combos.md#c055) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2524,13 +4018,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V074 — missing: Scrap Trawler, Voq, Torchbearer**
 
 <a id="v074"></a>
 ===accordion
@@ -2549,7 +4045,7 @@ Cards Required:
 Prerequisites:
 - Foundry Inspector is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C058](combo.md#c058) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C058](combos.md#c058) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2560,13 +4056,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V075 — missing: Voq, Torchbearer**
 
 <a id="v075"></a>
 ===accordion
@@ -2585,7 +4083,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C059](combo.md#c059) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C059](combos.md#c059) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2596,13 +4094,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V076 — missing: Voq, Torchbearer**
 
 <a id="v076"></a>
 ===accordion
@@ -2621,7 +4121,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C060](combo.md#c060) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C060](combos.md#c060) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2632,13 +4132,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V077 — missing: Scrap Trawler, Voq, Torchbearer**
 
 <a id="v077"></a>
 ===accordion
@@ -2657,7 +4159,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C061](combo.md#c061) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C061](combos.md#c061) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2668,13 +4170,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V078 — missing: Voq, Torchbearer**
 
 <a id="v078"></a>
 ===accordion
@@ -2693,7 +4197,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C062](combo.md#c062) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C062](combos.md#c062) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2704,13 +4208,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V079 — missing: Voq, Torchbearer**
 
 <a id="v079"></a>
 ===accordion
@@ -2729,7 +4235,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C064](combo.md#c064) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C064](combos.md#c064) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2740,13 +4246,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V080 — missing: Voq, Torchbearer**
 
 <a id="v080"></a>
 ===accordion
@@ -2765,7 +4273,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C065](combo.md#c065) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C065](combos.md#c065) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2776,13 +4284,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V081 — missing: Scrap Trawler, Voq, Torchbearer**
 
 <a id="v081"></a>
 ===accordion
@@ -2801,7 +4311,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C066](combo.md#c066) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C066](combos.md#c066) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2812,13 +4322,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V082 — missing: Voq, Torchbearer**
 
 <a id="v082"></a>
 ===accordion
@@ -2837,7 +4349,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C067](combo.md#c067) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C067](combos.md#c067) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2848,13 +4360,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V083 — missing: Voq, Torchbearer**
 
 <a id="v083"></a>
 ===accordion
@@ -2873,7 +4387,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C070](combo.md#c070) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C070](combos.md#c070) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2884,13 +4398,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V084 — missing: Voq, Torchbearer**
 
 <a id="v084"></a>
 ===accordion
@@ -2909,7 +4425,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C070](combo.md#c070) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C070](combos.md#c070) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2920,13 +4436,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V085 — missing: Voq, Torchbearer**
 
 <a id="v085"></a>
 ===accordion
@@ -2945,7 +4463,7 @@ Cards Required:
 Prerequisites:
 - Carrion Feeder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C072](combo.md#c072) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C072](combos.md#c072) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2956,13 +4474,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V086 — missing: Voq, Torchbearer**
 
 <a id="v086"></a>
 ===accordion
@@ -2981,7 +4501,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C072](combo.md#c072) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C072](combos.md#c072) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -2992,13 +4512,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V087 — missing: Voq, Torchbearer**
 
 <a id="v087"></a>
 ===accordion
@@ -3017,7 +4539,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C072](combo.md#c072) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C072](combos.md#c072) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3028,13 +4550,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V088 — missing: Voq, Torchbearer**
 
 <a id="v088"></a>
 ===accordion
@@ -3053,7 +4577,7 @@ Cards Required:
 Prerequisites:
 - Carrion Feeder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C073](combo.md#c073) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C073](combos.md#c073) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3064,13 +4588,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V089 — missing: Voq, Torchbearer**
 
 <a id="v089"></a>
 ===accordion
@@ -3089,7 +4615,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C073](combo.md#c073) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C073](combos.md#c073) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3100,13 +4626,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V090 — missing: Grinding Station, Voq, Torchbearer**
 
 <a id="v090"></a>
 ===accordion
@@ -3125,7 +4653,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C075](combo.md#c075) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C075](combos.md#c075) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3136,13 +4664,129 @@ Steps:
 
 Results:
 - Same resource engine and finite limit as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V091 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v091"></a>
+===accordion
+===panel: V091: Voq copying Imotekh the Stormlord — C076
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Imotekh the Stormlord]]
+- [[Krark-Clan Ironworks]]
+- [[Cloud Key]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C076](combos.md#c076) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V092 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v092"></a>
+===accordion
+===panel: V092: Voq copying Foundry Inspector — C079
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Imotekh the Stormlord]]
+- [[Krark-Clan Ironworks]]
+- [[Foundry Inspector]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Foundry Inspector is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C079](combos.md#c079) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V093 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v093"></a>
+===accordion
+===panel: V093: Voq copying Imotekh the Stormlord — C079
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Imotekh the Stormlord]]
+- [[Krark-Clan Ironworks]]
+- [[Foundry Inspector]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C079](combos.md#c079) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V094 — missing: Scrap Trawler, Voq, Torchbearer**
 
 <a id="v094"></a>
 ===accordion
@@ -3161,7 +4805,7 @@ Cards Required:
 Prerequisites:
 - Foundry Inspector is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C080](combo.md#c080) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C080](combos.md#c080) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3172,13 +4816,129 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V095 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v095"></a>
+===accordion
+===panel: V095: Voq copying Foundry Inspector — C081
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Sculpting Steel]]
+- [[Krark-Clan Ironworks]]
+- [[Foundry Inspector]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Foundry Inspector is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C081](combos.md#c081) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V096 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v096"></a>
+===accordion
+===panel: V096: Voq copying Glaring Fleshraker — C082
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Imotekh the Stormlord]]
+- [[Krark-Clan Ironworks]]
+- [[Glaring Fleshraker]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Glaring Fleshraker is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C082](combos.md#c082) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V097 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v097"></a>
+===accordion
+===panel: V097: Voq copying Imotekh the Stormlord — C082
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Imotekh the Stormlord]]
+- [[Krark-Clan Ironworks]]
+- [[Glaring Fleshraker]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C082](combos.md#c082) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V098 — missing: Voq, Torchbearer**
 
 <a id="v098"></a>
 ===accordion
@@ -3197,7 +4957,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C083](combo.md#c083) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C083](combos.md#c083) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3208,13 +4968,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V099 — missing: Voq, Torchbearer**
 
 <a id="v099"></a>
 ===accordion
@@ -3233,7 +4995,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C084](combo.md#c084) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C084](combos.md#c084) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3244,13 +5006,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V100 — missing: Scrap Trawler, Voq, Torchbearer**
 
 <a id="v100"></a>
 ===accordion
@@ -3269,7 +5033,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C085](combo.md#c085) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C085](combos.md#c085) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3280,13 +5044,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V101 — missing: Voq, Torchbearer**
 
 <a id="v101"></a>
 ===accordion
@@ -3305,7 +5071,7 @@ Cards Required:
 Prerequisites:
 - Glaring Fleshraker is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C086](combo.md#c086) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C086](combos.md#c086) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3316,13 +5082,53 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V102 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v102"></a>
+===accordion
+===panel: V102: Voq copying Glaring Fleshraker — C087
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Sculpting Steel]]
+- [[Krark-Clan Ironworks]]
+- [[Glaring Fleshraker]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Glaring Fleshraker is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C087](combos.md#c087) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V103 — missing: Voq, Torchbearer**
 
 <a id="v103"></a>
 ===accordion
@@ -3341,7 +5147,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C089](combo.md#c089) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C089](combos.md#c089) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3352,13 +5158,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V104 — missing: Voq, Torchbearer**
 
 <a id="v104"></a>
 ===accordion
@@ -3377,7 +5185,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C090](combo.md#c090) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C090](combos.md#c090) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3388,13 +5196,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V105 — missing: Scrap Trawler, Voq, Torchbearer**
 
 <a id="v105"></a>
 ===accordion
@@ -3413,7 +5223,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C091](combo.md#c091) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C091](combos.md#c091) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3424,13 +5234,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V106 — missing: Voq, Torchbearer**
 
 <a id="v106"></a>
 ===accordion
@@ -3449,7 +5261,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C092](combo.md#c092) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C092](combos.md#c092) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3460,13 +5272,53 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V107 — missing: Spine of Ish Sah, Voq, Torchbearer**
+
+<a id="v107"></a>
+===accordion
+===panel: V107: Voq copying Imotekh the Stormlord — C093
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Spine of Ish Sah]]
+- [[Imotekh the Stormlord]]
+- [[Krark-Clan Ironworks]]
+- [[Semblance Anvil]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C093](combos.md#c093) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V108 — missing: Voq, Torchbearer**
 
 <a id="v108"></a>
 ===accordion
@@ -3485,7 +5337,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C098](combo.md#c098) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C098](combos.md#c098) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3496,13 +5348,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V109 — missing: Voq, Torchbearer**
 
 <a id="v109"></a>
 ===accordion
@@ -3521,7 +5375,7 @@ Cards Required:
 Prerequisites:
 - Ultron the Annihilator is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C098](combo.md#c098) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C098](combos.md#c098) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard through every return. Deathmantle returns the nonartifact Voq card; on entering it copies the graveyard Ultron again and is an artifact on the battlefield.
 
 Steps:
@@ -3532,13 +5386,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V110 — missing: Voq, Torchbearer**
 
 <a id="v110"></a>
 ===accordion
@@ -3557,7 +5413,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C099](combo.md#c099) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C099](combos.md#c099) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3568,13 +5424,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V111 — missing: Voq, Torchbearer**
 
 <a id="v111"></a>
 ===accordion
@@ -3593,7 +5451,7 @@ Cards Required:
 Prerequisites:
 - Umbral Collar Zealot is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C099](combo.md#c099) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C099](combos.md#c099) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3604,13 +5462,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V112 — missing: Voq, Torchbearer**
 
 <a id="v112"></a>
 ===accordion
@@ -3629,7 +5489,7 @@ Cards Required:
 Prerequisites:
 - Sephiroth, Fabled SOLDIER is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C100](combo.md#c100) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C100](combos.md#c100) apply, except Voq replaces the specified battlefield role.
 - Copy front face; Voq cannot transform, earns no emblem, and keeps the death-drain ability for the entire loop. Decline its optional ETB sacrifice.
 
 Steps:
@@ -3640,13 +5500,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V113 — missing: Voq, Torchbearer**
 
 <a id="v113"></a>
 ===accordion
@@ -3665,7 +5527,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C100](combo.md#c100) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C100](combos.md#c100) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -3676,13 +5538,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V114 — missing: Voq, Torchbearer**
 
 <a id="v114"></a>
 ===accordion
@@ -3701,7 +5565,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C101](combo.md#c101) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C101](combos.md#c101) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -3712,13 +5576,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V115 — missing: Voq, Torchbearer**
 
 <a id="v115"></a>
 ===accordion
@@ -3737,7 +5603,7 @@ Cards Required:
 Prerequisites:
 - Zulaport Cutthroat is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C101](combo.md#c101) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C101](combos.md#c101) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3748,13 +5614,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V116 — missing: Voq, Torchbearer**
 
 <a id="v116"></a>
 ===accordion
@@ -3774,7 +5642,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C104](combo.md#c104) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C104](combos.md#c104) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3785,13 +5653,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V117 — missing: Voq, Torchbearer**
 
 <a id="v117"></a>
 ===accordion
@@ -3811,7 +5681,7 @@ Cards Required:
 Prerequisites:
 - Stitcher's Supplier is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C104](combo.md#c104) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C104](combos.md#c104) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard through every return. Tombs returns Voq, which copies Supplier, then Clamp kills the 1-toughness copy again. Two real nontoken cards must be available for the two replacement draws.
 
 Steps:
@@ -3822,13 +5692,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V118 — missing: Scrap Trawler, Voq, Torchbearer**
 
 <a id="v118"></a>
 ===accordion
@@ -3848,7 +5720,7 @@ Cards Required:
 Prerequisites:
 - Scrap Trawler is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C105](combo.md#c105) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C105](combos.md#c105) apply, except Voq replaces the specified battlefield role.
 - C105 Trawler is stationary. Its copied mana value/ability work; only the real Retriever/Diver/Ring recycle.
 
 Steps:
@@ -3859,13 +5731,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V119 — missing: Animation Module, Voq, Torchbearer**
 
 <a id="v119"></a>
 ===accordion
@@ -3883,7 +5757,7 @@ Cards Required:
 Prerequisites:
 - Carrion Feeder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C106](combo.md#c106) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C106](combos.md#c106) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3894,13 +5768,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V120 — missing: Animation Module, Voq, Torchbearer**
 
 <a id="v120"></a>
 ===accordion
@@ -3918,7 +5794,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C106](combo.md#c106) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C106](combos.md#c106) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3929,13 +5805,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V121 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v121"></a>
 ===accordion
@@ -3953,7 +5831,7 @@ Cards Required:
 Prerequisites:
 - Super Shredder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C107](combo.md#c107) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C107](combos.md#c107) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3964,13 +5842,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V122 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v122"></a>
 ===accordion
@@ -3988,7 +5868,7 @@ Cards Required:
 Prerequisites:
 - Super Shredder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C108](combo.md#c108) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C108](combos.md#c108) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -3999,13 +5879,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V123 — missing: Animation Module, Voq, Torchbearer**
 
 <a id="v123"></a>
 ===accordion
@@ -4023,7 +5905,7 @@ Cards Required:
 Prerequisites:
 - Arcbound Ravager is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C109](combo.md#c109) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C109](combos.md#c109) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4034,13 +5916,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V124 — missing: Animation Module, Voq, Torchbearer**
 
 <a id="v124"></a>
 ===accordion
@@ -4058,7 +5942,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C109](combo.md#c109) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C109](combos.md#c109) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4069,13 +5953,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V125 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v125"></a>
 ===accordion
@@ -4093,7 +5979,7 @@ Cards Required:
 Prerequisites:
 - Super Shredder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C110](combo.md#c110) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C110](combos.md#c110) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4104,13 +5990,163 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V126 — missing: Voq, Torchbearer, Yawgmoth, Thran Physician**
+
+<a id="v126"></a>
+===accordion
+===panel: V126: Voq copying Yawgmoth, Thran Physician — C111
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Yawgmoth, Thran Physician]]
+- [[Out of the Tombs]]
+- [[Zulaport Cutthroat]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Yawgmoth, Thran Physician is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C111](combos.md#c111) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V127 — missing: Voq, Torchbearer, Yawgmoth, Thran Physician**
+
+<a id="v127"></a>
+===accordion
+===panel: V127: Voq copying Zulaport Cutthroat — C111
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Yawgmoth, Thran Physician]]
+- [[Out of the Tombs]]
+- [[Zulaport Cutthroat]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Zulaport Cutthroat is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C111](combos.md#c111) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V128 — missing: Voq, Torchbearer, Yawgmoth, Thran Physician**
+
+<a id="v128"></a>
+===accordion
+===panel: V128: Voq copying Sephiroth, Fabled SOLDIER — C112
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Yawgmoth, Thran Physician]]
+- [[Out of the Tombs]]
+- [[Sephiroth, Fabled SOLDIER]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Sephiroth, Fabled SOLDIER is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C112](combos.md#c112) apply, except Voq replaces the specified battlefield role.
+- Copy front face; Voq cannot transform, earns no emblem, and keeps the death-drain ability for the entire loop. Decline its optional ETB sacrifice.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V129 — missing: Voq, Torchbearer, Yawgmoth, Thran Physician**
+
+<a id="v129"></a>
+===accordion
+===panel: V129: Voq copying Yawgmoth, Thran Physician — C112
+
+
+[[symbol:b]]
+
+Cards Required:
+- [[Yawgmoth, Thran Physician]]
+- [[Out of the Tombs]]
+- [[Sephiroth, Fabled SOLDIER]]
+- [[Voq, Torchbearer]]
+
+Prerequisites:
+- Yawgmoth, Thran Physician is a creature card in your graveyard when Voq enters.
+- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
+- All prerequisites of [C112](combos.md#c112) apply, except Voq replaces the specified battlefield role.
+- Template stays in your graveyard. Voq remains on battlefield in the copied role.
+
+Steps:
+1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
+2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
+3. Execute the base entry's sequence with Voq performing the copied role.
+4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
+
+Results:
+- Same resource engine and unbounded classification as the base entry.
+- Historical alternate assembly route; inactive and excluded from current counts.
+
+Audit Notes:
+- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
+
+===endpanel
+===endaccordion
+
+**Archived V130 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v130"></a>
 ===accordion
@@ -4129,7 +6165,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C115](combo.md#c115) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C115](combos.md#c115) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4140,13 +6176,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V131 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v131"></a>
 ===accordion
@@ -4165,7 +6203,7 @@ Cards Required:
 Prerequisites:
 - Super Shredder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C115](combo.md#c115) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C115](combos.md#c115) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4176,13 +6214,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V132 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v132"></a>
 ===accordion
@@ -4201,7 +6241,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C116](combo.md#c116) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C116](combos.md#c116) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4212,13 +6252,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V133 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v133"></a>
 ===accordion
@@ -4237,7 +6279,7 @@ Cards Required:
 Prerequisites:
 - Super Shredder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C116](combo.md#c116) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C116](combos.md#c116) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4248,13 +6290,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V134 — missing: Animation Module, Grinding Station, Super Shredder, Voq, Torchbearer**
 
 <a id="v134"></a>
 ===accordion
@@ -4273,7 +6317,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C117](combo.md#c117) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C117](combos.md#c117) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4284,13 +6328,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V135 — missing: Animation Module, Grinding Station, Super Shredder, Voq, Torchbearer**
 
 <a id="v135"></a>
 ===accordion
@@ -4309,7 +6355,7 @@ Cards Required:
 Prerequisites:
 - Super Shredder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C117](combo.md#c117) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C117](combos.md#c117) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4320,13 +6366,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V136 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v136"></a>
 ===accordion
@@ -4345,7 +6393,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C118](combo.md#c118) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C118](combos.md#c118) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4356,13 +6404,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V137 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v137"></a>
 ===accordion
@@ -4381,7 +6431,7 @@ Cards Required:
 Prerequisites:
 - Super Shredder is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C118](combo.md#c118) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C118](combos.md#c118) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4392,13 +6442,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V138 — missing: Animation Module, Super Shredder, Voq, Torchbearer**
 
 <a id="v138"></a>
 ===accordion
@@ -4417,7 +6469,7 @@ Cards Required:
 Prerequisites:
 - Umbral Collar Zealot is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C118](combo.md#c118) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C118](combos.md#c118) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4428,13 +6480,15 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
 
 ===endpanel
 ===endaccordion
+
+**Archived V139 — missing: Animation Module, Voq, Torchbearer**
 
 <a id="v139"></a>
 ===accordion
@@ -4453,7 +6507,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C119](combo.md#c119) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C119](combos.md#c119) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4464,7 +6518,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4472,9 +6526,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V140 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v140"></a>
 ===accordion
-===panel: V140: Voq copying Pitiless Plunderer — T004
+===panel: V140: Voq copying Pitiless Plunderer — C126
 
 
 [[symbol:b]]
@@ -4489,7 +6545,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T004](combo.md#t004) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C126](combos.md#c126) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4500,7 +6556,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4508,9 +6564,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V141 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v141"></a>
 ===accordion
-===panel: V141: Voq copying Pitiless Plunderer — T005
+===panel: V141: Voq copying Pitiless Plunderer — C127
 
 
 [[symbol:b]]
@@ -4525,7 +6583,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T005](combo.md#t005) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C127](combos.md#c127) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4536,7 +6594,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4544,9 +6602,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V142 — missing: Animation Module, Grinding Station, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v142"></a>
 ===accordion
-===panel: V142: Voq copying Pitiless Plunderer — T006
+===panel: V142: Voq copying Pitiless Plunderer — C128
 
 
 [[symbol:b]]
@@ -4561,7 +6621,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T006](combo.md#t006) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C128](combos.md#c128) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4572,7 +6632,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4580,9 +6640,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V143 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v143"></a>
 ===accordion
-===panel: V143: Voq copying Pitiless Plunderer — T007
+===panel: V143: Voq copying Pitiless Plunderer — C129
 
 
 [[symbol:b]]
@@ -4597,7 +6659,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T007](combo.md#t007) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C129](combos.md#c129) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4608,7 +6670,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4616,9 +6678,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V144 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v144"></a>
 ===accordion
-===panel: V144: Voq copying Umbral Collar Zealot — T007
+===panel: V144: Voq copying Umbral Collar Zealot — C129
 
 
 [[symbol:b]]
@@ -4633,7 +6697,7 @@ Cards Required:
 Prerequisites:
 - Umbral Collar Zealot is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T007](combo.md#t007) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C129](combos.md#c129) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4644,7 +6708,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4652,9 +6716,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V145 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v145"></a>
 ===accordion
-===panel: V145: Voq copying Warren Soultrader — T008
+===panel: V145: Voq copying Warren Soultrader — C130
 
 
 [[symbol:b]]
@@ -4669,7 +6735,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T008](combo.md#t008) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C130](combos.md#c130) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -4680,7 +6746,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4688,9 +6754,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V146 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v146"></a>
 ===accordion
-===panel: V146: Voq copying Zulaport Cutthroat — T008
+===panel: V146: Voq copying Zulaport Cutthroat — C130
 
 
 [[symbol:b]]
@@ -4705,7 +6773,7 @@ Cards Required:
 Prerequisites:
 - Zulaport Cutthroat is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T008](combo.md#t008) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C130](combos.md#c130) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4716,7 +6784,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4724,9 +6792,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V147 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v147"></a>
 ===accordion
-===panel: V147: Voq copying Sephiroth, Fabled SOLDIER — T009
+===panel: V147: Voq copying Sephiroth, Fabled SOLDIER — C131
 
 
 [[symbol:b]]
@@ -4741,7 +6811,7 @@ Cards Required:
 Prerequisites:
 - Sephiroth, Fabled SOLDIER is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T009](combo.md#t009) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C131](combos.md#c131) apply, except Voq replaces the specified battlefield role.
 - Copy front face; Voq cannot transform, earns no emblem, and keeps the death-drain ability for the entire loop. Decline its optional ETB sacrifice.
 
 Steps:
@@ -4752,7 +6822,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4760,9 +6830,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V148 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v148"></a>
 ===accordion
-===panel: V148: Voq copying Warren Soultrader — T009
+===panel: V148: Voq copying Warren Soultrader — C131
 
 
 [[symbol:b]]
@@ -4777,7 +6849,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T009](combo.md#t009) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C131](combos.md#c131) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type and the life-payment sacrifice ability.
 
 Steps:
@@ -4788,7 +6860,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4796,9 +6868,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V149 — missing: Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v149"></a>
 ===accordion
-===panel: V149: Voq copying Pitiless Plunderer — T010
+===panel: V149: Voq copying Pitiless Plunderer — C132
 
 
 [[symbol:b]]
@@ -4814,7 +6888,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T010](combo.md#t010) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C132](combos.md#c132) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4825,7 +6899,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4833,9 +6907,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V150 — missing: Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v150"></a>
 ===accordion
-===panel: V150: Voq copying Warren Soultrader — T010
+===panel: V150: Voq copying Warren Soultrader — C132
 
 
 [[symbol:b]]
@@ -4851,7 +6927,7 @@ Cards Required:
 Prerequisites:
 - Warren Soultrader is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T010](combo.md#t010) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C132](combos.md#c132) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type. T010 uses it only as the other Zombie, never to pay life for sacrifices.
 
 Steps:
@@ -4862,7 +6938,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4870,9 +6946,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V151 — missing: Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v151"></a>
 ===accordion
-===panel: V151: Voq copying The Ghoul, Gunslinger — T011
+===panel: V151: Voq copying The Ghoul, Gunslinger — C133
 
 
 [[symbol:b]]
@@ -4887,7 +6965,7 @@ Cards Required:
 Prerequisites:
 - The Ghoul, Gunslinger is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T011](combo.md#t011) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C133](combos.md#c133) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role. Retains Zombie type, supplying Gravecrawler permission; target yourself for Treasure.
 
 Steps:
@@ -4898,7 +6976,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4906,9 +6984,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V152 — missing: Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v152"></a>
 ===accordion
-===panel: V152: Voq copying Pitiless Plunderer — T012
+===panel: V152: Voq copying Pitiless Plunderer — C134
 
 
 [[symbol:b]]
@@ -4923,7 +7003,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T012](combo.md#t012) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C134](combos.md#c134) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4934,7 +7014,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4942,9 +7022,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V153 — missing: Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v153"></a>
 ===accordion
-===panel: V153: Voq copying Stridehangar Automaton — T012
+===panel: V153: Voq copying Stridehangar Automaton — C134
 
 
 [[symbol:b]]
@@ -4959,7 +7041,7 @@ Cards Required:
 Prerequisites:
 - Stridehangar Automaton is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T012](combo.md#t012) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C134](combos.md#c134) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -4970,7 +7052,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -4978,9 +7060,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V154 — missing: Animation Module, Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v154"></a>
 ===accordion
-===panel: V154: Voq copying Pitiless Plunderer — T013
+===panel: V154: Voq copying Pitiless Plunderer — C135
 
 
 [[symbol:b]]
@@ -4995,7 +7079,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T013](combo.md#t013) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C135](combos.md#c135) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -5006,7 +7090,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -5014,9 +7098,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V155 — missing: Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v155"></a>
 ===accordion
-===panel: V155: Voq copying Imotekh the Stormlord — T014
+===panel: V155: Voq copying Imotekh the Stormlord — C136
 
 
 [[symbol:b]]
@@ -5032,7 +7118,7 @@ Cards Required:
 Prerequisites:
 - Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T014](combo.md#t014) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C136](combos.md#c136) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -5043,7 +7129,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -5051,9 +7137,11 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
+**Archived V156 — missing: Tarrian's Soulcleaver, Voq, Torchbearer**
+
 <a id="v156"></a>
 ===accordion
-===panel: V156: Voq copying Pitiless Plunderer — T014
+===panel: V156: Voq copying Pitiless Plunderer — C136
 
 
 [[symbol:b]]
@@ -5069,7 +7157,7 @@ Cards Required:
 Prerequisites:
 - Pitiless Plunderer is a creature card in your graveyard when Voq enters.
 - Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [T014](combo.md#t014) apply, except Voq replaces the specified battlefield role.
+- All prerequisites of [C136](combos.md#c136) apply, except Voq replaces the specified battlefield role.
 - Template stays in your graveyard. Voq remains on battlefield in the copied role.
 
 Steps:
@@ -5080,502 +7168,7 @@ Steps:
 
 Results:
 - Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-===endpanel
-===endaccordion
-
-===accordion
-===panel: Archive — Missing Cards or Inactive Base
-
-**Archived V013 — archived base C013, orcish bowmasters**
-
-<a id="v013"></a>
-===accordion
-===panel: V013: Voq copying Orcish Bowmasters — C013
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Nim Deathmantle]]
-- [[Ashnod's Altar]]
-- [[Orcish Bowmasters]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Orcish Bowmasters is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C013](combo.md#c013) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard through every return. Deathmantle returns Voq as Bowmasters; sacrifice each Army before the next amass.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. After each return of Voq, choose the still-present template again; continue the base sequence.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V091 — archived base C076, spine of ish sah**
-
-<a id="v091"></a>
-===accordion
-===panel: V091: Voq copying Imotekh the Stormlord — C076
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Imotekh the Stormlord]]
-- [[Krark-Clan Ironworks]]
-- [[Cloud Key]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C076](combo.md#c076) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V092 — archived base C079, spine of ish sah**
-
-<a id="v092"></a>
-===accordion
-===panel: V092: Voq copying Foundry Inspector — C079
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Imotekh the Stormlord]]
-- [[Krark-Clan Ironworks]]
-- [[Foundry Inspector]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Foundry Inspector is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C079](combo.md#c079) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V093 — archived base C079, spine of ish sah**
-
-<a id="v093"></a>
-===accordion
-===panel: V093: Voq copying Imotekh the Stormlord — C079
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Imotekh the Stormlord]]
-- [[Krark-Clan Ironworks]]
-- [[Foundry Inspector]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C079](combo.md#c079) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V095 — archived base C081, spine of ish sah**
-
-<a id="v095"></a>
-===accordion
-===panel: V095: Voq copying Foundry Inspector — C081
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Sculpting Steel]]
-- [[Krark-Clan Ironworks]]
-- [[Foundry Inspector]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Foundry Inspector is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C081](combo.md#c081) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V096 — archived base C082, spine of ish sah**
-
-<a id="v096"></a>
-===accordion
-===panel: V096: Voq copying Glaring Fleshraker — C082
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Imotekh the Stormlord]]
-- [[Krark-Clan Ironworks]]
-- [[Glaring Fleshraker]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Glaring Fleshraker is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C082](combo.md#c082) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V097 — archived base C082, spine of ish sah**
-
-<a id="v097"></a>
-===accordion
-===panel: V097: Voq copying Imotekh the Stormlord — C082
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Imotekh the Stormlord]]
-- [[Krark-Clan Ironworks]]
-- [[Glaring Fleshraker]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C082](combo.md#c082) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V102 — archived base C087, spine of ish sah**
-
-<a id="v102"></a>
-===accordion
-===panel: V102: Voq copying Glaring Fleshraker — C087
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Sculpting Steel]]
-- [[Krark-Clan Ironworks]]
-- [[Glaring Fleshraker]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Glaring Fleshraker is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C087](combo.md#c087) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V107 — archived base C093, spine of ish sah**
-
-<a id="v107"></a>
-===accordion
-===panel: V107: Voq copying Imotekh the Stormlord — C093
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Spine of Ish Sah]]
-- [[Imotekh the Stormlord]]
-- [[Krark-Clan Ironworks]]
-- [[Semblance Anvil]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Imotekh the Stormlord is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C093](combo.md#c093) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V126 — archived base C111, yawgmoth, thran physician**
-
-<a id="v126"></a>
-===accordion
-===panel: V126: Voq copying Yawgmoth, Thran Physician — C111
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Yawgmoth, Thran Physician]]
-- [[Out of the Tombs]]
-- [[Zulaport Cutthroat]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Yawgmoth, Thran Physician is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C111](combo.md#c111) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V127 — archived base C111, yawgmoth, thran physician**
-
-<a id="v127"></a>
-===accordion
-===panel: V127: Voq copying Zulaport Cutthroat — C111
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Yawgmoth, Thran Physician]]
-- [[Out of the Tombs]]
-- [[Zulaport Cutthroat]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Zulaport Cutthroat is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C111](combo.md#c111) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V128 — archived base C112, yawgmoth, thran physician**
-
-<a id="v128"></a>
-===accordion
-===panel: V128: Voq copying Sephiroth, Fabled SOLDIER — C112
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Yawgmoth, Thran Physician]]
-- [[Out of the Tombs]]
-- [[Sephiroth, Fabled SOLDIER]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Sephiroth, Fabled SOLDIER is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C112](combo.md#c112) apply, except Voq replaces the specified battlefield role.
-- Copy front face; Voq cannot transform, earns no emblem, and keeps the death-drain ability for the entire loop. Decline its optional ETB sacrifice.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
-
-Audit Notes:
-- Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
-
-===endpanel
-===endaccordion
-
-**Archived V129 — archived base C112, yawgmoth, thran physician**
-
-<a id="v129"></a>
-===accordion
-===panel: V129: Voq copying Yawgmoth, Thran Physician — C112
-
-
-[[symbol:b]]
-
-Cards Required:
-- [[Yawgmoth, Thran Physician]]
-- [[Out of the Tombs]]
-- [[Sephiroth, Fabled SOLDIER]]
-- [[Voq, Torchbearer]]
-
-Prerequisites:
-- Yawgmoth, Thran Physician is a creature card in your graveyard when Voq enters.
-- Voq is in hand with [[symbol:3]][[symbol:b]] available, or another explicitly supplied effect returns Voq to the battlefield.
-- All prerequisites of [C112](combo.md#c112) apply, except Voq replaces the specified battlefield role.
-- Template stays in your graveyard. Voq remains on battlefield in the copied role.
-
-Steps:
-1. Cast or return Voq. As it enters, choose the specified graveyard creature card to copy.
-2. Resolve any required copied enters ability, then establish the starter resources of the base entry.
-3. Execute the base entry's sequence with Voq performing the copied role.
-4. Keep Voq on the battlefield throughout the loop. Its copied abilities supply the template's role.
-
-Results:
-- Same resource engine and unbounded classification as the base entry.
-- An alternate assembly route, counted separately from active base configurations.
+- Historical alternate assembly route; inactive and excluded from current counts.
 
 Audit Notes:
 - Voq reverts to a nonartifact Voq creature card in the graveyard. Do not substitute artifact-only retrieval for the base's permitted return mechanism.
@@ -5589,13 +7182,13 @@ Audit Notes:
 ===accordion
 ===panel: Historical Appendix Notes (Original)
 
-
+The following archived, merged, rejected, card-history and family-audit sections describe older Ultron builds. Their historical counts and card-presence claims are NOT current. The new summary and active catalog take precedence. C012 is now active in combos.md; its older appendix version is kept solely for provenance.
 
 ===endpanel
 ===endaccordion
 
 ===accordion
-===panel: Archive
+===panel: Archive (historical)
 
 Combos with required cards no longer present in the deck move here, retain their original IDs and full entries, and are excluded from active counts. List the missing card(s). Dependent Voq routes become inactive as well. Restore a combo only once all its cards return and its rules/resource conditions still pass.
 
@@ -5607,7 +7200,7 @@ Combos with required cards no longer present in the deck move here, retain their
 [[symbol:b]]
 
 
-**Archived — inactive.** Missing required card: [[Marionette Apprentice]].
+**Historical superseded entry.** [[Marionette Apprentice]] is now in the deck; use the current [C012](combos.md#c012) instead.
 
 [[symbol:b]]
 
@@ -5662,7 +7255,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Altar of Dementia]]
 
-Base Engine: [C006](combos_core(1).md#c006).
+Base Engine: [C006](combos.md#c006).
 
 Audit Notes:
 - Same functioning loop already exists as C006 without The Ooze. Keep as an optional extension, not another engine.
@@ -5685,7 +7278,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Arcbound Ravager]]
 
-Base Engine: [C007](combos_core(1).md#c007).
+Base Engine: [C007](combos.md#c007).
 
 Audit Notes:
 - Same functioning loop already exists as C007 without The Ooze. Keep as an optional extension, not another engine.
@@ -5708,7 +7301,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Ashnod's Altar]]
 
-Base Engine: [C016](combos_core(1).md#c016).
+Base Engine: [C016](combos.md#c016).
 
 Audit Notes:
 - Same functioning loop already exists as C016 without The Ooze. Keep as an optional extension, not another engine.
@@ -5731,7 +7324,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Blasting Station]]
 
-Base Engine: [C020](combos_core(1).md#c020).
+Base Engine: [C020](combos.md#c020).
 
 Audit Notes:
 - Same functioning loop already exists as C020 without The Ooze. Keep as an optional extension, not another engine.
@@ -5754,7 +7347,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Carrion Feeder]]
 
-Base Engine: [C023](combos_core(1).md#c023).
+Base Engine: [C023](combos.md#c023).
 
 Audit Notes:
 - Same functioning loop already exists as C023 without The Ooze. Keep as an optional extension, not another engine.
@@ -5777,7 +7370,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Grinding Station]]
 
-Base Engine: [C036](combos_core(1).md#c036).
+Base Engine: [C036](combos.md#c036).
 
 Audit Notes:
 - Same functioning loop already exists as C036 without The Ooze. Keep as an optional extension, not another engine.
@@ -5800,7 +7393,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Krark-Clan Ironworks]]
 
-Base Engine: [C041](combos_core(1).md#c041).
+Base Engine: [C041](combos.md#c041).
 
 Audit Notes:
 - Same functioning loop already exists as C041 without The Ooze. Keep as an optional extension, not another engine.
@@ -5823,7 +7416,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Phyrexian Altar]]
 
-Base Engine: [C045](combos_core(1).md#c045).
+Base Engine: [C045](combos.md#c045).
 
 Audit Notes:
 - Same functioning loop already exists as C045 without The Ooze. Keep as an optional extension, not another engine.
@@ -5846,7 +7439,7 @@ Cards Required:
 - [[Pitiless Plunderer]]
 - [[Umbral Collar Zealot]]
 
-Base Engine: [C047](combos_core(1).md#c047).
+Base Engine: [C047](combos.md#c047).
 
 Audit Notes:
 - Same functioning loop already exists as C047 without The Ooze. Keep as an optional extension, not another engine.
@@ -5887,7 +7480,7 @@ Audit Notes:
 ===endaccordion
 
 ===accordion
-===panel: Card Change History
+===panel: Card Change History (historical)
 
 Deck changes are listed in chronological order based on the builds discussed. This records the working decklist decisions, not purchase dates.
 
@@ -5934,7 +7527,7 @@ Deck changes are listed in chronological order based on the builds discussed. Th
 ===endaccordion
 
 ===accordion
-===panel: Audit Notes and Limitations
+===panel: Audit Notes and Limitations (historical Ultron audit)
 
 # Ultron the Annihilator — revised combo catalog and audit
 
@@ -6216,9 +7809,6 @@ This is a manual rules-and-resource audit with programmatic checks of card prese
 - Original accordion/panel markers, wiki card links, C anchors, numbered Steps, Results and Card Index are retained.
 - Source C IDs remain stable; new equipment entries use T IDs and Voq alternate routes use V IDs.
 - Archive is mandatory whenever a required card leaves the deck. Rules-invalid lines and redundant extensions remain separately labeled.
-
-===endpanel
-===endaccordion
 
 ===endpanel
 ===endaccordion
