@@ -1,7 +1,7 @@
 ===accordion
 ===panel: Core Combos
 
-**Tecton, Malignant Ruin — 92 active C configurations and 8 active T configurations (100 total).**
+**Tecton, Malignant Ruin: 92 active C configurations and 8 active T configurations (100 total).**
 
 - 92 conditionally repeatable configurations; 8 finite sequences.
 - 79 retained catalog entries + 21 newly enumerated recycler/reducer configurations (C137–C157).
@@ -4429,11 +4429,11 @@ Active configurations only, alphabetically sorted by named required card; generi
 ===endaccordion
 
 ===accordion
-===panel: Archive — Missing Cards
+===panel: Archive: Missing Cards
 
 **55 archived configurations.** These require at least one card absent from the latest confirmed list. Original IDs and steps are preserved for historical reference; archived entries are not certified for current play.
 
-**Archived C008 — missing: Dross Scorpion, Retrofitter Foundry**
+**Archived C008: missing: Dross Scorpion, Retrofitter Foundry**
 
 <a id="c008"></a>
 ===accordion
@@ -4474,7 +4474,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C025 — missing: Retrofitter Foundry**
+**Archived C025: missing: Retrofitter Foundry**
 
 <a id="c025"></a>
 ===accordion
@@ -4511,7 +4511,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C028 — missing: Dross Scorpion, Retrofitter Foundry**
+**Archived C028: missing: Dross Scorpion, Retrofitter Foundry**
 
 <a id="c028"></a>
 ===accordion
@@ -4552,7 +4552,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C029 — missing: Retrofitter Foundry, Dross Scorpion**
+**Archived C029: missing: Retrofitter Foundry, Dross Scorpion**
 
 <a id="c029"></a>
 ===accordion
@@ -4589,7 +4589,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C036 — missing: Grinding Station**
+**Archived C036: missing: Grinding Station**
 
 <a id="c036"></a>
 ===accordion
@@ -4632,7 +4632,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C057 — missing: Scrap Trawler**
+**Archived C057: missing: Scrap Trawler**
 
 <a id="c057"></a>
 ===accordion
@@ -4670,7 +4670,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C058 — missing: Scrap Trawler**
+**Archived C058: missing: Scrap Trawler**
 
 <a id="c058"></a>
 ===accordion
@@ -4708,7 +4708,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C061 — missing: Scrap Trawler**
+**Archived C061: missing: Scrap Trawler**
 
 <a id="c061"></a>
 ===accordion
@@ -4748,7 +4748,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C066 — missing: Scrap Trawler**
+**Archived C066: missing: Scrap Trawler**
 
 <a id="c066"></a>
 ===accordion
@@ -4786,7 +4786,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C068 — missing: Scrap Trawler**
+**Archived C068: missing: Scrap Trawler**
 
 <a id="c068"></a>
 ===accordion
@@ -4825,7 +4825,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C075 — missing: Grinding Station**
+**Archived C075: missing: Grinding Station**
 
 <a id="c075"></a>
 ===accordion
@@ -4862,7 +4862,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C076 — missing: Spine of Ish Sah**
+**Archived C076: missing: Spine of Ish Sah**
 
 <a id="c076"></a>
 ===accordion
@@ -4900,7 +4900,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C077 — missing: Scrap Trawler**
+**Archived C077: missing: Scrap Trawler**
 
 <a id="c077"></a>
 ===accordion
@@ -4938,7 +4938,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C078 — missing: Spine of Ish Sah**
+**Archived C078: missing: Spine of Ish Sah**
 
 <a id="c078"></a>
 ===accordion
@@ -4977,7 +4977,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C079 — missing: Spine of Ish Sah**
+**Archived C079: missing: Spine of Ish Sah**
 
 <a id="c079"></a>
 ===accordion
@@ -5015,7 +5015,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C080 — missing: Scrap Trawler**
+**Archived C080: missing: Scrap Trawler**
 
 <a id="c080"></a>
 ===accordion
@@ -5053,7 +5053,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C081 — missing: Spine of Ish Sah**
+**Archived C081: missing: Spine of Ish Sah**
 
 <a id="c081"></a>
 ===accordion
@@ -5092,7 +5092,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C082 — missing: Spine of Ish Sah**
+**Archived C082: missing: Spine of Ish Sah**
 
 <a id="c082"></a>
 ===accordion
@@ -5131,7 +5131,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C085 — missing: Scrap Trawler**
+**Archived C085: missing: Scrap Trawler**
 
 <a id="c085"></a>
 ===accordion
@@ -5171,7 +5171,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C087 — missing: Spine of Ish Sah**
+**Archived C087: missing: Spine of Ish Sah**
 
 <a id="c087"></a>
 ===accordion
@@ -5211,7 +5211,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C091 — missing: Scrap Trawler**
+**Archived C091: missing: Scrap Trawler**
 
 <a id="c091"></a>
 ===accordion
@@ -5249,7 +5249,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C093 — missing: Spine of Ish Sah**
+**Archived C093: missing: Spine of Ish Sah**
 
 <a id="c093"></a>
 ===accordion
@@ -5287,7 +5287,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C094 — missing: Scrap Trawler**
+**Archived C094: missing: Scrap Trawler**
 
 <a id="c094"></a>
 ===accordion
@@ -5326,7 +5326,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C096 — missing: Spine of Ish Sah**
+**Archived C096: missing: Spine of Ish Sah**
 
 <a id="c096"></a>
 ===accordion
@@ -5365,7 +5365,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C097 — missing: Scrap Trawler**
+**Archived C097: missing: Scrap Trawler**
 
 <a id="c097"></a>
 ===accordion
@@ -5404,7 +5404,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C105 — missing: Scrap Trawler**
+**Archived C105: missing: Scrap Trawler**
 
 <a id="c105"></a>
 ===accordion
@@ -5446,7 +5446,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C106 — missing: Animation Module**
+**Archived C106: missing: Animation Module**
 
 <a id="c106"></a>
 ===accordion
@@ -5489,7 +5489,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C107 — missing: Animation Module, Super Shredder**
+**Archived C107: missing: Animation Module, Super Shredder**
 
 <a id="c107"></a>
 ===accordion
@@ -5532,7 +5532,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C108 — missing: Animation Module, Super Shredder**
+**Archived C108: missing: Animation Module, Super Shredder**
 
 <a id="c108"></a>
 ===accordion
@@ -5575,7 +5575,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C109 — missing: Animation Module**
+**Archived C109: missing: Animation Module**
 
 <a id="c109"></a>
 ===accordion
@@ -5618,7 +5618,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C110 — missing: Animation Module, Super Shredder**
+**Archived C110: missing: Animation Module, Super Shredder**
 
 <a id="c110"></a>
 ===accordion
@@ -5661,7 +5661,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C111 — missing: Yawgmoth, Thran Physician**
+**Archived C111: missing: Yawgmoth, Thran Physician**
 
 <a id="c111"></a>
 ===accordion
@@ -5700,7 +5700,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C112 — missing: Yawgmoth, Thran Physician**
+**Archived C112: missing: Yawgmoth, Thran Physician**
 
 <a id="c112"></a>
 ===accordion
@@ -5739,7 +5739,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C113 — missing: Animation Module**
+**Archived C113: missing: Animation Module**
 
 <a id="c113"></a>
 ===accordion
@@ -5784,7 +5784,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C114 — missing: Animation Module**
+**Archived C114: missing: Animation Module**
 
 <a id="c114"></a>
 ===accordion
@@ -5828,7 +5828,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C115 — missing: Super Shredder, Animation Module**
+**Archived C115: missing: Super Shredder, Animation Module**
 
 <a id="c115"></a>
 ===accordion
@@ -5866,7 +5866,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C116 — missing: Super Shredder, Animation Module**
+**Archived C116: missing: Super Shredder, Animation Module**
 
 <a id="c116"></a>
 ===accordion
@@ -5904,7 +5904,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C117 — missing: Super Shredder, Animation Module, Grinding Station**
+**Archived C117: missing: Super Shredder, Animation Module, Grinding Station**
 
 <a id="c117"></a>
 ===accordion
@@ -5942,7 +5942,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C118 — missing: Super Shredder, Animation Module**
+**Archived C118: missing: Super Shredder, Animation Module**
 
 <a id="c118"></a>
 ===accordion
@@ -5980,7 +5980,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C119 — missing: Animation Module**
+**Archived C119: missing: Animation Module**
 
 <a id="c119"></a>
 ===accordion
@@ -6018,7 +6018,7 @@ Audit Notes:
 ===endpanel
 ===endaccordion
 
-**Archived C123 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C123: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c123"></a>
 ===accordion
@@ -6055,7 +6055,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C124 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C124: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c124"></a>
 ===accordion
@@ -6090,7 +6090,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C125 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C125: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c125"></a>
 ===accordion
@@ -6126,7 +6126,7 @@ Optional Payoff:
 ===endpanel
 ===endaccordion
 
-**Archived C126 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C126: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c126"></a>
 ===accordion
@@ -6159,7 +6159,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C127 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C127: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c127"></a>
 ===accordion
@@ -6193,7 +6193,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C128 — missing: Tarrian's Soulcleaver, Animation Module, Grinding Station**
+**Archived C128: missing: Tarrian's Soulcleaver, Animation Module, Grinding Station**
 
 <a id="c128"></a>
 ===accordion
@@ -6227,7 +6227,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C129 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C129: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c129"></a>
 ===accordion
@@ -6260,7 +6260,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C130 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C130: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c130"></a>
 ===accordion
@@ -6293,7 +6293,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C131 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C131: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c131"></a>
 ===accordion
@@ -6328,7 +6328,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C132 — missing: Tarrian's Soulcleaver**
+**Archived C132: missing: Tarrian's Soulcleaver**
 
 <a id="c132"></a>
 ===accordion
@@ -6363,7 +6363,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C133 — missing: Tarrian's Soulcleaver**
+**Archived C133: missing: Tarrian's Soulcleaver**
 
 <a id="c133"></a>
 ===accordion
@@ -6396,7 +6396,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C134 — missing: Tarrian's Soulcleaver**
+**Archived C134: missing: Tarrian's Soulcleaver**
 
 <a id="c134"></a>
 ===accordion
@@ -6430,7 +6430,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C135 — missing: Tarrian's Soulcleaver, Animation Module**
+**Archived C135: missing: Tarrian's Soulcleaver, Animation Module**
 
 <a id="c135"></a>
 ===accordion
@@ -6464,7 +6464,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived C136 — missing: Tarrian's Soulcleaver**
+**Archived C136: missing: Tarrian's Soulcleaver**
 
 <a id="c136"></a>
 ===accordion
@@ -6502,7 +6502,7 @@ Classification: Unbounded resource loop.
 ===endpanel
 ===endaccordion
 
-**Archived T008 — missing: Grinding Station**
+**Archived T008: missing: Grinding Station**
 
 <a id="t008"></a>
 ===accordion
