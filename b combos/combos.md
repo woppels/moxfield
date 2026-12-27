@@ -4353,7 +4353,7 @@ Active configurations only, alphabetically sorted by named required card; generi
 ===accordion
 ===panel: Hoarding Broodlord — deterministic assembly routes
 
-Four documented routes: two self-contained payoff variants and two conditional routes. Not included in the 98 core count. HB002–HB005 retain their historical support IDs below.
+Four documented routes: two self-contained payoff variants and two conditional routes. Not included in the 98 core count.
 
 <a id="hb001"></a>
 ===accordion
@@ -4374,6 +4374,66 @@ Prerequisites:
 - Broodlord has just entered untapped; other named cards are in the library.
 - Six generic mana; at least two life; main phase; no opposing interaction or graveyard restrictions.
 - Tecton absent or all mandatory draws safely handled.
+
+Visual sequence:
+
+```text
+                  Hoarding Broodlord
+                          │
+                     ETB: Tutor
+                          │
+                     Saw in Half
+                  Convoke + pay {2}
+                          │
+              ┌───────────┴───────────┐
+              │                       │
+       Broodlord Copy 1        Broodlord Copy 2
+              │                       │
+         ETB: Tutor              ETB: Tutor
+              │                       │
+         Buried Alive              Victimize
+      Convoke + pay {2}       Convoke + pay {2}
+              │                       │
+     ┌────────┼────────┐              │
+     │        │        │              │
+   Warren   Zulaport  Gravecrawler    │
+ Soultrader Cutthroat      │          │
+     │        │            │          │
+     └────────┴────────────┴──► Graveyard
+                                   │
+                          Resolve Victimize
+                          Sacrifice one copy
+                                   │
+                       ┌───────────┴──────────┐
+                       │                      │
+                Warren Soultrader      Zulaport Cutthroat
+                       │                      │
+            Sacrifice remaining copy          │
+                       │                      │
+                   Treasure              Life drain
+                       │
+                  Generate {B}
+                       │
+                Cast Gravecrawler
+                       │
+              ┌────────▼─────────┐
+              │   Gravecrawler   │◄─────────┐
+              └────────┬─────────┘          │
+                       │                    │
+              Sacrifice to Soultrader       │
+                  Pay 1 life                │
+                       │                    │
+              ┌────────┴────────┐           │
+              │                 │           │
+          Treasure       Zulaport trigger   │
+              │                 │           │
+         Generate {B}     Gain 1 life       │
+              │          Opponents lose 1   │
+              │                             │
+              └──── Recast Gravecrawler ────┘
+
+                     REPEAT UNTIL LETHAL
+```
 
 Steps:
 1. Exile Saw in Half with Broodlord. Tap Broodlord for the black portion and pay two generic to cast Saw targeting it.
@@ -4509,31 +4569,211 @@ Audit Notes:
 ===endaccordion
 
 ===accordion
-===panel: Broodlord support and rejected candidates
+===panel: Scarab Swarm — finite resource extensions
 
-- HB002: Entomb + Reanimate deploys Broodlord for BB and eight life; require at least nine life to survive Reanimate, ten to immediately start Soultrader without other life gain. Not an independent win.
-- HB003: Saw in Half yields two tutors; no win without appropriate follow-up.
-- HB004: Victimize can return Broodlord with another creature; requires two legal targets and sacrifice fodder.
-- HB005: Tecton + Out of the Tombs + free creature sacrifice outlet can recur Broodlord when the library is empty, but its tutor cannot find cards in an empty library. Do not count as a tutor engine.
-- Culling the Weak in hand: after casting Buried Alive, sacrifice the tapped copy for BBBB; use the other copy to convoke Victimize. Requires five starting mana including B (four for Saw/Buried Alive and B for Culling); Victimize consumes the remaining copy; reserve one of the generated black mana to cast Gravecrawler. Dark Ritual in hand reduces the six-mana route to four starting mana including B. Threshold Cabal Ritual also reduces it to three starting mana including B, provided threshold is already met and its initial 1B is available. These are accelerators, not new routes.
-- Broodlord + Ashnod's Altar + Nim Deathmantle + Pitiless Plunderer yields only three mana per death, short of four. KCI cannot sacrifice a nonartifact Broodlord. Adding Stridehangar can supply a Thopter but overlaps an existing token engine.
-- No unconditional two-mana Broodlord-only win established. No instant-speed or graveyard-independent self-contained route established. Graveyard hate and cast restrictions stop the documented Gravecrawler lines.
-- Broodlord grants convoke only while a Broodlord is on the battlefield. Exile permission persists independently. Convoke cannot pay explicit colorless mana. Mystic Forge casts from library, not exile.
+- [CS001](#cs001): Krark-Clan Ironworks
+- [CS002](#cs002): Ashnod's Altar
+- [CS003](#cs003): Deathmantle / Ashnod's Altar
+- [CS004](#cs004): Deathmantle / KCI
+- [CS005](#cs005): Saw in Half
+- [CS006](#cs006): Glaring Fleshraker
+- [CS007](#cs007): Stridehangar Automaton
+- [CS008](#cs008): Hoarding Broodlord
+- [CS009](#cs009): Skullclamp
+- [CS010](#cs010): Tecton / Out of the Tombs
+
+<a id="cs001"></a>
+===accordion
+===panel: CS001: Canoptek Scarab Swarm + Krark-Clan Ironworks
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Krark-Clan Ironworks]]
+
+Steps:
+- Cast Swarm; exile a target player’s graveyard and create N Insects for qualifying cards. Sacrifice Swarm and Insects to KCI.
+
+Results:
+- 2(N+1) colorless mana; net 2N−2 after the unreduced casting cost.
+
+Classification: Resource extension; not an additional independent core combo.
 
 ===endpanel
 ===endaccordion
 
+<a id="cs002"></a>
 ===accordion
-===panel: Scarab Swarm — finite resource extensions
+===panel: CS002: Canoptek Scarab Swarm + Ashnod's Altar
 
-- CS001 / CS002: Scarab Swarm + KCI / Ashnod's Altar: net 2N-2 mana after casting and sacrificing Swarm plus N Insects. N is the number of distinct artifact or land cards exiled.
-- CS003 / CS004: Swarm + Nim Deathmantle + Ashnod's Altar / KCI: sacrifice Swarm, then an Insect while Deathmantle trigger is pending; pay four to return Swarm. Finite unless graveyards are replenished; do not target your own graveyard indiscriminately.
-- CS005: Saw in Half on Swarm creates two 1/1 copies with independent ETBs; target different opponents where possible. With N qualifying cards, 2(N+2) colorless mana from an altar before Saw's cost. Black mana for Saw must be supplied separately.
-- CS006: Glaring Fleshraker deals damage for each other colorless permanent entering; finite, lethal only if sufficient entries.
-- CS007: Stridehangar adds a Thopter per qualifying artifact-token event, not per token.
-- CS008: Insects and Swarm pay generic convoke costs; cannot pay black or explicit colorless costs.
-- CS009: Skullclamp draws two per unbuffed 1/1; state-based death is not a sacrifice.
-- CS010: Tecton + Out of the Tombs + free outlet recurs Swarm with empty library; finite graveyard exile output, existing engine. Avoid exiling your own recursion fuel.
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Ashnod's Altar]]
+
+Steps:
+- Cast Swarm; exile a target player’s graveyard and create N Insects. Sacrifice Swarm and Insects to the Altar.
+
+Results:
+- 2(N+1) colorless mana; net 2N−2 after the unreduced casting cost.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs003"></a>
+===accordion
+===panel: CS003: Canoptek Scarab Swarm + Deathmantle / Ashnod's Altar
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Nim Deathmantle]]
+- [[Ashnod's Altar]]
+
+Steps:
+- With Swarm and an Insect in play, sacrifice Swarm, then sacrifice the Insect while Deathmantle’s trigger is pending. Pay four to return Swarm and resolve its ETB. Repeat while qualifying graveyard fuel or spare Insects remain.
+
+Results:
+- Repeated ETBs and graveyard exile; finite without replenishment.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs004"></a>
+===accordion
+===panel: CS004: Canoptek Scarab Swarm + Deathmantle / KCI
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Nim Deathmantle]]
+- [[Krark-Clan Ironworks]]
+
+Steps:
+- With Swarm and an Insect in play, sacrifice Swarm, then the Insect while Deathmantle’s trigger is pending. Pay four to return Swarm and resolve its ETB. Repeat while fuel remains.
+
+Results:
+- Repeated ETBs and graveyard exile; finite without replenishment.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs005"></a>
+===accordion
+===panel: CS005: Canoptek Scarab Swarm + Saw in Half
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Saw in Half]]
+
+Steps:
+- Cast Saw targeting Swarm. If it dies, create two copies and resolve their ETBs, targeting different graveyards where useful.
+
+Results:
+- Two additional ETBs and N Insects; with KCI or Ashnod’s Altar, 2(N+2) colorless mana before Saw’s cost. Supply black mana separately.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs006"></a>
+===accordion
+===panel: CS006: Canoptek Scarab Swarm + Glaring Fleshraker
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Glaring Fleshraker]]
+
+Steps:
+- Keep Fleshraker in play as Swarm and its Insects enter.
+
+Results:
+- One damage to each opponent per other colorless permanent entering; lethal only with enough entries.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs007"></a>
+===accordion
+===panel: CS007: Canoptek Scarab Swarm + Stridehangar Automaton
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Stridehangar Automaton]]
+
+Steps:
+- Resolve Swarm’s ETB with Automaton in play and at least one qualifying card exiled.
+
+Results:
+- One additional Thopter per qualifying artifact-token creation event, not per Insect.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs008"></a>
+===accordion
+===panel: CS008: Canoptek Scarab Swarm + Hoarding Broodlord
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Hoarding Broodlord]]
+
+Steps:
+- Resolve Swarm’s ETB, then tap available creatures to convoke Broodlord or spells cast from exile while Broodlord is present.
+
+Results:
+- Each untapped colorless creature pays one generic mana, not black or explicit colorless mana.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs009"></a>
+===accordion
+===panel: CS009: Canoptek Scarab Swarm + Skullclamp
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Skullclamp]]
+
+Steps:
+- Equip an unbuffed 1/1 Insect for one mana; it dies from zero toughness. Repeat with available Insects.
+
+Results:
+- Two cards per Insect; state-based death is not a sacrifice.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
+
+<a id="cs010"></a>
+===accordion
+===panel: CS010: Canoptek Scarab Swarm + Tecton / Out of the Tombs
+
+Cards Required:
+- [[Canoptek Scarab Swarm]]
+- [[Tecton, Malignant Ruin]]
+- [[Out of the Tombs]]
+
+Steps:
+- With empty library and a free creature sacrifice outlet, sacrifice Swarm and resolve Tecton’s draw replacement to return it. Resolve its ETB, avoiding your own recursion fuel. Repeat as desired.
+
+Results:
+- Repeatable ETBs through an existing engine; graveyard exile output is finite.
+
+Classification: Resource extension; not an additional independent core combo.
+
+===endpanel
+===endaccordion
 
 ===endpanel
 ===endaccordion
